@@ -1,0 +1,61 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+SKU-101,Noise-Canceling Wireless Headphones,Electronics,Audio,149.0,88.0
+SKU-102,"4K Ultra-HD Smart Monitor 27""",Electronics,Monitors,329.0,212.0
+SKU-103,Mechanical RGB Gaming Keyboard,Electronics,Peripherals,119.0,68.0
+SKU-104,USB-C 10-in-1 Docking Hub,Electronics,Accessories,79.0,41.0
+SKU-105,Portable SSD 1TB NVMe,Electronics,Storage,139.0,84.0
+SKU-106,Smart Fitness Watch Pro,Electronics,Wearables,199.0,120.0
+SKU-107,1080p Autofocus Streaming Webcam,Electronics,Peripherals,89.0,49.0
+SKU-108,Bluetooth Soundbar Mini,Electronics,Audio,129.0,76.0
+SKU-109,Wi-Fi 6 Mesh Router Pack,Electronics,Networking,219.0,142.0
+SKU-110,Ergonomic Wireless Vertical Mouse,Electronics,Peripherals,59.0,31.0
+SKU-111,20000mAh Fast Power Bank,Electronics,Accessories,49.0,26.0
+SKU-112,Tablet Stylus & Folio Bundle,Electronics,Accessories,95.0,52.0
+SKU-113,Merino Wool Crewneck Sweater,Apparel,Knitwear,92.0,48.0
+SKU-114,Tailored Stretch Chino Trousers,Apparel,Bottoms,74.0,39.0
+SKU-115,Waterproof All-Weather Jacket,Apparel,Outerwear,138.0,76.0
+SKU-116,Organic Cotton Oxford Shirt,Apparel,Tops,64.0,33.0
+SKU-117,Running Performance Sneakers,Apparel,Footwear,115.0,62.0
+SKU-118,Slim Fit Selvedge Denim Jeans,Apparel,Bottoms,98.0,51.0
+SKU-119,Thermal Puffer Winter Vest,Apparel,Outerwear,109.0,58.0
+SKU-120,Breathable Activewear Polo,Apparel,Tops,52.0,26.0
+SKU-121,Leather Chelsea Ankle Boots,Apparel,Footwear,159.0,89.0
+SKU-122,Linen Summer Casual Blazer,Apparel,Outerwear,145.0,79.0
+SKU-123,Athleisure Fleece Hoodie,Apparel,Tops,68.0,35.0
+SKU-124,Classic Canvas Everyday Backpack,Apparel,Accessories,76.0,39.0
+SKU-125,Ergonomic Mesh Office Chair,Home & Furniture,Seating,289.0,198.0
+SKU-126,Standing Desk Converter Dual,Home & Furniture,Desks,239.0,165.0
+SKU-127,Solid Oak Coffee Table,Home & Furniture,Living Room,319.0,224.0
+SKU-128,Memory Foam Orthopedic Pillow Set,Home & Furniture,Bedding,84.0,54.0
+SKU-129,5-Tier Industrial Bookshelf,Home & Furniture,Storage,195.0,134.0
+SKU-130,Blackout Linen Curtain Pair,Home & Furniture,Decor,72.0,46.0
+SKU-131,Modular Velvet Accent Ottoman,Home & Furniture,Seating,159.0,110.0
+SKU-132,Bamboo Expandable Pantry Rack,Home & Furniture,Storage,64.0,41.0
+SKU-133,Minimalist LED Floor Lamp,Home & Furniture,Lighting,112.0,74.0
+SKU-134,Queen Quilted Microfiber Comforter,Home & Furniture,Bedding,118.0,78.0
+SKU-135,Foldable Dining Bench Set,Home & Furniture,Dining,249.0,174.0
+SKU-136,Ceramic Matte Tableware 16-Pc,Home & Furniture,Dining,129.0,86.0
+SKU-137,Vitamin C Brightening Serum 30ml,Beauty & Personal Care,Skincare,46.0,17.0
+SKU-138,Hyaluronic Acid Hydrating Gel,Beauty & Personal Care,Skincare,39.0,14.0
+SKU-139,Botanical Argan Hair Repair Oil,Beauty & Personal Care,Haircare,34.0,12.5
+SKU-140,Sonic Facial Cleansing Brush,Beauty & Personal Care,Devices,78.0,34.0
+SKU-141,SPF 50 Invisible Daily Sunscreen,Beauty & Personal Care,Skincare,32.0,11.5
+SKU-142,Keratin Smooth Shampoo & Cond. Set,Beauty & Personal Care,Haircare,48.0,18.0
+SKU-143,Retinol Night Renewal Cream,Beauty & Personal Care,Skincare,54.0,20.0
+SKU-144,Ceramic Ionic Hair Dryer,Beauty & Personal Care,Devices,96.0,44.0
+SKU-145,Matte Mineral Lip & Cheek Tint,Beauty & Personal Care,Cosmetics,29.0,10.5
+SKU-146,Charcoal Detox Clay Mask,Beauty & Personal Care,Skincare,36.0,13.0
+SKU-147,Cordless Precision Beard Trimmer,Beauty & Personal Care,Grooming,69.0,31.0
+SKU-148,Aromatherapy Lavender Bath Kit,Beauty & Personal Care,Bodycare,44.0,16.5
+SKU-149,Digital Air Fryer 5.5L Pro,Appliances,Kitchen,149.0,99.0
+SKU-150,HEPA Air Purifier Smart Room,Appliances,Home Air,189.0,128.0
+SKU-151,Espresso & Cappuccino Maker,Appliances,Kitchen,249.0,169.0
+SKU-152,Cordless Stick Vacuum Cleaner,Appliances,Floor Care,269.0,184.0
+SKU-153,Electric Variable-Temp Kettle,Appliances,Kitchen,68.0,43.0
+SKU-154,High-Speed Smoothie Blender 1200W,Appliances,Kitchen,119.0,79.0
+SKU-155,Portable Dehumidifier Compact,Appliances,Home Air,159.0,108.0
+SKU-156,Garment Steamer Handheld Pro,Appliances,Laundry,62.0,39.0
+SKU-157,Smart Wi-Fi Robotic Mop Vacuum,Appliances,Floor Care,329.0,226.0
+SKU-158,Cold-Press Slow Juicer,Appliances,Kitchen,179.0,121.0
+SKU-159,Induction Countertop Cooktop,Appliances,Kitchen,109.0,72.0
+SKU-160,Ultrasonic Cool Mist Humidifier,Appliances,Home Air,74.0,47.0

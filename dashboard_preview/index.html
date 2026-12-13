@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RetailPulse E-Commerce | Sales, Discount &amp; Profit Growth Analyzer</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --navy: #0f172a;
+    --slate: #1e3a5f;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --blue: #2563eb;
+    --teal: #0d9488;
+    --amber: #d97706;
+    --red: #dc2626;
+    --green: #16a34a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--slate) 100%);
+    color: #fff;
+    padding: 18px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.22);
+  }
+  .brand h1 { font-size: 19px; font-weight: 700; letter-spacing: -0.2px; }
+  .brand p { font-size: 12.5px; color: #cbd5e1; margin-top: 2px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tab-btn {
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.08);
+    color: #e2e8f0;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.18s;
+  }
+  .tab-btn:hover { background: rgba(255,255,255,0.18); }
+  .tab-btn.active { background: #fff; color: var(--navy); border-color: #fff; }
+  .container { max-width: 1380px; margin: 22px auto; padding: 0 20px 44px; }
+  .page { display: none; }
+  .page.active { display: block; }
+  .controls-bar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 18px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .filter-row label { font-size: 12.5px; font-weight: 700; color: var(--muted); min-width: 110px; }
+  .pill-group { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+  .pill {
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--text);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pill.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    border-top: 3px solid var(--blue);
+  }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.green { border-top-color: var(--green); }
+  .kpi-card.amber { border-top-color: var(--amber); }
+  .kpi-card.red { border-top-color: var(--red); }
+  .kpi-lbl { font-size: 11.5px; font-weight: 700; text-transform: uppercase; color: var(--muted); letter-spacing: 0.4px; }
+  .kpi-val { font-size: 24px; font-weight: 800; color: var(--navy); margin-top: 4px; }
+  .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .grid-2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; margin-bottom: 18px; }
+  .grid-even { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+  @media (max-width: 960px) { .grid-2, .grid-even { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+  }
+  .card h2 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+  .card .sub { font-size: 12.5px; color: var(--muted); margin-bottom: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th {
+    background: #f8fafc;
+    color: var(--navy);
+    font-weight: 700;
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 2px solid var(--border);
+    white-space: nowrap;
+  }
+  th.num, td.num { text-align: right; }
+  td { padding: 8px 10px; border-bottom: 1px solid #f1f5f9; }
+  tr:hover td { background: #f8fafc; }
+  tr.total-row td { font-weight: 800; background: #f1f5f9; border-top: 2px solid #cbd5e1; border-bottom: 2px solid #94a3b8; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .b-red { background: #fee2e2; color: #991b1b; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .slider-row { margin-bottom: 14px; }
+  .slider-top { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+  .slider-top span.val { color: var(--blue); font-weight: 800; }
+  input[type=range] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+  .bar-track { background: #e2e8f0; height: 11px; border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; }
+  footer { text-align: center; font-size: 12px; color: var(--muted); padding: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>RetailPulse E-Commerce &mdash; Sales, Discount &amp; Profit Growth Analyzer</h1>
+    <p id="hdrSub">FY 2025 Audit &bull; Interactive Data Filtering, Margin Diagnostics &amp; Growth Advisor</p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showPage('p1', this)">1. Interactive Sales &amp; Profit</button>
+    <button class="tab-btn" onclick="showPage('p2', this)">2. Discount Trap &amp; Returns</button>
+    <button class="tab-btn" onclick="showPage('p3', this)">3. Growth Advisor (What-If)</button>
+  </div>
+</header>
+
+<div class="container">
+  <!-- PAGE 1: INTERACTIVE FILTERABLE SALES & PROFIT -->
+  <div id="p1" class="page active">
+    <div class="controls-bar">
+      <div class="filter-row">
+        <label>Filter Region:</label>
+        <div class="pill-group" id="regPills">
+          <button class="pill active" onclick="setReg('All', this)">All Regions</button>
+          <button class="pill" onclick="setReg('South', this)">South</button>
+          <button class="pill" onclick="setReg('West', this)">West</button>
+          <button class="pill" onclick="setReg('North', this)">North</button>
+          <button class="pill" onclick="setReg('East', this)">East</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <label>Filter Category:</label>
+        <div class="pill-group" id="catPills">
+          <button class="pill active" onclick="setCat('All', this)">All Categories</button>
+          <button class="pill" onclick="setCat('Electronics', this)">Electronics</button>
+          <button class="pill" onclick="setCat('Apparel', this)">Apparel</button>
+          <button class="pill" onclick="setCat('Beauty & Personal Care', this)">Beauty &amp; Personal Care</button>
+          <button class="pill" onclick="setCat('Home & Furniture', this)">Home &amp; Furniture</button>
+          <button class="pill" onclick="setCat('Appliances', this)">Appliances</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="p1Kpis"></div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2 id="trendTitle">Monthly Net Sales vs. Net Profit ($)</h2>
+        <p class="sub">Dynamically filtered across selected Region and Category</p>
+        <div id="trendSvgWrap"></div>
+      </div>
+      <div class="card">
+        <h2>Category Profitability Summary (FY 2025)</h2>
+        <p class="sub">Beauty &amp; Electronics drive profit; Home &amp; Appliances suffer from heavy discounting</p>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th class="num">Orders</th>
+                <th class="num">Net Sales</th>
+                <th class="num">Net Profit</th>
+                <th class="num">Margin %</th>
+                <th class="num">Return %</th>
+              </tr>
+            </thead>
+            <tbody id="catBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Regional Performance Breakdown (FY 2025)</h2>
+      <p class="sub">South &amp; West outperform on margin due to higher UPI/Prepaid adoption and lower return leakage</p>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th class="num">Orders</th>
+              <th class="num">Delivered</th>
+              <th class="num">Returned</th>
+              <th class="num">Return Rate %</th>
+              <th class="num">Net Sales</th>
+              <th class="num">Discounts</th>
+              <th class="num">Return Loss</th>
+              <th class="num">Net Profit</th>
+              <th class="num">Margin %</th>
+            </tr>
+          </thead>
+          <tbody id="regBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: DISCOUNT TRAP, COD RETURNS & DATA CLEANING -->
+  <div id="p2" class="page">
+    <div class="grid-even">
+      <div class="card">
+        <h2>The Discount Trap: Profit Margin by Discount Band</h2>
+        <p class="sub" id="discSub">Heavy 31%+ discounts swing orders to negative profit margin</p>
+        <div id="discBarsWrap"></div>
+      </div>
+      <div class="card">
+        <h2>COD vs. Prepaid Return Rate Leakage</h2>
+        <p class="sub" id="paySub">COD orders return far more frequently than UPI/Card orders</p>
+        <div id="payBarsWrap"></div>
+      </div>
+    </div>
+
+    <div class="grid-even">
+      <div class="card">
+        <h2>Bottom 10 Margin-Bleeding SKUs (Fix Discounts First)</h2>
+        <p class="sub">Lowest net-profit products dragged down by 31%+ promos &amp; returns</p>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead><tr><th>Product</th><th>Category</th><th class="num">Avg Disc</th><th class="num">Ret %</th><th class="num">Net Profit</th></tr></thead>
+            <tbody id="lossSkuBody"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h2 id="dqTitle">Data Filtering &amp; Cleaning Audit Log</h2>
+        <p class="sub" id="dqSub">Filtered out duplicates, cancelled/failed orders, QA accounts &amp; negative glitches</p>
+        <table>
+          <thead><tr><th>Source Table</th><th class="num">Raw</th><th class="num">Clean</th><th class="num">Filtered</th><th class="num">Pass %</th></tr></thead>
+          <tbody id="dqBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 3: GROWTH ADVISOR (WHAT-IF) & STAR PRODUCTS -->
+  <div id="p3" class="page">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Profit Growth Advisor &mdash; What-If Simulator</h2>
+        <p class="sub">Adjust 3 simple operational levers to simulate extra FY 2026 net profit</p>
+        <div class="slider-row">
+          <div class="slider-top"><span>1. Cap &gt;30% Discounts Recovery Rate</span><span class="val" id="vDisc">70%</span></div>
+          <input type="range" id="sDisc" min="10" max="100" step="5" value="70" oninput="recalcSim()">
+        </div>
+        <div class="slider-row">
+          <div class="slider-top"><span>2. Shift COD Orders to UPI / Prepaid</span><span class="val" id="vCod">30%</span></div>
+          <input type="range" id="sCod" min="5" max="60" step="5" value="30" oninput="recalcSim()">
+        </div>
+        <div class="slider-row">
+          <div class="slider-top"><span>3. VIP Repeat-Buyer Bundle Lift (<span id="vipPoolLbl"></span>)</span><span class="val" id="vVip">12%</span></div>
+          <input type="range" id="sVip" min="2" max="25" step="1" value="12" oninput="recalcSim()">
+        </div>
+        <div class="slider-row">
+          <div class="slider-top"><span>Checkout Incentive &amp; Loyalty Cost</span><span class="val" id="vCost">$12,000</span></div>
+          <input type="range" id="sCost" min="5000" max="40000" step="1000" value="12000" oninput="recalcSim()">
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Projected Profit &amp; Margin Expansion</h2>
+        <p class="sub" id="simSub">Layered onto FY 2025 baseline profit</p>
+        <div class="kpi-grid" style="grid-template-columns:1fr 1fr;" id="simKpis"></div>
+        <table>
+          <thead><tr><th>Growth Recommendation</th><th class="num">Projected Profit Impact</th></tr></thead>
+          <tbody id="simBreak"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Top 12 High-Margin Star Products (Scale Marketing Here)</h2>
+      <p class="sub">Highest net-profit SKUs across Beauty, Electronics &amp; Apparel</p>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Product Name</th>
+              <th>Category</th>
+              <th class="num">Orders</th>
+              <th class="num">Avg Disc %</th>
+              <th class="num">Return %</th>
+              <th class="num">Net Sales</th>
+              <th class="num">Net Profit</th>
+              <th class="num">Margin %</th>
+            </tr>
+          </thead>
+          <tbody id="topSkuBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>RetailPulse E-Commerce Portfolio &bull; Built from Filtered Star Schema &amp; SQLite Pipeline (FY 2025)</footer>
+
+<script>
+const DATA = {"company":"RetailPulse E-Commerce","audit_period":"FY 2025 (Jan-Dec 2025)","kpis":{"orders":13200,"delivered_orders":11654,"returned_orders":1546,"return_rate_pct":11.71,"net_sales":1918416.78,"cogs":1358647.5,"discount_given":341370.22,"return_cost_leakage":36171.3,"net_profit":436080.57,"profit_margin_pct":22.73,"aov":164.61,"raw_total_rows":16145,"clean_total_rows":15260,"filtered_out_rows":885,"heavy_discount_orders":1501,"heavy_discount_net_profit":-27936.07,"loss_from_heavy_discounts":29802.48,"cod_return_cost_leakage":20443.16},"pareto":{"active_customers":1979,"top_20_pct_customers":396,"top_20_profit":254362.31,"top_20_profit_share_pct":58.3,"top_20_sales":1025034.68,"top_20_sales_share_pct":53.4},"whatif_defaults":{"cap_disc_recovery":0.7,"pool_disc_recovery":58632.07,"cod_shift_pct":0.3,"cod_savings_factor":0.7,"vip_uplift_pct":0.12,"program_cost":12000.0,"lever1_profit":41042.45,"lever2_profit":4293.06,"lever3_profit":30523.48,"gross_lift":75858.99,"net_lift":63858.99,"projected_net_profit":499939.56,"projected_margin_pct":26.06,"roi_multiple":5.32},"monthly_trend":[{"orders":929,"delivered_orders":820,"returned_orders":109,"return_rate_pct":11.73,"net_sales":138490.41,"cogs":99034.5,"discount_given":25305.59,"return_cost_leakage":2572.75,"net_profit":30810.41,"profit_margin_pct":22.25,"aov":168.89,"order_month":"2025-01","month_label":"Jan 2025"},{"orders":889,"delivered_orders":779,"returned_orders":110,"return_rate_pct":12.37,"net_sales":125216.49,"cogs":88775.0,"discount_given":23134.51,"return_cost_leakage":2537.04,"net_profit":28046.09,"profit_margin_pct":22.4,"aov":160.74,"order_month":"2025-02","month_label":"Feb 2025"},{"orders":969,"delivered_orders":842,"returned_orders":127,"return_rate_pct":13.11,"net_sales":133416.47,"cogs":94155.5,"discount_given":25017.53,"return_cost_leakage":2953.0,"net_profit":29983.66,"profit_margin_pct":22.47,"aov":158.45,"order_month":"2025-03","month_label":"Mar 2025"},{"orders":985,"delivered_orders":878,"returned_orders":107,"return_rate_pct":10.86,"net_sales":149195.52,"cogs":106504.5,"discount_given":25951.48,"return_cost_leakage":2515.31,"net_profit":33566.86,"profit_margin_pct":22.5,"aov":169.93,"order_month":"2025-04","month_label":"Apr 2025"},{"orders":1076,"delivered_orders":946,"returned_orders":130,"return_rate_pct":12.08,"net_sales":160439.7,"cogs":114630.5,"discount_given":29390.3,"return_cost_leakage":3061.28,"net_profit":35713.78,"profit_margin_pct":22.26,"aov":169.6,"order_month":"2025-05","month_label":"May 2025"},{"orders":1029,"delivered_orders":916,"returned_orders":113,"return_rate_pct":10.98,"net_sales":153300.77,"cogs":108273.5,"discount_given":26070.23,"return_cost_leakage":2657.03,"net_profit":35449.15,"profit_margin_pct":23.12,"aov":167.36,"order_month":"2025-06","month_label":"Jun 2025"},{"orders":1058,"delivered_orders":930,"returned_orders":128,"return_rate_pct":12.1,"net_sales":152150.42,"cogs":105102.0,"discount_given":24616.58,"return_cost_leakage":2958.87,"net_profit":37140.42,"profit_margin_pct":24.41,"aov":163.6,"order_month":"2025-07","month_label":"Jul 2025"},{"orders":1035,"delivered_orders":930,"returned_orders":105,"return_rate_pct":10.14,"net_sales":154054.88,"cogs":108499.5,"discount_given":27310.12,"return_cost_leakage":2457.37,"net_profit":36066.8,"profit_margin_pct":23.41,"aov":165.65,"order_month":"2025-08","month_label":"Aug 2025"},{"orders":1107,"delivered_orders":970,"returned_orders":137,"return_rate_pct":12.38,"net_sales":157747.85,"cogs":112054.0,"discount_given":28365.15,"return_cost_leakage":3211.07,"net_profit":35231.74,"profit_margin_pct":22.33,"aov":162.63,"order_month":"2025-09","month_label":"Sep 2025"},{"orders":1269,"delivered_orders":1121,"returned_orders":148,"return_rate_pct":11.66,"net_sales":176142.48,"cogs":125469.0,"discount_given":33294.52,"return_cost_leakage":3457.4,"net_profit":38770.35,"profit_margin_pct":22.01,"aov":157.13,"order_month":"2025-10","month_label":"Oct 2025"},{"orders":1427,"delivered_orders":1281,"returned_orders":146,"return_rate_pct":10.23,"net_sales":212948.21,"cogs":150730.5,"discount_given":36816.79,"return_cost_leakage":3418.85,"net_profit":49122.99,"profit_margin_pct":23.07,"aov":166.24,"order_month":"2025-11","month_label":"Nov 2025"},{"orders":1427,"delivered_orders":1241,"returned_orders":186,"return_rate_pct":13.03,"net_sales":205313.58,"cogs":145419.0,"discount_given":36097.42,"return_cost_leakage":4371.33,"net_profit":46178.32,"profit_margin_pct":22.49,"aov":165.44,"order_month":"2025-12","month_label":"Dec 2025"}],"by_category":[{"orders":2745,"delivered_orders":2534,"returned_orders":211,"return_rate_pct":7.69,"net_sales":194025.13,"cogs":84208.5,"discount_given":16217.87,"return_cost_leakage":4956.85,"net_profit":85825.34,"profit_margin_pct":44.23,"aov":76.57,"category":"Beauty & Personal Care"},{"orders":2859,"delivered_orders":2530,"returned_orders":329,"return_rate_pct":11.51,"net_sales":515041.31,"cogs":340367.0,"discount_given":54311.69,"return_cost_leakage":7712.23,"net_profit":148049.54,"profit_margin_pct":28.75,"aov":203.57,"category":"Electronics"},{"orders":3459,"delivered_orders":2932,"returned_orders":527,"return_rate_pct":15.24,"net_sales":418961.88,"cogs":257074.0,"discount_given":62862.12,"return_cost_leakage":12306.37,"net_profit":127553.16,"profit_margin_pct":30.45,"aov":142.89,"category":"Apparel"},{"orders":1679,"delivered_orders":1483,"returned_orders":196,"return_rate_pct":11.67,"net_sales":311335.17,"cogs":266539.0,"discount_given":85146.83,"return_cost_leakage":4600.35,"net_profit":29027.08,"profit_margin_pct":9.32,"aov":209.94,"category":"Appliances"},{"orders":2458,"delivered_orders":2175,"returned_orders":283,"return_rate_pct":11.51,"net_sales":479053.29,"cogs":410459.0,"discount_given":122831.71,"return_cost_leakage":6595.5,"net_profit":45625.45,"profit_margin_pct":9.52,"aov":220.25,"category":"Home & Furniture"}],"by_region":[{"orders":3696,"delivered_orders":3320,"returned_orders":376,"return_rate_pct":10.17,"net_sales":528485.51,"cogs":371048.0,"discount_given":90674.49,"return_cost_leakage":8799.01,"net_profit":123676.98,"profit_margin_pct":23.4,"aov":159.18,"region":"West"},{"orders":3718,"delivered_orders":3385,"returned_orders":333,"return_rate_pct":8.96,"net_sales":564262.81,"cogs":395862.5,"discount_given":95071.19,"return_cost_leakage":7781.68,"net_profit":135212.84,"profit_margin_pct":23.96,"aov":166.7,"region":"South"},{"orders":3300,"delivered_orders":2828,"returned_orders":472,"return_rate_pct":14.3,"net_sales":476557.11,"cogs":341384.0,"discount_given":88799.89,"return_cost_leakage":11129.08,"net_profit":102859.77,"profit_margin_pct":21.58,"aov":168.51,"region":"North"},{"orders":2486,"delivered_orders":2121,"returned_orders":365,"return_rate_pct":14.68,"net_sales":349111.35,"cogs":250353.0,"discount_given":66824.65,"return_cost_leakage":8461.53,"net_profit":74330.98,"profit_margin_pct":21.29,"aov":164.6,"region":"East"}],"by_discount_band":[{"orders":3334,"delivered_orders":2982,"returned_orders":352,"return_rate_pct":10.56,"net_sales":504396.0,"cogs":287641.0,"discount_given":0.0,"return_cost_leakage":8238.24,"net_profit":186076.37,"profit_margin_pct":36.89,"aov":169.15,"discount_band":"0% (Full Price)","order_share_pct":25.3},{"orders":3615,"delivered_orders":3205,"returned_orders":410,"return_rate_pct":11.34,"net_sales":526956.87,"cogs":330875.0,"discount_given":43623.13,"return_cost_leakage":9586.07,"net_profit":162394.76,"profit_margin_pct":30.82,"aov":164.42,"discount_band":"1-10% (Light)","order_share_pct":27.4},{"orders":2936,"delivered_orders":2596,"returned_orders":340,"return_rate_pct":11.58,"net_sales":438173.31,"cogs":315724.5,"discount_given":84551.69,"return_cost_leakage":7936.29,"net_profit":95069.1,"profit_margin_pct":21.7,"aov":168.79,"discount_band":"11-20% (Moderate)","order_share_pct":22.2},{"orders":1814,"delivered_orders":1596,"returned_orders":218,"return_rate_pct":12.02,"net_sales":257040.58,"cogs":219408.5,"discount_given":91518.42,"return_cost_leakage":5116.05,"net_profit":20476.41,"profit_margin_pct":7.97,"aov":161.05,"discount_band":"21-30% (Heavy)","order_share_pct":13.7},{"orders":1501,"delivered_orders":1275,"returned_orders":226,"return_rate_pct":15.06,"net_sales":191850.02,"cogs":204998.5,"discount_given":121676.98,"return_cost_leakage":5294.65,"net_profit":-27936.07,"profit_margin_pct":-14.56,"aov":150.47,"discount_band":"31%+ (Over-Discounted)","order_share_pct":11.4}],"by_payment_mode":[{"orders":3531,"delivered_orders":2658,"returned_orders":873,"return_rate_pct":24.72,"net_sales":432863.02,"cogs":304479.0,"discount_given":77073.98,"return_cost_leakage":20443.16,"net_profit":87989.12,"profit_margin_pct":20.33,"aov":162.85,"payment_mode":"COD","order_share_pct":26.8},{"orders":1399,"delivered_orders":1299,"returned_orders":100,"return_rate_pct":7.15,"net_sales":218528.42,"cogs":155122.0,"discount_given":37609.58,"return_cost_leakage":2369.65,"net_profit":51255.4,"profit_margin_pct":23.45,"aov":168.23,"payment_mode":"Net Banking","order_share_pct":10.6},{"orders":3548,"delivered_orders":3285,"returned_orders":263,"return_rate_pct":7.41,"net_sales":553498.53,"cogs":391718.5,"discount_given":97071.47,"return_cost_leakage":6120.11,"net_profit":131024.3,"profit_margin_pct":23.67,"aov":168.49,"payment_mode":"Credit/Debit Card","order_share_pct":26.9},{"orders":4722,"delivered_orders":4412,"returned_orders":310,"return_rate_pct":6.57,"net_sales":713526.81,"cogs":507328.0,"discount_given":129615.19,"return_cost_leakage":7238.38,"net_profit":165811.75,"profit_margin_pct":23.24,"aov":161.72,"payment_mode":"UPI","order_share_pct":35.8}],"region_category_monthly":[{"orders":55,"delivered_orders":53,"returned_orders":2,"return_rate_pct":3.64,"net_sales":3787.88,"cogs":1577.0,"discount_given":231.12,"return_cost_leakage":43.25,"net_profit":1772.24,"profit_margin_pct":46.79,"aov":71.47,"region":"West","category":"Beauty & Personal Care","order_month":"2025-01"},{"orders":58,"delivered_orders":54,"returned_orders":4,"return_rate_pct":6.9,"net_sales":3824.11,"cogs":1636.0,"discount_given":278.89,"return_cost_leakage":95.7,"net_profit":1692.07,"profit_margin_pct":44.25,"aov":70.82,"region":"West","category":"Beauty & Personal Care","order_month":"2025-02"},{"orders":70,"delivered_orders":63,"returned_orders":7,"return_rate_pct":10.0,"net_sales":4760.19,"cogs":2133.0,"discount_given":552.81,"return_cost_leakage":172.11,"net_profit":1973.28,"profit_margin_pct":41.45,"aov":75.56,"region":"West","category":"Beauty & Personal Care","order_month":"2025-03"},{"orders":42,"delivered_orders":38,"returned_orders":4,"return_rate_pct":9.52,"net_sales":2625.19,"cogs":1133.0,"discount_given":202.81,"return_cost_leakage":94.47,"net_profit":1106.56,"profit_margin_pct":42.15,"aov":69.08,"region":"West","category":"Beauty & Personal Care","order_month":"2025-04"},{"orders":68,"delivered_orders":61,"returned_orders":7,"return_rate_pct":10.29,"net_sales":4971.53,"cogs":2229.0,"discount_given":446.47,"return_cost_leakage":158.73,"net_profit":2131.08,"profit_margin_pct":42.87,"aov":81.5,"region":"West","category":"Beauty & Personal Care","order_month":"2025-05"},{"orders":58,"delivered_orders":54,"returned_orders":4,"return_rate_pct":6.9,"net_sales":3601.5,"cogs":1546.5,"discount_given":332.5,"return_cost_leakage":99.95,"net_profit":1548.51,"profit_margin_pct":43.0,"aov":66.69,"region":"West","category":"Beauty & Personal Care","order_month":"2025-06"},{"orders":60,"delivered_orders":58,"returned_orders":2,"return_rate_pct":3.33,"net_sales":3589.0,"cogs":1536.0,"discount_given":392.0,"return_cost_leakage":49.22,"net_profit":1580.25,"profit_margin_pct":44.03,"aov":61.88,"region":"West","category":"Beauty & Personal Care","order_month":"2025-07"},{"orders":68,"delivered_orders":62,"returned_orders":6,"return_rate_pct":8.82,"net_sales":5557.38,"cogs":2517.0,"discount_given":502.62,"return_cost_leakage":139.27,"net_profit":2428.28,"profit_margin_pct":43.69,"aov":89.64,"region":"West","category":"Beauty & Personal Care","order_month":"2025-08"},{"orders":59,"delivered_orders":57,"returned_orders":2,"return_rate_pct":3.39,"net_sales":4563.88,"cogs":2071.0,"discount_given":482.12,"return_cost_leakage":48.62,"net_profit":2027.72,"profit_margin_pct":44.43,"aov":80.07,"region":"West","category":"Beauty & Personal Care","order_month":"2025-09"},{"orders":91,"delivered_orders":84,"returned_orders":7,"return_rate_pct":7.69,"net_sales":6064.43,"cogs":2578.0,"discount_given":449.57,"return_cost_leakage":150.6,"net_profit":2698.85,"profit_margin_pct":44.5,"aov":72.2,"region":"West","category":"Beauty & Personal Care","order_month":"2025-10"},{"orders":83,"delivered_orders":78,"returned_orders":5,"return_rate_pct":6.02,"net_sales":5963.92,"cogs":2607.0,"discount_given":450.08,"return_cost_leakage":122.23,"net_profit":2639.78,"profit_margin_pct":44.26,"aov":76.46,"region":"West","category":"Beauty & Personal Care","order_month":"2025-11"},{"orders":76,"delivered_orders":72,"returned_orders":4,"return_rate_pct":5.26,"net_sales":5046.57,"cogs":2121.5,"discount_given":455.43,"return_cost_leakage":94.28,"net_profit":2280.2,"profit_margin_pct":45.18,"aov":70.09,"region":"West","category":"Beauty & Personal Care","order_month":"2025-12"},{"orders":39,"delivered_orders":35,"returned_orders":4,"return_rate_pct":10.26,"net_sales":8190.13,"cogs":5471.0,"discount_given":827.87,"return_cost_leakage":86.31,"net_profit":2382.1,"profit_margin_pct":29.09,"aov":234.0,"region":"West","category":"Electronics","order_month":"2025-01"},{"orders":54,"delivered_orders":48,"returned_orders":6,"return_rate_pct":11.11,"net_sales":8342.56,"cogs":5300.0,"discount_given":774.44,"return_cost_leakage":138.86,"net_profit":2547.99,"profit_margin_pct":30.54,"aov":173.8,"region":"West","category":"Electronics","order_month":"2025-02"},{"orders":62,"delivered_orders":54,"returned_orders":8,"return_rate_pct":12.9,"net_sales":10538.97,"cogs":7091.0,"discount_given":1459.03,"return_cost_leakage":191.26,"net_profit":2858.25,"profit_margin_pct":27.12,"aov":195.17,"region":"West","category":"Electronics","order_month":"2025-03"},{"orders":60,"delivered_orders":53,"returned_orders":7,"return_rate_pct":11.67,"net_sales":10441.17,"cogs":7021.0,"discount_given":1174.83,"return_cost_leakage":161.99,"net_profit":2850.57,"profit_margin_pct":27.3,"aov":197.0,"region":"West","category":"Electronics","order_month":"2025-04"},{"orders":74,"delivered_orders":68,"returned_orders":6,"return_rate_pct":8.11,"net_sales":14080.68,"cogs":9417.0,"discount_given":1556.32,"return_cost_leakage":146.73,"net_profit":4009.57,"profit_margin_pct":28.48,"aov":207.07,"region":"West","category":"Electronics","order_month":"2025-05"},{"orders":59,"delivered_orders":50,"returned_orders":9,"return_rate_pct":15.25,"net_sales":10978.49,"cogs":7406.0,"discount_given":1234.51,"return_cost_leakage":210.68,"net_profit":2985.56,"profit_margin_pct":27.19,"aov":219.57,"region":"West","category":"Electronics","order_month":"2025-06"},{"orders":70,"delivered_orders":63,"returned_orders":7,"return_rate_pct":10.0,"net_sales":11944.7,"cogs":8041.0,"discount_given":1609.3,"return_cost_leakage":163.66,"net_profit":3260.82,"profit_margin_pct":27.3,"aov":189.6,"region":"West","category":"Electronics","order_month":"2025-07"},{"orders":62,"delivered_orders":57,"returned_orders":5,"return_rate_pct":8.06,"net_sales":11614.25,"cogs":7363.0,"discount_given":856.75,"return_cost_leakage":122.72,"net_profit":3700.69,"profit_margin_pct":31.86,"aov":203.76,"region":"West","category":"Electronics","order_month":"2025-08"},{"orders":66,"delivered_orders":62,"returned_orders":4,"return_rate_pct":6.06,"net_sales":10625.25,"cogs":7014.0,"discount_given":1236.75,"return_cost_leakage":95.99,"net_profit":3049.58,"profit_margin_pct":28.7,"aov":171.38,"region":"West","category":"Electronics","order_month":"2025-09"},{"orders":72,"delivered_orders":67,"returned_orders":5,"return_rate_pct":6.94,"net_sales":12223.03,"cogs":7958.0,"discount_given":1228.97,"return_cost_leakage":120.16,"net_profit":3641.51,"profit_margin_pct":29.79,"aov":182.43,"region":"West","category":"Electronics","order_month":"2025-10"},{"orders":81,"delivered_orders":78,"returned_orders":3,"return_rate_pct":3.7,"net_sales":17946.57,"cogs":11507.0,"discount_given":1326.43,"return_cost_leakage":71.94,"net_profit":5797.88,"profit_margin_pct":32.31,"aov":230.08,"region":"West","category":"Electronics","order_month":"2025-11"},{"orders":82,"delivered_orders":71,"returned_orders":11,"return_rate_pct":13.41,"net_sales":13147.63,"cogs":8849.0,"discount_given":1763.37,"return_cost_leakage":262.67,"net_profit":3501.37,"profit_margin_pct":26.63,"aov":185.18,"region":"West","category":"Electronics","order_month":"2025-12"},{"orders":71,"delivered_orders":57,"returned_orders":14,"return_rate_pct":19.72,"net_sales":7949.34,"cogs":4750.0,"discount_given":1005.66,"return_cost_leakage":324.59,"net_profit":2450.9,"profit_margin_pct":30.83,"aov":139.46,"region":"West","category":"Apparel","order_month":"2025-01"},{"orders":73,"delivered_orders":64,"returned_orders":9,"return_rate_pct":12.33,"net_sales":9604.09,"cogs":5864.0,"discount_given":1447.91,"return_cost_leakage":209.1,"net_profit":3038.07,"profit_margin_pct":31.63,"aov":150.06,"region":"West","category":"Apparel","order_month":"2025-02"},{"orders":57,"delivered_orders":48,"returned_orders":9,"return_rate_pct":15.79,"net_sales":6863.27,"cogs":4231.0,"discount_given":1110.73,"return_cost_leakage":211.03,"net_profit":2057.84,"profit_margin_pct":29.98,"aov":142.98,"region":"West","category":"Apparel","order_month":"2025-03"},{"orders":82,"delivered_orders":74,"returned_orders":8,"return_rate_pct":9.76,"net_sales":9554.87,"cogs":5785.0,"discount_given":1324.13,"return_cost_leakage":189.19,"net_profit":2999.75,"profit_margin_pct":31.39,"aov":129.12,"region":"West","category":"Apparel","order_month":"2025-04"},{"orders":69,"delivered_orders":60,"returned_orders":9,"return_rate_pct":13.04,"net_sales":8484.48,"cogs":5384.0,"discount_given":1621.52,"return_cost_leakage":211.39,"net_profit":2441.67,"profit_margin_pct":28.78,"aov":141.41,"region":"West","category":"Apparel","order_month":"2025-05"},{"orders":72,"delivered_orders":64,"returned_orders":8,"return_rate_pct":11.11,"net_sales":8611.39,"cogs":5189.0,"discount_given":1206.61,"return_cost_leakage":192.47,"net_profit":2731.44,"profit_margin_pct":31.72,"aov":134.55,"region":"West","category":"Apparel","order_month":"2025-06"},{"orders":83,"delivered_orders":67,"returned_orders":16,"return_rate_pct":19.28,"net_sales":9864.61,"cogs":6094.0,"discount_given":1554.39,"return_cost_leakage":354.38,"net_profit":2909.01,"profit_margin_pct":29.49,"aov":147.23,"region":"West","category":"Apparel","order_month":"2025-07"},{"orders":69,"delivered_orders":59,"returned_orders":10,"return_rate_pct":14.49,"net_sales":8986.18,"cogs":5499.0,"discount_given":1281.82,"return_cost_leakage":229.88,"net_profit":2829.33,"profit_margin_pct":31.49,"aov":152.31,"region":"West","category":"Apparel","order_month":"2025-08"},{"orders":73,"delivered_orders":63,"returned_orders":10,"return_rate_pct":13.7,"net_sales":8534.61,"cogs":5304.0,"discount_given":1453.39,"return_cost_leakage":226.04,"net_profit":2529.5,"profit_margin_pct":29.64,"aov":135.47,"region":"West","category":"Apparel","order_month":"2025-09"},{"orders":109,"delivered_orders":93,"returned_orders":16,"return_rate_pct":14.68,"net_sales":10979.15,"cogs":6649.0,"discount_given":1592.85,"return_cost_leakage":379.34,"net_profit":3251.72,"profit_margin_pct":29.62,"aov":118.06,"region":"West","category":"Apparel","order_month":"2025-10"},{"orders":103,"delivered_orders":86,"returned_orders":17,"return_rate_pct":16.5,"net_sales":12279.52,"cogs":7621.0,"discount_given":1975.48,"return_cost_leakage":404.4,"net_profit":3602.96,"profit_margin_pct":29.34,"aov":142.79,"region":"West","category":"Apparel","order_month":"2025-11"},{"orders":102,"delivered_orders":93,"returned_orders":9,"return_rate_pct":8.82,"net_sales":13808.68,"cogs":8418.0,"discount_given":1982.32,"return_cost_leakage":212.69,"net_profit":4491.39,"profit_margin_pct":32.53,"aov":148.48,"region":"West","category":"Apparel","order_month":"2025-12"},{"orders":44,"delivered_orders":41,"returned_orders":3,"return_rate_pct":6.82,"net_sales":7639.89,"cogs":6527.0,"discount_given":2090.11,"return_cost_leakage":71.73,"net_profit":737.21,"profit_margin_pct":9.65,"aov":186.34,"region":"West","category":"Appliances","order_month":"2025-01"},{"orders":41,"delivered_orders":37,"returned_orders":4,"return_rate_pct":9.76,"net_sales":5900.88,"cogs":5418.0,"discount_given":2234.12,"return_cost_leakage":91.12,"net_profit":110.05,"profit_margin_pct":1.86,"aov":159.48,"region":"West","category":"Appliances","order_month":"2025-02"},{"orders":33,"delivered_orders":28,"returned_orders":5,"return_rate_pct":15.15,"net_sales":5076.13,"cogs":4258.0,"discount_given":1321.87,"return_cost_leakage":111.06,"net_profit":498.14,"profit_margin_pct":9.81,"aov":181.29,"region":"West","category":"Appliances","order_month":"2025-03"},{"orders":34,"delivered_orders":30,"returned_orders":4,"return_rate_pct":11.76,"net_sales":7050.87,"cogs":5667.0,"discount_given":1380.13,"return_cost_leakage":92.77,"net_profit":1072.03,"profit_margin_pct":15.2,"aov":235.03,"region":"West","category":"Appliances","order_month":"2025-04"},{"orders":40,"delivered_orders":38,"returned_orders":2,"return_rate_pct":5.0,"net_sales":8191.77,"cogs":6625.0,"discount_given":1641.23,"return_cost_leakage":44.51,"net_profit":1236.98,"profit_margin_pct":15.1,"aov":215.57,"region":"West","category":"Appliances","order_month":"2025-05"},{"orders":38,"delivered_orders":34,"returned_orders":4,"return_rate_pct":10.53,"net_sales":6171.45,"cogs":4944.0,"discount_given":1232.55,"return_cost_leakage":95.46,"net_profit":871.36,"profit_margin_pct":14.12,"aov":181.51,"region":"West","category":"Appliances","order_month":"2025-06"},{"orders":28,"delivered_orders":24,"returned_orders":4,"return_rate_pct":14.29,"net_sales":4724.13,"cogs":3925.0,"discount_given":1089.87,"return_cost_leakage":95.37,"net_profit":531.28,"profit_margin_pct":11.25,"aov":196.84,"region":"West","category":"Appliances","order_month":"2025-07"},{"orders":47,"delivered_orders":44,"returned_orders":3,"return_rate_pct":6.38,"net_sales":10202.83,"cogs":9007.0,"discount_given":3193.17,"return_cost_leakage":71.71,"net_profit":798.5,"profit_margin_pct":7.83,"aov":231.88,"region":"West","category":"Appliances","order_month":"2025-08"},{"orders":33,"delivered_orders":29,"returned_orders":4,"return_rate_pct":12.12,"net_sales":5590.29,"cogs":4600.0,"discount_given":1260.71,"return_cost_leakage":96.4,"net_profit":673.62,"profit_margin_pct":12.05,"aov":192.77,"region":"West","category":"Appliances","order_month":"2025-09"},{"orders":49,"delivered_orders":46,"returned_orders":3,"return_rate_pct":6.12,"net_sales":7581.73,"cogs":6954.0,"discount_given":2779.27,"return_cost_leakage":70.95,"net_profit":193.33,"profit_margin_pct":2.55,"aov":164.82,"region":"West","category":"Appliances","order_month":"2025-10"},{"orders":46,"delivered_orders":43,"returned_orders":3,"return_rate_pct":6.52,"net_sales":9374.12,"cogs":7517.0,"discount_given":1827.88,"return_cost_leakage":71.29,"net_profit":1467.65,"profit_margin_pct":15.66,"aov":218.0,"region":"West","category":"Appliances","order_month":"2025-11"},{"orders":46,"delivered_orders":36,"returned_orders":10,"return_rate_pct":21.74,"net_sales":7548.55,"cogs":6540.0,"discount_given":2183.45,"return_cost_leakage":234.34,"net_profit":510.4,"profit_margin_pct":6.76,"aov":209.68,"region":"West","category":"Appliances","order_month":"2025-12"},{"orders":59,"delivered_orders":57,"returned_orders":2,"return_rate_pct":3.39,"net_sales":14249.58,"cogs":11780.0,"discount_given":3057.42,"return_cost_leakage":48.07,"net_profit":2010.83,"profit_margin_pct":14.11,"aov":249.99,"region":"West","category":"Home & Furniture","order_month":"2025-01"},{"orders":49,"delivered_orders":42,"returned_orders":7,"return_rate_pct":14.29,"net_sales":8776.23,"cogs":7310.0,"discount_given":1929.77,"return_cost_leakage":158.63,"net_profit":990.02,"profit_margin_pct":11.28,"aov":208.96,"region":"West","category":"Home & Furniture","order_month":"2025-02"},{"orders":45,"delivered_orders":43,"returned_orders":2,"return_rate_pct":4.44,"net_sales":7930.84,"cogs":7032.0,"discount_given":2413.16,"return_cost_leakage":46.3,"net_profit":535.77,"profit_margin_pct":6.76,"aov":184.44,"region":"West","category":"Home & Furniture","order_month":"2025-03"},{"orders":46,"delivered_orders":41,"returned_orders":5,"return_rate_pct":10.87,"net_sales":10350.22,"cogs":8879.0,"discount_given":2565.78,"return_cost_leakage":118.33,"net_profit":1041.87,"profit_margin_pct":10.07,"aov":252.44,"region":"West","category":"Home & Furniture","order_month":"2025-04"},{"orders":49,"delivered_orders":43,"returned_orders":6,"return_rate_pct":12.24,"net_sales":10168.06,"cogs":8485.0,"discount_given":2274.94,"return_cost_leakage":142.68,"net_profit":1208.39,"profit_margin_pct":11.88,"aov":236.47,"region":"West","category":"Home & Furniture","order_month":"2025-05"},{"orders":49,"delivered_orders":45,"returned_orders":4,"return_rate_pct":8.16,"net_sales":9043.86,"cogs":7200.0,"discount_given":1572.14,"return_cost_leakage":91.11,"net_profit":1410.77,"profit_margin_pct":15.6,"aov":200.97,"region":"West","category":"Home & Furniture","order_month":"2025-06"},{"orders":53,"delivered_orders":48,"returned_orders":5,"return_rate_pct":9.43,"net_sales":10321.68,"cogs":8530.0,"discount_given":2164.32,"return_cost_leakage":108.01,"net_profit":1319.2,"profit_margin_pct":12.78,"aov":215.03,"region":"West","category":"Home & Furniture","order_month":"2025-07"},{"orders":48,"delivered_orders":45,"returned_orders":3,"return_rate_pct":6.25,"net_sales":10589.54,"cogs":9274.0,"discount_given":2945.46,"return_cost_leakage":71.42,"net_profit":901.48,"profit_margin_pct":8.51,"aov":235.32,"region":"West","category":"Home & Furniture","order_month":"2025-08"},{"orders":72,"delivered_orders":65,"returned_orders":7,"return_rate_pct":9.72,"net_sales":11624.52,"cogs":10122.0,"discount_given":3274.48,"return_cost_leakage":166.73,"net_profit":848.22,"profit_margin_pct":7.3,"aov":178.84,"region":"West","category":"Home & Furniture","order_month":"2025-09"},{"orders":66,"delivered_orders":60,"returned_orders":6,"return_rate_pct":9.09,"net_sales":13039.53,"cogs":10694.0,"discount_given":2658.47,"return_cost_leakage":136.56,"net_profit":1760.55,"profit_margin_pct":13.5,"aov":217.33,"region":"West","category":"Home & Furniture","order_month":"2025-10"},{"orders":72,"delivered_orders":66,"returned_orders":6,"return_rate_pct":8.33,"net_sales":14999.24,"cogs":12603.0,"discount_given":3526.76,"return_cost_leakage":146.54,"net_profit":1747.79,"profit_margin_pct":11.65,"aov":227.26,"region":"West","category":"Home & Furniture","order_month":"2025-11"},{"orders":77,"delivered_orders":67,"returned_orders":10,"return_rate_pct":12.99,"net_sales":12390.37,"cogs":10246.0,"discount_given":2675.63,"return_cost_leakage":232.02,"net_profit":1403.25,"profit_margin_pct":11.33,"aov":184.93,"region":"West","category":"Home & Furniture","order_month":"2025-12"},{"orders":51,"delivered_orders":45,"returned_orders":6,"return_rate_pct":11.76,"net_sales":3293.65,"cogs":1452.0,"discount_given":370.35,"return_cost_leakage":140.71,"net_profit":1366.85,"profit_margin_pct":41.5,"aov":73.19,"region":"South","category":"Beauty & Personal Care","order_month":"2025-01"},{"orders":54,"delivered_orders":52,"returned_orders":2,"return_rate_pct":3.7,"net_sales":3315.02,"cogs":1426.0,"discount_given":304.98,"return_cost_leakage":53.68,"net_profit":1467.11,"profit_margin_pct":44.26,"aov":63.75,"region":"South","category":"Beauty & Personal Care","order_month":"2025-02"},{"orders":62,"delivered_orders":57,"returned_orders":5,"return_rate_pct":8.06,"net_sales":4905.57,"cogs":2150.5,"discount_given":468.43,"return_cost_leakage":103.43,"net_profit":2222.81,"profit_margin_pct":45.31,"aov":86.06,"region":"South","category":"Beauty & Personal Care","order_month":"2025-03"},{"orders":59,"delivered_orders":54,"returned_orders":5,"return_rate_pct":8.47,"net_sales":4580.41,"cogs":1996.5,"discount_given":329.59,"return_cost_leakage":118.85,"net_profit":2058.28,"profit_margin_pct":44.94,"aov":84.82,"region":"South","category":"Beauty & Personal Care","order_month":"2025-04"},{"orders":57,"delivered_orders":54,"returned_orders":3,"return_rate_pct":5.26,"net_sales":4224.5,"cogs":1827.5,"discount_given":240.5,"return_cost_leakage":78.58,"net_profit":1924.4,"profit_margin_pct":45.55,"aov":78.23,"region":"South","category":"Beauty & Personal Care","order_month":"2025-05"},{"orders":41,"delivered_orders":41,"returned_orders":0,"return_rate_pct":0.0,"net_sales":3285.49,"cogs":1362.0,"discount_given":192.51,"return_cost_leakage":0.0,"net_profit":1623.07,"profit_margin_pct":49.4,"aov":80.13,"region":"South","category":"Beauty & Personal Care","order_month":"2025-06"},{"orders":69,"delivered_orders":66,"returned_orders":3,"return_rate_pct":4.35,"net_sales":5867.24,"cogs":2541.0,"discount_given":420.76,"return_cost_leakage":71.43,"net_profit":2767.75,"profit_margin_pct":47.17,"aov":88.9,"region":"South","category":"Beauty & Personal Care","order_month":"2025-07"},{"orders":58,"delivered_orders":56,"returned_orders":2,"return_rate_pct":3.45,"net_sales":4051.21,"cogs":1694.5,"discount_given":286.79,"return_cost_leakage":44.86,"net_profit":1892.21,"profit_margin_pct":46.71,"aov":72.34,"region":"South","category":"Beauty & Personal Care","order_month":"2025-08"},{"orders":52,"delivered_orders":49,"returned_orders":3,"return_rate_pct":5.77,"net_sales":3414.36,"cogs":1430.5,"discount_given":248.64,"return_cost_leakage":68.06,"net_profit":1547.88,"profit_margin_pct":45.33,"aov":69.68,"region":"South","category":"Beauty & Personal Care","order_month":"2025-09"},{"orders":82,"delivered_orders":79,"returned_orders":3,"return_rate_pct":3.66,"net_sales":5619.47,"cogs":2487.5,"discount_given":647.53,"return_cost_leakage":71.74,"net_profit":2472.6,"profit_margin_pct":44.0,"aov":71.13,"region":"South","category":"Beauty & Personal Care","order_month":"2025-10"},{"orders":89,"delivered_orders":85,"returned_orders":4,"return_rate_pct":4.49,"net_sales":5562.17,"cogs":2299.0,"discount_given":417.83,"return_cost_leakage":87.94,"net_profit":2527.77,"profit_margin_pct":45.45,"aov":65.44,"region":"South","category":"Beauty & Personal Care","order_month":"2025-11"},{"orders":94,"delivered_orders":90,"returned_orders":4,"return_rate_pct":4.26,"net_sales":7168.47,"cogs":3126.5,"discount_given":624.53,"return_cost_leakage":93.46,"net_profit":3278.39,"profit_margin_pct":45.73,"aov":79.65,"region":"South","category":"Beauty & Personal Care","order_month":"2025-12"},{"orders":77,"delivered_orders":73,"returned_orders":4,"return_rate_pct":5.19,"net_sales":15166.49,"cogs":10075.0,"discount_given":1552.51,"return_cost_leakage":95.22,"net_profit":4463.5,"profit_margin_pct":29.43,"aov":207.76,"region":"South","category":"Electronics","order_month":"2025-01"},{"orders":53,"delivered_orders":50,"returned_orders":3,"return_rate_pct":5.66,"net_sales":10056.08,"cogs":6531.0,"discount_given":886.92,"return_cost_leakage":63.92,"net_profit":3087.98,"profit_margin_pct":30.71,"aov":201.12,"region":"South","category":"Electronics","order_month":"2025-02"},{"orders":53,"delivered_orders":48,"returned_orders":5,"return_rate_pct":9.43,"net_sales":9040.59,"cogs":6053.0,"discount_given":1169.41,"return_cost_leakage":122.17,"net_profit":2502.29,"profit_margin_pct":27.68,"aov":188.35,"region":"South","category":"Electronics","order_month":"2025-03"},{"orders":55,"delivered_orders":51,"returned_orders":4,"return_rate_pct":7.27,"net_sales":10680.89,"cogs":7178.0,"discount_given":1133.11,"return_cost_leakage":93.72,"net_profit":3046.44,"profit_margin_pct":28.52,"aov":209.43,"region":"South","category":"Electronics","order_month":"2025-04"},{"orders":85,"delivered_orders":77,"returned_orders":8,"return_rate_pct":9.41,"net_sales":16674.92,"cogs":11501.0,"discount_given":2460.08,"return_cost_leakage":188.74,"net_profit":4414.26,"profit_margin_pct":26.47,"aov":216.56,"region":"South","category":"Electronics","order_month":"2025-05"},{"orders":71,"delivered_orders":66,"returned_orders":5,"return_rate_pct":7.04,"net_sales":12262.72,"cogs":7975.0,"discount_given":1349.28,"return_cost_leakage":114.65,"net_profit":3674.16,"profit_margin_pct":29.96,"aov":185.8,"region":"South","category":"Electronics","order_month":"2025-06"},{"orders":72,"delivered_orders":65,"returned_orders":7,"return_rate_pct":9.72,"net_sales":13878.33,"cogs":8745.0,"discount_given":704.67,"return_cost_leakage":160.03,"net_profit":4496.61,"profit_margin_pct":32.4,"aov":213.51,"region":"South","category":"Electronics","order_month":"2025-07"},{"orders":67,"delivered_orders":60,"returned_orders":7,"return_rate_pct":10.45,"net_sales":11017.69,"cogs":7343.0,"discount_given":1335.31,"return_cost_leakage":162.44,"net_profit":3046.58,"profit_margin_pct":27.65,"aov":183.63,"region":"South","category":"Electronics","order_month":"2025-08"},{"orders":62,"delivered_orders":55,"returned_orders":7,"return_rate_pct":11.29,"net_sales":10950.46,"cogs":7249.0,"discount_given":1173.54,"return_cost_leakage":165.02,"net_profit":3131.24,"profit_margin_pct":28.59,"aov":199.1,"region":"South","category":"Electronics","order_month":"2025-09"},{"orders":85,"delivered_orders":75,"returned_orders":10,"return_rate_pct":11.76,"net_sales":15567.17,"cogs":10126.0,"discount_given":1550.83,"return_cost_leakage":234.47,"net_profit":4645.32,"profit_margin_pct":29.84,"aov":207.56,"region":"South","category":"Electronics","order_month":"2025-10"},{"orders":84,"delivered_orders":77,"returned_orders":7,"return_rate_pct":8.33,"net_sales":14360.12,"cogs":9453.0,"discount_given":1633.88,"return_cost_leakage":160.52,"net_profit":4155.68,"profit_margin_pct":28.94,"aov":186.5,"region":"South","category":"Electronics","order_month":"2025-11"},{"orders":80,"delivered_orders":72,"returned_orders":8,"return_rate_pct":10.0,"net_sales":14725.98,"cogs":9928.0,"discount_given":1913.02,"return_cost_leakage":187.29,"net_profit":4060.01,"profit_margin_pct":27.57,"aov":204.53,"region":"South","category":"Electronics","order_month":"2025-12"},{"orders":76,"delivered_orders":69,"returned_orders":7,"return_rate_pct":9.21,"net_sales":10431.29,"cogs":6395.0,"discount_given":1523.71,"return_cost_leakage":155.11,"net_profit":3371.42,"profit_margin_pct":32.32,"aov":151.18,"region":"South","category":"Apparel","order_month":"2025-01"},{"orders":64,"delivered_orders":59,"returned_orders":5,"return_rate_pct":7.81,"net_sales":9542.64,"cogs":5610.0,"discount_given":886.36,"return_cost_leakage":112.57,"net_profit":3374.56,"profit_margin_pct":35.36,"aov":161.74,"region":"South","category":"Apparel","order_month":"2025-02"},{"orders":73,"delivered_orders":64,"returned_orders":9,"return_rate_pct":12.33,"net_sales":8845.73,"cogs":5477.0,"discount_given":1427.27,"return_cost_leakage":211.36,"net_profit":2673.34,"profit_margin_pct":30.22,"aov":138.21,"region":"South","category":"Apparel","order_month":"2025-03"},{"orders":58,"delivered_orders":52,"returned_orders":6,"return_rate_pct":10.34,"net_sales":7569.72,"cogs":4548.0,"discount_given":924.28,"return_cost_leakage":145.88,"net_profit":2482.99,"profit_margin_pct":32.8,"aov":145.57,"region":"South","category":"Apparel","order_month":"2025-04"},{"orders":72,"delivered_orders":67,"returned_orders":5,"return_rate_pct":6.94,"net_sales":9394.28,"cogs":5901.0,"discount_given":1613.72,"return_cost_leakage":113.47,"net_profit":2867.52,"profit_margin_pct":30.52,"aov":140.21,"region":"South","category":"Apparel","order_month":"2025-05"},{"orders":90,"delivered_orders":77,"returned_orders":13,"return_rate_pct":14.44,"net_sales":12137.2,"cogs":7403.0,"discount_given":1722.8,"return_cost_leakage":317.2,"net_profit":3837.36,"profit_margin_pct":31.62,"aov":157.63,"region":"South","category":"Apparel","order_month":"2025-06"},{"orders":76,"delivered_orders":68,"returned_orders":8,"return_rate_pct":10.53,"net_sales":9481.85,"cogs":5770.0,"discount_given":1371.15,"return_cost_leakage":184.23,"net_profit":3020.48,"profit_margin_pct":31.86,"aov":139.44,"region":"South","category":"Apparel","order_month":"2025-07"},{"orders":79,"delivered_orders":69,"returned_orders":10,"return_rate_pct":12.66,"net_sales":10617.59,"cogs":6592.0,"discount_given":1722.41,"return_cost_leakage":236.62,"net_profit":3268.95,"profit_margin_pct":30.79,"aov":153.88,"region":"South","category":"Apparel","order_month":"2025-08"},{"orders":85,"delivered_orders":72,"returned_orders":13,"return_rate_pct":15.29,"net_sales":9934.43,"cogs":6149.0,"discount_given":1565.57,"return_cost_leakage":310.48,"net_profit":2929.14,"profit_margin_pct":29.48,"aov":137.98,"region":"South","category":"Apparel","order_month":"2025-09"},{"orders":82,"delivered_orders":72,"returned_orders":10,"return_rate_pct":12.2,"net_sales":11097.52,"cogs":7124.0,"discount_given":2239.48,"return_cost_leakage":237.27,"net_profit":3191.17,"profit_margin_pct":28.76,"aov":154.13,"region":"South","category":"Apparel","order_month":"2025-10"},{"orders":99,"delivered_orders":90,"returned_orders":9,"return_rate_pct":9.09,"net_sales":12415.23,"cogs":7818.0,"discount_given":2213.77,"return_cost_leakage":213.05,"net_profit":3712.47,"profit_margin_pct":29.9,"aov":137.95,"region":"South","category":"Apparel","order_month":"2025-11"},{"orders":100,"delivered_orders":87,"returned_orders":13,"return_rate_pct":13.0,"net_sales":11835.43,"cogs":7158.0,"discount_given":1620.57,"return_cost_leakage":312.0,"net_profit":3696.73,"profit_margin_pct":31.23,"aov":136.04,"region":"South","category":"Apparel","order_month":"2025-12"},{"orders":35,"delivered_orders":30,"returned_orders":5,"return_rate_pct":14.29,"net_sales":6988.61,"cogs":6228.0,"discount_given":2233.39,"return_cost_leakage":118.72,"net_profit":407.25,"profit_margin_pct":5.83,"aov":232.95,"region":"South","category":"Appliances","order_month":"2025-01"},{"orders":40,"delivered_orders":36,"returned_orders":4,"return_rate_pct":10.0,"net_sales":9152.41,"cogs":7644.0,"discount_given":2235.59,"return_cost_leakage":84.97,"net_profit":1147.86,"profit_margin_pct":12.54,"aov":254.23,"region":"South","category":"Appliances","order_month":"2025-02"},{"orders":21,"delivered_orders":18,"returned_orders":3,"return_rate_pct":14.29,"net_sales":3190.61,"cogs":2649.0,"discount_given":781.39,"return_cost_leakage":67.82,"net_profit":344.74,"profit_margin_pct":10.8,"aov":177.26,"region":"South","category":"Appliances","order_month":"2025-03"},{"orders":46,"delivered_orders":43,"returned_orders":3,"return_rate_pct":6.52,"net_sales":9131.5,"cogs":7185.0,"discount_given":1572.5,"return_cost_leakage":74.33,"net_profit":1536.21,"profit_margin_pct":16.82,"aov":212.36,"region":"South","category":"Appliances","order_month":"2025-04"},{"orders":40,"delivered_orders":37,"returned_orders":3,"return_rate_pct":7.5,"net_sales":6606.58,"cogs":5650.0,"discount_given":1822.42,"return_cost_leakage":75.55,"net_profit":593.31,"profit_margin_pct":8.98,"aov":178.56,"region":"South","category":"Appliances","order_month":"2025-05"},{"orders":47,"delivered_orders":42,"returned_orders":5,"return_rate_pct":10.64,"net_sales":6862.47,"cogs":6074.0,"discount_given":2250.53,"return_cost_leakage":102.85,"net_profit":369.66,"profit_margin_pct":5.39,"aov":163.39,"region":"South","category":"Appliances","order_month":"2025-06"},{"orders":31,"delivered_orders":28,"returned_orders":3,"return_rate_pct":9.68,"net_sales":6016.08,"cogs":4805.0,"discount_given":1099.92,"return_cost_leakage":75.36,"net_profit":935.25,"profit_margin_pct":15.55,"aov":214.86,"region":"South","category":"Appliances","order_month":"2025-07"},{"orders":31,"delivered_orders":30,"returned_orders":1,"return_rate_pct":3.23,"net_sales":5803.13,"cogs":4733.0,"discount_given":1242.87,"return_cost_leakage":25.36,"net_profit":823.39,"profit_margin_pct":14.19,"aov":193.44,"region":"South","category":"Appliances","order_month":"2025-08"},{"orders":35,"delivered_orders":32,"returned_orders":3,"return_rate_pct":8.57,"net_sales":7058.65,"cogs":5760.0,"discount_given":1536.35,"return_cost_leakage":73.05,"net_profit":994.75,"profit_margin_pct":14.09,"aov":220.58,"region":"South","category":"Appliances","order_month":"2025-09"},{"orders":52,"delivered_orders":48,"returned_orders":4,"return_rate_pct":7.69,"net_sales":11150.03,"cogs":9210.0,"discount_given":2529.97,"return_cost_leakage":93.51,"net_profit":1483.02,"profit_margin_pct":13.3,"aov":232.29,"region":"South","category":"Appliances","order_month":"2025-10"},{"orders":46,"delivered_orders":41,"returned_orders":5,"return_rate_pct":10.87,"net_sales":6805.94,"cogs":5495.0,"discount_given":1395.06,"return_cost_leakage":116.72,"net_profit":883.43,"profit_margin_pct":12.98,"aov":166.0,"region":"South","category":"Appliances","order_month":"2025-11"},{"orders":47,"delivered_orders":40,"returned_orders":7,"return_rate_pct":14.89,"net_sales":10940.61,"cogs":8919.0,"discount_given":2238.39,"return_cost_leakage":158.18,"net_profit":1571.36,"profit_margin_pct":14.36,"aov":273.52,"region":"South","category":"Appliances","order_month":"2025-12"},{"orders":42,"delivered_orders":40,"returned_orders":2,"return_rate_pct":4.76,"net_sales":9559.07,"cogs":8263.0,"discount_given":2524.93,"return_cost_leakage":47.1,"net_profit":953.32,"profit_margin_pct":9.97,"aov":238.98,"region":"South","category":"Home & Furniture","order_month":"2025-01"},{"orders":48,"delivered_orders":39,"returned_orders":9,"return_rate_pct":18.75,"net_sales":10443.79,"cogs":8906.0,"discount_given":2583.21,"return_cost_leakage":199.65,"net_profit":1030.54,"profit_margin_pct":9.87,"aov":267.79,"region":"South","category":"Home & Furniture","order_month":"2025-02"},{"orders":44,"delivered_orders":41,"returned_orders":3,"return_rate_pct":6.82,"net_sales":8661.27,"cogs":7232.0,"discount_given":1969.73,"return_cost_leakage":66.11,"net_profit":1046.81,"profit_margin_pct":12.09,"aov":211.25,"region":"South","category":"Home & Furniture","order_month":"2025-03"},{"orders":63,"delivered_orders":55,"returned_orders":8,"return_rate_pct":12.7,"net_sales":13419.66,"cogs":11535.0,"discount_given":3514.34,"return_cost_leakage":192.21,"net_profit":1278.39,"profit_margin_pct":9.53,"aov":243.99,"region":"South","category":"Home & Furniture","order_month":"2025-04"},{"orders":53,"delivered_orders":50,"returned_orders":3,"return_rate_pct":5.66,"net_sales":11123.66,"cogs":9316.0,"discount_given":2544.34,"return_cost_leakage":77.38,"net_profit":1353.15,"profit_margin_pct":12.16,"aov":222.47,"region":"South","category":"Home & Furniture","order_month":"2025-05"},{"orders":57,"delivered_orders":56,"returned_orders":1,"return_rate_pct":1.75,"net_sales":12034.9,"cogs":10083.0,"discount_given":2736.1,"return_cost_leakage":21.78,"net_profit":1498.19,"profit_margin_pct":12.45,"aov":214.91,"region":"South","category":"Home & Furniture","order_month":"2025-06"},{"orders":52,"delivered_orders":46,"returned_orders":6,"return_rate_pct":11.54,"net_sales":9620.31,"cogs":8250.0,"discount_given":2531.69,"return_cost_leakage":140.55,"net_profit":891.68,"profit_margin_pct":9.27,"aov":209.14,"region":"South","category":"Home & Furniture","order_month":"2025-07"},{"orders":49,"delivered_orders":46,"returned_orders":3,"return_rate_pct":6.12,"net_sales":10106.53,"cogs":8146.0,"discount_given":1854.47,"return_cost_leakage":71.56,"net_profit":1545.88,"profit_margin_pct":15.3,"aov":219.71,"region":"South","category":"Home & Furniture","order_month":"2025-08"},{"orders":54,"delivered_orders":49,"returned_orders":5,"return_rate_pct":9.26,"net_sales":11927.19,"cogs":10365.0,"discount_given":3244.81,"return_cost_leakage":113.37,"net_profit":1074.14,"profit_margin_pct":9.01,"aov":243.41,"region":"South","category":"Home & Furniture","order_month":"2025-09"},{"orders":62,"delivered_orders":54,"returned_orders":8,"return_rate_pct":12.9,"net_sales":12612.76,"cogs":11050.0,"discount_given":3619.24,"return_cost_leakage":178.13,"net_profit":982.08,"profit_margin_pct":7.79,"aov":233.57,"region":"South","category":"Home & Furniture","order_month":"2025-10"},{"orders":87,"delivered_orders":80,"returned_orders":7,"return_rate_pct":8.05,"net_sales":20772.13,"cogs":16968.0,"discount_given":4106.87,"return_cost_leakage":165.99,"net_profit":3030.86,"profit_margin_pct":14.59,"aov":259.65,"region":"South","category":"Home & Furniture","order_month":"2025-11"},{"orders":70,"delivered_orders":61,"returned_orders":9,"return_rate_pct":12.86,"net_sales":11303.01,"cogs":9501.0,"discount_given":2656.99,"return_cost_leakage":211.26,"net_profit":1138.25,"profit_margin_pct":10.07,"aov":185.3,"region":"South","category":"Home & Furniture","order_month":"2025-12"},{"orders":41,"delivered_orders":38,"returned_orders":3,"return_rate_pct":7.32,"net_sales":2742.28,"cogs":1172.0,"discount_given":214.72,"return_cost_leakage":68.58,"net_profit":1211.05,"profit_margin_pct":44.16,"aov":72.17,"region":"North","category":"Beauty & Personal Care","order_month":"2025-01"},{"orders":51,"delivered_orders":46,"returned_orders":5,"return_rate_pct":9.8,"net_sales":3351.4,"cogs":1478.0,"discount_given":306.6,"return_cost_leakage":112.06,"net_profit":1409.9,"profit_margin_pct":42.07,"aov":72.86,"region":"North","category":"Beauty & Personal Care","order_month":"2025-02"},{"orders":57,"delivered_orders":51,"returned_orders":6,"return_rate_pct":10.53,"net_sales":4539.43,"cogs":1984.5,"discount_given":300.57,"return_cost_leakage":143.45,"net_profit":2026.92,"profit_margin_pct":44.65,"aov":89.01,"region":"North","category":"Beauty & Personal Care","order_month":"2025-03"},{"orders":54,"delivered_orders":51,"returned_orders":3,"return_rate_pct":5.56,"net_sales":4670.98,"cogs":2081.0,"discount_given":362.02,"return_cost_leakage":72.54,"net_profit":2144.27,"profit_margin_pct":45.91,"aov":91.59,"region":"North","category":"Beauty & Personal Care","order_month":"2025-04"},{"orders":53,"delivered_orders":43,"returned_orders":10,"return_rate_pct":18.87,"net_sales":3845.44,"cogs":1632.5,"discount_given":192.56,"return_cost_leakage":246.07,"net_profit":1633.28,"profit_margin_pct":42.47,"aov":89.43,"region":"North","category":"Beauty & Personal Care","order_month":"2025-05"},{"orders":58,"delivered_orders":52,"returned_orders":6,"return_rate_pct":10.34,"net_sales":4299.43,"cogs":1912.0,"discount_given":408.57,"return_cost_leakage":141.77,"net_profit":1866.43,"profit_margin_pct":43.41,"aov":82.68,"region":"North","category":"Beauty & Personal Care","order_month":"2025-06"},{"orders":68,"delivered_orders":63,"returned_orders":5,"return_rate_pct":7.35,"net_sales":5269.23,"cogs":2313.5,"discount_given":372.77,"return_cost_leakage":112.5,"net_profit":2367.0,"profit_margin_pct":44.92,"aov":83.64,"region":"North","category":"Beauty & Personal Care","order_month":"2025-07"},{"orders":45,"delivered_orders":41,"returned_orders":4,"return_rate_pct":8.89,"net_sales":3235.06,"cogs":1358.0,"discount_given":211.94,"return_cost_leakage":91.23,"net_profit":1484.17,"profit_margin_pct":45.88,"aov":78.9,"region":"North","category":"Beauty & Personal Care","order_month":"2025-08"},{"orders":50,"delivered_orders":45,"returned_orders":5,"return_rate_pct":10.0,"net_sales":2948.37,"cogs":1239.0,"discount_given":246.63,"return_cost_leakage":124.16,"net_profit":1251.48,"profit_margin_pct":42.45,"aov":65.52,"region":"North","category":"Beauty & Personal Care","order_month":"2025-09"},{"orders":72,"delivered_orders":65,"returned_orders":7,"return_rate_pct":9.72,"net_sales":3995.65,"cogs":1720.0,"discount_given":382.35,"return_cost_leakage":168.68,"net_profit":1603.11,"profit_margin_pct":40.12,"aov":61.47,"region":"North","category":"Beauty & Personal Care","order_month":"2025-10"},{"orders":56,"delivered_orders":55,"returned_orders":1,"return_rate_pct":1.79,"net_sales":4195.19,"cogs":1805.5,"discount_given":365.81,"return_cost_leakage":23.35,"net_profit":1956.87,"profit_margin_pct":46.65,"aov":76.28,"region":"North","category":"Beauty & Personal Care","order_month":"2025-11"},{"orders":59,"delivered_orders":54,"returned_orders":5,"return_rate_pct":8.47,"net_sales":4114.04,"cogs":1799.0,"discount_given":398.96,"return_cost_leakage":124.59,"net_profit":1781.84,"profit_margin_pct":43.31,"aov":76.19,"region":"North","category":"Beauty & Personal Care","order_month":"2025-12"},{"orders":47,"delivered_orders":36,"returned_orders":11,"return_rate_pct":23.4,"net_sales":6088.99,"cogs":3969.0,"discount_given":675.01,"return_cost_leakage":262.21,"net_profit":1592.39,"profit_margin_pct":26.15,"aov":169.14,"region":"North","category":"Electronics","order_month":"2025-01"},{"orders":48,"delivered_orders":40,"returned_orders":8,"return_rate_pct":16.67,"net_sales":8491.59,"cogs":5680.0,"discount_given":1073.41,"return_cost_leakage":194.57,"net_profit":2321.0,"profit_margin_pct":27.33,"aov":212.29,"region":"North","category":"Electronics","order_month":"2025-02"},{"orders":60,"delivered_orders":53,"returned_orders":7,"return_rate_pct":11.67,"net_sales":8331.87,"cogs":5366.0,"discount_given":865.13,"return_cost_leakage":159.95,"net_profit":2405.93,"profit_margin_pct":28.88,"aov":157.21,"region":"North","category":"Electronics","order_month":"2025-03"},{"orders":46,"delivered_orders":44,"returned_orders":2,"return_rate_pct":4.35,"net_sales":8242.07,"cogs":5443.0,"discount_given":935.93,"return_cost_leakage":49.13,"net_profit":2417.83,"profit_margin_pct":29.34,"aov":187.32,"region":"North","category":"Electronics","order_month":"2025-04"},{"orders":55,"delivered_orders":42,"returned_orders":13,"return_rate_pct":23.64,"net_sales":8303.51,"cogs":5567.0,"discount_given":981.49,"return_cost_leakage":310.7,"net_profit":2124.14,"profit_margin_pct":25.58,"aov":197.7,"region":"North","category":"Electronics","order_month":"2025-05"},{"orders":56,"delivered_orders":52,"returned_orders":4,"return_rate_pct":7.14,"net_sales":11555.57,"cogs":7598.0,"discount_given":963.43,"return_cost_leakage":94.29,"net_profit":3464.52,"profit_margin_pct":29.98,"aov":222.22,"region":"North","category":"Electronics","order_month":"2025-06"},{"orders":65,"delivered_orders":59,"returned_orders":6,"return_rate_pct":9.23,"net_sales":11442.48,"cogs":7557.0,"discount_given":1077.52,"return_cost_leakage":151.29,"net_profit":3283.8,"profit_margin_pct":28.7,"aov":193.94,"region":"North","category":"Electronics","order_month":"2025-07"},{"orders":58,"delivered_orders":52,"returned_orders":6,"return_rate_pct":10.34,"net_sales":11440.46,"cogs":7387.0,"discount_given":868.54,"return_cost_leakage":146.24,"net_profit":3527.11,"profit_margin_pct":30.83,"aov":220.01,"region":"North","category":"Electronics","order_month":"2025-08"},{"orders":64,"delivered_orders":53,"returned_orders":11,"return_rate_pct":17.19,"net_sales":12236.79,"cogs":7981.0,"discount_given":913.21,"return_cost_leakage":255.54,"net_profit":3605.68,"profit_margin_pct":29.47,"aov":230.88,"region":"North","category":"Electronics","order_month":"2025-09"},{"orders":71,"delivered_orders":61,"returned_orders":10,"return_rate_pct":14.08,"net_sales":13756.98,"cogs":9183.0,"discount_given":1309.02,"return_cost_leakage":226.85,"net_profit":3901.43,"profit_margin_pct":28.36,"aov":225.52,"region":"North","category":"Electronics","order_month":"2025-10"},{"orders":83,"delivered_orders":71,"returned_orders":12,"return_rate_pct":14.46,"net_sales":14423.05,"cogs":9228.0,"discount_given":1060.95,"return_cost_leakage":288.42,"net_profit":4362.19,"profit_margin_pct":30.24,"aov":203.14,"region":"North","category":"Electronics","order_month":"2025-11"},{"orders":74,"delivered_orders":60,"returned_orders":14,"return_rate_pct":18.92,"net_sales":13726.26,"cogs":9242.0,"discount_given":1619.74,"return_cost_leakage":329.7,"net_profit":3701.91,"profit_margin_pct":26.97,"aov":228.77,"region":"North","category":"Electronics","order_month":"2025-12"},{"orders":68,"delivered_orders":57,"returned_orders":11,"return_rate_pct":16.18,"net_sales":8032.79,"cogs":4967.0,"discount_given":1249.21,"return_cost_leakage":273.38,"net_profit":2359.75,"profit_margin_pct":29.38,"aov":140.93,"region":"North","category":"Apparel","order_month":"2025-01"},{"orders":63,"delivered_orders":52,"returned_orders":11,"return_rate_pct":17.46,"net_sales":8221.42,"cogs":5148.0,"discount_given":1327.58,"return_cost_leakage":249.71,"net_profit":2441.72,"profit_margin_pct":29.7,"aov":158.1,"region":"North","category":"Apparel","order_month":"2025-02"},{"orders":64,"delivered_orders":53,"returned_orders":11,"return_rate_pct":17.19,"net_sales":7160.1,"cogs":4312.0,"discount_given":930.9,"return_cost_leakage":254.3,"net_profit":2197.42,"profit_margin_pct":30.69,"aov":135.1,"region":"North","category":"Apparel","order_month":"2025-03"},{"orders":67,"delivered_orders":54,"returned_orders":13,"return_rate_pct":19.4,"net_sales":6997.71,"cogs":4193.0,"discount_given":891.29,"return_cost_leakage":293.57,"net_profit":2105.49,"profit_margin_pct":30.09,"aov":129.59,"region":"North","category":"Apparel","order_month":"2025-04"},{"orders":78,"delivered_orders":64,"returned_orders":14,"return_rate_pct":17.95,"net_sales":8978.25,"cogs":5510.0,"discount_given":1317.75,"return_cost_leakage":321.53,"net_profit":2684.18,"profit_margin_pct":29.9,"aov":140.29,"region":"North","category":"Apparel","order_month":"2025-05"},{"orders":53,"delivered_orders":43,"returned_orders":10,"return_rate_pct":18.87,"net_sales":6588.05,"cogs":3982.0,"discount_given":896.95,"return_cost_leakage":246.6,"net_profit":2040.67,"profit_margin_pct":30.98,"aov":153.21,"region":"North","category":"Apparel","order_month":"2025-06"},{"orders":69,"delivered_orders":56,"returned_orders":13,"return_rate_pct":18.84,"net_sales":8632.58,"cogs":5293.0,"discount_given":1274.42,"return_cost_leakage":311.48,"net_profit":2616.48,"profit_margin_pct":30.31,"aov":154.15,"region":"North","category":"Apparel","order_month":"2025-07"},{"orders":65,"delivered_orders":54,"returned_orders":11,"return_rate_pct":16.92,"net_sales":8239.69,"cogs":5118.0,"discount_given":1269.31,"return_cost_leakage":243.73,"net_profit":2466.87,"profit_margin_pct":29.94,"aov":152.59,"region":"North","category":"Apparel","order_month":"2025-08"},{"orders":80,"delivered_orders":65,"returned_orders":15,"return_rate_pct":18.75,"net_sales":9235.45,"cogs":5739.0,"discount_given":1513.55,"return_cost_leakage":349.47,"net_profit":2667.8,"profit_margin_pct":28.89,"aov":142.08,"region":"North","category":"Apparel","order_month":"2025-09"},{"orders":79,"delivered_orders":59,"returned_orders":20,"return_rate_pct":25.32,"net_sales":8688.77,"cogs":5467.0,"discount_given":1555.23,"return_cost_leakage":467.98,"net_profit":2312.55,"profit_margin_pct":26.62,"aov":147.27,"region":"North","category":"Apparel","order_month":"2025-10"},{"orders":102,"delivered_orders":83,"returned_orders":19,"return_rate_pct":18.63,"net_sales":10175.92,"cogs":6210.0,"discount_given":1476.08,"return_cost_leakage":432.62,"net_profit":2915.69,"profit_margin_pct":28.65,"aov":122.6,"region":"North","category":"Apparel","order_month":"2025-11"},{"orders":103,"delivered_orders":85,"returned_orders":18,"return_rate_pct":17.48,"net_sales":13230.86,"cogs":7893.0,"discount_given":1550.14,"return_cost_leakage":428.55,"net_profit":4279.87,"profit_margin_pct":32.35,"aov":155.66,"region":"North","category":"Apparel","order_month":"2025-12"},{"orders":22,"delivered_orders":19,"returned_orders":3,"return_rate_pct":13.64,"net_sales":4646.08,"cogs":4276.0,"discount_given":1669.92,"return_cost_leakage":75.25,"net_profit":150.25,"profit_margin_pct":3.23,"aov":244.53,"region":"North","category":"Appliances","order_month":"2025-01"},{"orders":28,"delivered_orders":23,"returned_orders":5,"return_rate_pct":17.86,"net_sales":5752.6,"cogs":5312.0,"discount_given":2127.4,"return_cost_leakage":118.6,"net_profit":146.59,"profit_margin_pct":2.55,"aov":250.11,"region":"North","category":"Appliances","order_month":"2025-02"},{"orders":32,"delivered_orders":27,"returned_orders":5,"return_rate_pct":15.62,"net_sales":8927.07,"cogs":8134.0,"discount_given":3080.93,"return_cost_leakage":115.45,"net_profit":471.95,"profit_margin_pct":5.29,"aov":330.63,"region":"North","category":"Appliances","order_month":"2025-03"},{"orders":36,"delivered_orders":32,"returned_orders":4,"return_rate_pct":11.11,"net_sales":6485.82,"cogs":5554.0,"discount_given":1786.18,"return_cost_leakage":97.78,"net_profit":593.6,"profit_margin_pct":9.15,"aov":202.68,"region":"North","category":"Appliances","order_month":"2025-04"},{"orders":37,"delivered_orders":33,"returned_orders":4,"return_rate_pct":10.81,"net_sales":6759.01,"cogs":5750.0,"discount_given":1786.99,"return_cost_leakage":92.27,"net_profit":678.85,"profit_margin_pct":10.04,"aov":204.82,"region":"North","category":"Appliances","order_month":"2025-05"},{"orders":29,"delivered_orders":22,"returned_orders":7,"return_rate_pct":24.14,"net_sales":5269.42,"cogs":4313.0,"discount_given":1133.58,"return_cost_leakage":163.84,"net_profit":623.73,"profit_margin_pct":11.84,"aov":239.52,"region":"North","category":"Appliances","order_month":"2025-06"},{"orders":27,"delivered_orders":23,"returned_orders":4,"return_rate_pct":14.81,"net_sales":5308.16,"cogs":4739.0,"discount_given":1740.84,"return_cost_leakage":86.78,"net_profit":313.08,"profit_margin_pct":5.9,"aov":230.79,"region":"North","category":"Appliances","order_month":"2025-07"},{"orders":36,"delivered_orders":31,"returned_orders":5,"return_rate_pct":13.89,"net_sales":6833.7,"cogs":6091.0,"discount_given":2201.3,"return_cost_leakage":128.15,"net_profit":377.18,"profit_margin_pct":5.52,"aov":220.44,"region":"North","category":"Appliances","order_month":"2025-08"},{"orders":46,"delivered_orders":41,"returned_orders":5,"return_rate_pct":10.87,"net_sales":8933.46,"cogs":7461.0,"discount_given":2195.54,"return_cost_leakage":122.23,"net_profit":1046.76,"profit_margin_pct":11.72,"aov":217.89,"region":"North","category":"Appliances","order_month":"2025-09"},{"orders":28,"delivered_orders":25,"returned_orders":3,"return_rate_pct":10.71,"net_sales":4469.69,"cogs":4121.0,"discount_given":1713.31,"return_cost_leakage":75.99,"net_profit":78.66,"profit_margin_pct":1.76,"aov":178.79,"region":"North","category":"Appliances","order_month":"2025-10"},{"orders":42,"delivered_orders":35,"returned_orders":7,"return_rate_pct":16.67,"net_sales":8003.81,"cogs":6943.0,"discount_given":2250.19,"return_cost_leakage":163.77,"net_profit":634.23,"profit_margin_pct":7.92,"aov":228.68,"region":"North","category":"Appliances","order_month":"2025-11"},{"orders":48,"delivered_orders":40,"returned_orders":8,"return_rate_pct":16.67,"net_sales":9811.6,"cogs":8213.0,"discount_given":2353.4,"return_cost_leakage":184.87,"net_profit":1101.12,"profit_margin_pct":11.22,"aov":245.29,"region":"North","category":"Appliances","order_month":"2025-12"},{"orders":35,"delivered_orders":28,"returned_orders":7,"return_rate_pct":20.0,"net_sales":4844.48,"cogs":4515.0,"discount_given":1763.52,"return_cost_leakage":170.99,"net_profit":-39.72,"profit_margin_pct":-0.82,"aov":173.02,"region":"North","category":"Home & Furniture","order_month":"2025-01"},{"orders":31,"delivered_orders":27,"returned_orders":4,"return_rate_pct":12.9,"net_sales":4792.78,"cogs":4246.0,"discount_given":1466.22,"return_cost_leakage":90.8,"net_profit":251.3,"profit_margin_pct":5.24,"aov":177.51,"region":"North","category":"Home & Furniture","order_month":"2025-02"},{"orders":51,"delivered_orders":43,"returned_orders":8,"return_rate_pct":15.69,"net_sales":10096.8,"cogs":9086.0,"discount_given":3170.2,"return_cost_leakage":195.64,"net_profit":499.41,"profit_margin_pct":4.95,"aov":234.81,"region":"North","category":"Home & Furniture","order_month":"2025-03"},{"orders":51,"delivered_orders":42,"returned_orders":9,"return_rate_pct":17.65,"net_sales":8168.44,"cogs":7203.0,"discount_given":2377.56,"return_cost_leakage":211.52,"net_profit":443.42,"profit_margin_pct":5.43,"aov":194.49,"region":"North","category":"Home & Furniture","order_month":"2025-04"},{"orders":41,"delivered_orders":36,"returned_orders":5,"return_rate_pct":12.2,"net_sales":7409.49,"cogs":6752.0,"discount_given":2516.51,"return_cost_leakage":114.82,"net_profit":266.74,"profit_margin_pct":3.6,"aov":205.82,"region":"North","category":"Home & Furniture","order_month":"2025-05"},{"orders":52,"delivered_orders":47,"returned_orders":5,"return_rate_pct":9.62,"net_sales":11413.4,"cogs":9796.0,"discount_given":2901.6,"return_cost_leakage":123.75,"net_profit":1149.67,"profit_margin_pct":10.07,"aov":242.84,"region":"North","category":"Home & Furniture","order_month":"2025-06"},{"orders":48,"delivered_orders":41,"returned_orders":7,"return_rate_pct":14.58,"net_sales":10516.51,"cogs":9037.0,"discount_given":2739.49,"return_cost_leakage":163.69,"net_profit":1006.83,"profit_margin_pct":9.57,"aov":256.5,"region":"North","category":"Home & Furniture","order_month":"2025-07"},{"orders":46,"delivered_orders":39,"returned_orders":7,"return_rate_pct":15.22,"net_sales":8710.89,"cogs":7937.0,"discount_given":2920.11,"return_cost_leakage":162.04,"net_profit":319.73,"profit_margin_pct":3.67,"aov":223.36,"region":"North","category":"Home & Furniture","order_month":"2025-08"},{"orders":47,"delivered_orders":41,"returned_orders":6,"return_rate_pct":12.77,"net_sales":9796.01,"cogs":8339.0,"discount_given":2350.99,"return_cost_leakage":143.49,"net_profit":1014.66,"profit_margin_pct":10.36,"aov":238.93,"region":"North","category":"Home & Furniture","order_month":"2025-09"},{"orders":57,"delivered_orders":48,"returned_orders":9,"return_rate_pct":15.79,"net_sales":9785.87,"cogs":8635.0,"discount_given":2937.13,"return_cost_leakage":212.08,"net_profit":563.22,"profit_margin_pct":5.76,"aov":203.87,"region":"North","category":"Home & Furniture","order_month":"2025-10"},{"orders":67,"delivered_orders":63,"returned_orders":4,"return_rate_pct":5.97,"net_sales":15347.63,"cogs":13171.0,"discount_given":3906.37,"return_cost_leakage":90.94,"net_profit":1607.73,"profit_margin_pct":10.48,"aov":243.61,"region":"North","category":"Home & Furniture","order_month":"2025-11"},{"orders":81,"delivered_orders":70,"returned_orders":11,"return_rate_pct":13.58,"net_sales":15046.68,"cogs":13232.0,"discount_given":4351.32,"return_cost_leakage":253.55,"net_profit":1028.04,"profit_margin_pct":6.83,"aov":214.95,"region":"North","category":"Home & Furniture","order_month":"2025-12"},{"orders":34,"delivered_orders":30,"returned_orders":4,"return_rate_pct":11.76,"net_sales":2328.84,"cogs":1016.5,"discount_given":123.16,"return_cost_leakage":91.04,"net_profit":1000.5,"profit_margin_pct":42.96,"aov":77.63,"region":"East","category":"Beauty & Personal Care","order_month":"2025-01"},{"orders":24,"delivered_orders":20,"returned_orders":4,"return_rate_pct":16.67,"net_sales":1293.25,"cogs":549.0,"discount_given":98.75,"return_cost_leakage":90.87,"net_profit":503.68,"profit_margin_pct":38.95,"aov":64.66,"region":"East","category":"Beauty & Personal Care","order_month":"2025-02"},{"orders":42,"delivered_orders":38,"returned_orders":4,"return_rate_pct":9.52,"net_sales":2912.22,"cogs":1225.5,"discount_given":200.78,"return_cost_leakage":95.03,"net_profit":1306.89,"profit_margin_pct":44.88,"aov":76.64,"region":"East","category":"Beauty & Personal Care","order_month":"2025-03"},{"orders":43,"delivered_orders":39,"returned_orders":4,"return_rate_pct":9.3,"net_sales":2935.27,"cogs":1251.0,"discount_given":225.73,"return_cost_leakage":99.58,"net_profit":1286.96,"profit_margin_pct":43.84,"aov":75.26,"region":"East","category":"Beauty & Personal Care","order_month":"2025-04"},{"orders":42,"delivered_orders":35,"returned_orders":7,"return_rate_pct":16.67,"net_sales":2958.31,"cogs":1305.5,"discount_given":229.69,"return_cost_leakage":158.62,"net_profit":1239.32,"profit_margin_pct":41.89,"aov":84.52,"region":"East","category":"Beauty & Personal Care","order_month":"2025-05"},{"orders":41,"delivered_orders":36,"returned_orders":5,"return_rate_pct":12.2,"net_sales":3110.1,"cogs":1392.0,"discount_given":293.9,"return_cost_leakage":114.11,"net_profit":1331.11,"profit_margin_pct":42.8,"aov":86.39,"region":"East","category":"Beauty & Personal Care","order_month":"2025-06"},{"orders":40,"delivered_orders":36,"returned_orders":4,"return_rate_pct":10.0,"net_sales":3416.55,"cogs":1568.5,"discount_given":294.45,"return_cost_leakage":92.45,"net_profit":1470.67,"profit_margin_pct":43.05,"aov":94.9,"region":"East","category":"Beauty & Personal Care","order_month":"2025-07"},{"orders":47,"delivered_orders":42,"returned_orders":5,"return_rate_pct":10.64,"net_sales":3032.58,"cogs":1295.0,"discount_given":243.42,"return_cost_leakage":113.69,"net_profit":1288.23,"profit_margin_pct":42.48,"aov":72.2,"region":"East","category":"Beauty & Personal Care","order_month":"2025-08"},{"orders":49,"delivered_orders":46,"returned_orders":3,"return_rate_pct":6.12,"net_sales":3796.41,"cogs":1739.5,"discount_given":451.59,"return_cost_leakage":71.96,"net_profit":1632.08,"profit_margin_pct":42.99,"aov":82.53,"region":"East","category":"Beauty & Personal Care","order_month":"2025-09"},{"orders":42,"delivered_orders":38,"returned_orders":4,"return_rate_pct":9.52,"net_sales":3337.17,"cogs":1444.5,"discount_given":270.83,"return_cost_leakage":91.63,"net_profit":1509.55,"profit_margin_pct":45.23,"aov":87.82,"region":"East","category":"Beauty & Personal Care","order_month":"2025-10"},{"orders":70,"delivered_orders":64,"returned_orders":6,"return_rate_pct":8.57,"net_sales":5056.08,"cogs":2178.0,"discount_given":469.92,"return_cost_leakage":147.04,"net_profit":2251.14,"profit_margin_pct":44.52,"aov":79.0,"region":"East","category":"Beauty & Personal Care","order_month":"2025-11"},{"orders":51,"delivered_orders":44,"returned_orders":7,"return_rate_pct":13.73,"net_sales":2998.71,"cogs":1270.0,"discount_given":223.29,"return_cost_leakage":160.68,"net_profit":1240.95,"profit_margin_pct":41.38,"aov":68.15,"region":"East","category":"Beauty & Personal Care","order_month":"2025-12"},{"orders":29,"delivered_orders":23,"returned_orders":6,"return_rate_pct":20.69,"net_sales":5873.48,"cogs":3708.0,"discount_given":400.52,"return_cost_leakage":143.75,"net_profit":1846.28,"profit_margin_pct":31.43,"aov":255.37,"region":"East","category":"Electronics","order_month":"2025-01"},{"orders":30,"delivered_orders":25,"returned_orders":5,"return_rate_pct":16.67,"net_sales":3387.03,"cogs":2248.0,"discount_given":475.97,"return_cost_leakage":123.79,"net_profit":824.6,"profit_margin_pct":24.35,"aov":135.48,"region":"East","category":"Electronics","order_month":"2025-02"},{"orders":40,"delivered_orders":27,"returned_orders":13,"return_rate_pct":32.5,"net_sales":5513.73,"cogs":3535.0,"discount_given":418.27,"return_cost_leakage":303.72,"net_profit":1479.84,"profit_margin_pct":26.84,"aov":204.21,"region":"East","category":"Electronics","order_month":"2025-03"},{"orders":41,"delivered_orders":37,"returned_orders":4,"return_rate_pct":9.76,"net_sales":7360.38,"cogs":4773.0,"discount_given":756.62,"return_cost_leakage":87.2,"net_profit":2228.85,"profit_margin_pct":30.28,"aov":198.93,"region":"East","category":"Electronics","order_month":"2025-04"},{"orders":43,"delivered_orders":36,"returned_orders":7,"return_rate_pct":16.28,"net_sales":7847.18,"cogs":5272.0,"discount_given":974.82,"return_cost_leakage":158.93,"net_profit":2161.27,"profit_margin_pct":27.54,"aov":217.98,"region":"East","category":"Electronics","order_month":"2025-05"},{"orders":25,"delivered_orders":24,"returned_orders":1,"return_rate_pct":4.0,"net_sales":5322.65,"cogs":3565.0,"discount_given":461.35,"return_cost_leakage":22.37,"net_profit":1556.72,"profit_margin_pct":29.25,"aov":221.78,"region":"East","category":"Electronics","order_month":"2025-06"},{"orders":51,"delivered_orders":46,"returned_orders":5,"return_rate_pct":9.8,"net_sales":10062.7,"cogs":6880.0,"discount_given":1307.3,"return_cost_leakage":107.39,"net_profit":2729.02,"profit_margin_pct":27.12,"aov":218.75,"region":"East","category":"Electronics","order_month":"2025-07"},{"orders":43,"delivered_orders":39,"returned_orders":4,"return_rate_pct":9.3,"net_sales":6939.52,"cogs":4462.0,"discount_given":591.48,"return_cost_leakage":91.85,"net_profit":2089.68,"profit_margin_pct":30.11,"aov":177.94,"region":"East","category":"Electronics","order_month":"2025-08"},{"orders":48,"delivered_orders":43,"returned_orders":5,"return_rate_pct":10.42,"net_sales":8846.02,"cogs":5540.0,"discount_given":566.98,"return_cost_leakage":109.84,"net_profit":2866.98,"profit_margin_pct":32.41,"aov":205.72,"region":"East","category":"Electronics","order_month":"2025-09"},{"orders":47,"delivered_orders":39,"returned_orders":8,"return_rate_pct":17.02,"net_sales":8251.11,"cogs":5693.0,"discount_given":1172.89,"return_cost_leakage":182.95,"net_profit":2089.88,"profit_margin_pct":25.33,"aov":211.57,"region":"East","category":"Electronics","order_month":"2025-10"},{"orders":54,"delivered_orders":47,"returned_orders":7,"return_rate_pct":12.96,"net_sales":11296.81,"cogs":7485.0,"discount_given":1237.19,"return_cost_leakage":165.27,"net_profit":3288.01,"profit_margin_pct":29.11,"aov":240.36,"region":"East","category":"Electronics","order_month":"2025-11"},{"orders":56,"delivered_orders":46,"returned_orders":10,"return_rate_pct":17.86,"net_sales":11846.21,"cogs":8410.0,"discount_given":1693.79,"return_cost_leakage":225.12,"net_profit":2870.52,"profit_margin_pct":24.23,"aov":257.53,"region":"East","category":"Electronics","order_month":"2025-12"},{"orders":46,"delivered_orders":37,"returned_orders":9,"return_rate_pct":19.57,"net_sales":5829.7,"cogs":3614.0,"discount_given":950.3,"return_cost_leakage":210.38,"net_profit":1735.59,"profit_margin_pct":29.77,"aov":157.56,"region":"East","category":"Apparel","order_month":"2025-01"},{"orders":39,"delivered_orders":31,"returned_orders":8,"return_rate_pct":20.51,"net_sales":4756.13,"cogs":2938.0,"discount_given":704.87,"return_cost_leakage":186.04,"net_profit":1409.41,"profit_margin_pct":29.63,"aov":153.42,"region":"East","category":"Apparel","order_month":"2025-02"},{"orders":46,"delivered_orders":37,"returned_orders":9,"return_rate_pct":19.57,"net_sales":6080.71,"cogs":3692.0,"discount_given":815.29,"return_cost_leakage":201.53,"net_profit":1904.17,"profit_margin_pct":31.31,"aov":164.34,"region":"East","category":"Apparel","order_month":"2025-03"},{"orders":36,"delivered_orders":30,"returned_orders":6,"return_rate_pct":16.67,"net_sales":5014.74,"cogs":3051.0,"discount_given":654.26,"return_cost_leakage":130.47,"net_profit":1617.52,"profit_margin_pct":32.26,"aov":167.16,"region":"East","category":"Apparel","order_month":"2025-04"},{"orders":58,"delivered_orders":45,"returned_orders":13,"return_rate_pct":22.41,"net_sales":5909.34,"cogs":3664.0,"discount_given":940.66,"return_cost_leakage":305.38,"net_profit":1608.55,"profit_margin_pct":27.22,"aov":131.32,"region":"East","category":"Apparel","order_month":"2025-05"},{"orders":61,"delivered_orders":49,"returned_orders":12,"return_rate_pct":19.67,"net_sales":6858.65,"cogs":4117.0,"discount_given":844.35,"return_cost_leakage":276.93,"net_profit":2087.0,"profit_margin_pct":30.43,"aov":139.97,"region":"East","category":"Apparel","order_month":"2025-06"},{"orders":43,"delivered_orders":31,"returned_orders":12,"return_rate_pct":27.91,"net_sales":4160.98,"cogs":2503.0,"discount_given":587.02,"return_cost_leakage":278.95,"net_profit":1150.42,"profit_margin_pct":27.65,"aov":134.23,"region":"East","category":"Apparel","order_month":"2025-07"},{"orders":65,"delivered_orders":58,"returned_orders":7,"return_rate_pct":10.77,"net_sales":8597.0,"cogs":5292.0,"discount_given":1340.0,"return_cost_leakage":164.75,"net_profit":2680.12,"profit_margin_pct":31.18,"aov":148.22,"region":"East","category":"Apparel","order_month":"2025-08"},{"orders":66,"delivered_orders":53,"returned_orders":13,"return_rate_pct":19.7,"net_sales":7531.96,"cogs":4530.0,"discount_given":959.04,"return_cost_leakage":303.63,"net_profit":2299.21,"profit_margin_pct":30.53,"aov":142.11,"region":"East","category":"Apparel","order_month":"2025-09"},{"orders":49,"delivered_orders":43,"returned_orders":6,"return_rate_pct":12.24,"net_sales":5212.0,"cogs":3053.0,"discount_given":590.0,"return_cost_leakage":144.06,"net_profit":1700.17,"profit_margin_pct":32.62,"aov":121.21,"region":"East","category":"Apparel","order_month":"2025-10"},{"orders":62,"delivered_orders":53,"returned_orders":9,"return_rate_pct":14.52,"net_sales":7409.47,"cogs":4675.0,"discount_given":1376.53,"return_cost_leakage":207.77,"net_profit":2118.05,"profit_margin_pct":28.59,"aov":139.8,"region":"East","category":"Apparel","order_month":"2025-11"},{"orders":80,"delivered_orders":66,"returned_orders":14,"return_rate_pct":17.5,"net_sales":8596.51,"cogs":5380.0,"discount_given":1459.49,"return_cost_leakage":329.82,"net_profit":2394.75,"profit_margin_pct":27.86,"aov":130.25,"region":"East","category":"Apparel","order_month":"2025-12"},{"orders":21,"delivered_orders":20,"returned_orders":1,"return_rate_pct":4.76,"net_sales":3729.31,"cogs":3246.0,"discount_given":1078.69,"return_cost_leakage":21.79,"net_profit":315.29,"profit_margin_pct":8.45,"aov":186.47,"region":"East","category":"Appliances","order_month":"2025-01"},{"orders":15,"delivered_orders":12,"returned_orders":3,"return_rate_pct":20.0,"net_sales":1945.62,"cogs":1723.0,"discount_given":649.38,"return_cost_leakage":68.26,"net_profit":63.2,"profit_margin_pct":3.25,"aov":162.13,"region":"East","category":"Appliances","order_month":"2025-02"},{"orders":26,"delivered_orders":22,"returned_orders":4,"return_rate_pct":15.38,"net_sales":3883.8,"cogs":3373.0,"discount_given":1161.2,"return_cost_leakage":93.61,"net_profit":243.7,"profit_margin_pct":6.27,"aov":176.54,"region":"East","category":"Appliances","order_month":"2025-03"},{"orders":31,"delivered_orders":27,"returned_orders":4,"return_rate_pct":12.9,"net_sales":6946.06,"cogs":5981.0,"discount_given":1936.94,"return_cost_leakage":91.14,"net_profit":669.47,"profit_margin_pct":9.64,"aov":257.26,"region":"East","category":"Appliances","order_month":"2025-04"},{"orders":24,"delivered_orders":21,"returned_orders":3,"return_rate_pct":12.5,"net_sales":3941.19,"cogs":3442.0,"discount_given":1180.81,"return_cost_leakage":71.41,"net_profit":274.82,"profit_margin_pct":6.97,"aov":187.68,"region":"East","category":"Appliances","order_month":"2025-05"},{"orders":30,"delivered_orders":26,"returned_orders":4,"return_rate_pct":13.33,"net_sales":5510.06,"cogs":4905.0,"discount_given":1758.94,"return_cost_leakage":87.15,"net_profit":323.88,"profit_margin_pct":5.88,"aov":211.93,"region":"East","category":"Appliances","order_month":"2025-06"},{"orders":19,"delivered_orders":15,"returned_orders":4,"return_rate_pct":21.05,"net_sales":3325.77,"cogs":2954.0,"discount_given":1050.23,"return_cost_leakage":90.82,"net_profit":159.74,"profit_margin_pct":4.8,"aov":221.72,"region":"East","category":"Appliances","order_month":"2025-07"},{"orders":17,"delivered_orders":15,"returned_orders":2,"return_rate_pct":11.76,"net_sales":2777.6,"cogs":2438.0,"discount_given":855.4,"return_cost_leakage":49.9,"net_profit":178.95,"profit_margin_pct":6.44,"aov":185.17,"region":"East","category":"Appliances","order_month":"2025-08"},{"orders":28,"delivered_orders":24,"returned_orders":4,"return_rate_pct":14.29,"net_sales":4482.57,"cogs":4071.0,"discount_given":1560.43,"return_cost_leakage":97.84,"net_profit":136.51,"profit_margin_pct":3.05,"aov":186.77,"region":"East","category":"Appliances","order_month":"2025-09"},{"orders":28,"delivered_orders":24,"returned_orders":4,"return_rate_pct":14.29,"net_sales":5665.64,"cogs":5327.0,"discount_given":2256.36,"return_cost_leakage":98.34,"net_profit":54.01,"profit_margin_pct":0.95,"aov":236.07,"region":"East","category":"Appliances","order_month":"2025-10"},{"orders":43,"delivered_orders":38,"returned_orders":5,"return_rate_pct":11.63,"net_sales":6302.28,"cogs":5817.0,"discount_given":2374.72,"return_cost_leakage":118.6,"net_profit":79.93,"profit_margin_pct":1.27,"aov":165.85,"region":"East","category":"Appliances","order_month":"2025-11"},{"orders":36,"delivered_orders":33,"returned_orders":3,"return_rate_pct":8.33,"net_sales":6865.59,"cogs":6021.0,"discount_given":2071.41,"return_cost_leakage":73.38,"net_profit":520.8,"profit_margin_pct":7.59,"aov":208.05,"region":"East","category":"Appliances","order_month":"2025-12"},{"orders":37,"delivered_orders":32,"returned_orders":5,"return_rate_pct":13.51,"net_sales":7118.53,"cogs":6033.0,"discount_given":1763.47,"return_cost_leakage":124.57,"net_profit":723.41,"profit_margin_pct":10.16,"aov":222.45,"region":"East","category":"Home & Furniture","order_month":"2025-01"},{"orders":26,"delivered_orders":22,"returned_orders":4,"return_rate_pct":15.38,"net_sales":4266.86,"cogs":3808.0,"discount_given":1342.14,"return_cost_leakage":94.14,"net_profit":188.44,"profit_margin_pct":4.42,"aov":193.95,"region":"East","category":"Home & Furniture","order_month":"2025-02"},{"orders":31,"delivered_orders":27,"returned_orders":4,"return_rate_pct":12.9,"net_sales":6157.57,"cogs":5141.0,"discount_given":1400.43,"return_cost_leakage":87.67,"net_profit":734.16,"profit_margin_pct":11.92,"aov":228.06,"region":"East","category":"Home & Furniture","order_month":"2025-03"},{"orders":35,"delivered_orders":31,"returned_orders":4,"return_rate_pct":11.43,"net_sales":6969.55,"cogs":6047.0,"discount_given":1903.45,"return_cost_leakage":100.64,"net_profit":586.36,"profit_margin_pct":8.41,"aov":224.82,"region":"East","category":"Home & Furniture","order_month":"2025-04"},{"orders":38,"delivered_orders":36,"returned_orders":2,"return_rate_pct":5.26,"net_sales":10567.52,"cogs":9400.0,"discount_given":3047.48,"return_cost_leakage":43.79,"net_profit":862.3,"profit_margin_pct":8.16,"aov":293.54,"region":"East","category":"Home & Furniture","order_month":"2025-05"},{"orders":42,"delivered_orders":36,"returned_orders":6,"return_rate_pct":14.29,"net_sales":8383.97,"cogs":7511.0,"discount_given":2578.03,"return_cost_leakage":140.07,"net_profit":455.34,"profit_margin_pct":5.43,"aov":232.89,"region":"East","category":"Home & Furniture","order_month":"2025-06"},{"orders":34,"delivered_orders":27,"returned_orders":7,"return_rate_pct":20.59,"net_sales":4707.53,"cogs":4020.0,"discount_given":1234.47,"return_cost_leakage":161.28,"net_profit":331.05,"profit_margin_pct":7.03,"aov":174.35,"region":"East","category":"Home & Furniture","order_month":"2025-07"},{"orders":35,"delivered_orders":31,"returned_orders":4,"return_rate_pct":11.43,"net_sales":5702.05,"cogs":4953.0,"discount_given":1586.95,"return_cost_leakage":89.95,"net_profit":419.47,"profit_margin_pct":7.36,"aov":183.94,"region":"East","category":"Home & Furniture","order_month":"2025-08"},{"orders":38,"delivered_orders":26,"returned_orders":12,"return_rate_pct":31.58,"net_sales":5717.17,"cogs":5350.0,"discount_given":2130.83,"return_cost_leakage":269.15,"net_profit":-95.21,"profit_margin_pct":-1.67,"aov":219.89,"region":"East","category":"Home & Furniture","order_month":"2025-09"},{"orders":46,"delivered_orders":41,"returned_orders":5,"return_rate_pct":10.87,"net_sales":7044.78,"cogs":5995.0,"discount_given":1811.22,"return_cost_leakage":116.11,"net_profit":637.62,"profit_margin_pct":9.05,"aov":171.82,"region":"East","category":"Home & Furniture","order_month":"2025-10"},{"orders":58,"delivered_orders":48,"returned_orders":10,"return_rate_pct":17.24,"net_sales":10259.01,"cogs":9330.0,"discount_given":3424.99,"return_cost_leakage":220.45,"net_profit":342.88,"profit_margin_pct":3.34,"aov":213.73,"region":"East","category":"Home & Furniture","order_month":"2025-11"},{"orders":65,"delivered_orders":54,"returned_orders":11,"return_rate_pct":16.92,"net_sales":11161.82,"cogs":9152.0,"discount_given":2262.18,"return_cost_leakage":262.88,"net_profit":1327.17,"profit_margin_pct":11.89,"aov":206.7,"region":"East","category":"Home & Furniture","order_month":"2025-12"}],"top_skus":[{"product_id":"SKU-102","product_name":"4K Ultra-HD Smart Monitor 27\"","category":"Electronics","orders":238,"avg_disc_pct":10.0,"return_rate_pct":10.9,"net_sales":105961.03,"net_profit":27895.99,"margin_pct":26.3},{"product_id":"SKU-121","product_name":"Leather Chelsea Ankle Boots","category":"Apparel","orders":288,"avg_disc_pct":11.5,"return_rate_pct":16.7,"net_sales":58888.83,"net_profit":18878.93,"margin_pct":32.1},{"product_id":"SKU-106","product_name":"Smart Fitness Watch Pro","category":"Electronics","orders":220,"avg_disc_pct":10.1,"return_rate_pct":9.5,"net_sales":59085.09,"net_profit":17506.58,"margin_pct":29.6},{"product_id":"SKU-109","product_name":"Wi-Fi 6 Mesh Router Pack","category":"Electronics","orders":229,"avg_disc_pct":9.0,"return_rate_pct":13.1,"net_sales":65783.22,"net_profit":16485.62,"margin_pct":25.1},{"product_id":"SKU-122","product_name":"Linen Summer Casual Blazer","category":"Apparel","orders":296,"avg_disc_pct":14.6,"return_rate_pct":13.5,"net_sales":52121.7,"net_profit":16107.7,"margin_pct":30.9},{"product_id":"SKU-101","product_name":"Noise-Canceling Wireless Headphones","category":"Electronics","orders":236,"avg_disc_pct":9.6,"return_rate_pct":11.0,"net_sales":47893.07,"net_profit":14469.14,"margin_pct":30.2},{"product_id":"SKU-144","product_name":"Ceramic Ionic Hair Dryer","category":"Beauty & Personal Care","orders":231,"avg_disc_pct":7.4,"return_rate_pct":7.8,"net_sales":32205.12,"net_profit":14132.65,"margin_pct":43.9},{"product_id":"SKU-115","product_name":"Waterproof All-Weather Jacket","category":"Apparel","orders":282,"avg_disc_pct":13.0,"return_rate_pct":17.7,"net_sales":43452.06,"net_profit":12875.31,"margin_pct":29.6},{"product_id":"SKU-117","product_name":"Running Performance Sneakers","category":"Apparel","orders":287,"avg_disc_pct":14.2,"return_rate_pct":13.6,"net_sales":42045.15,"net_profit":12865.36,"margin_pct":30.6},{"product_id":"SKU-105","product_name":"Portable SSD 1TB NVMe","category":"Electronics","orders":234,"avg_disc_pct":9.8,"return_rate_pct":9.0,"net_sales":43237.34,"net_profit":12092.27,"margin_pct":28.0},{"product_id":"SKU-108","product_name":"Bluetooth Soundbar Mini","category":"Electronics","orders":223,"avg_disc_pct":9.0,"return_rate_pct":9.4,"net_sales":38763.21,"net_profit":11809.77,"margin_pct":30.5},{"product_id":"SKU-119","product_name":"Thermal Puffer Winter Vest","category":"Apparel","orders":276,"avg_disc_pct":13.4,"return_rate_pct":14.5,"net_sales":36610.92,"net_profit":11439.26,"margin_pct":31.2}],"loss_skus":[{"product_id":"SKU-156","product_name":"Garment Steamer Handheld Pro","category":"Appliances","orders":134,"avg_disc_pct":20.9,"return_rate_pct":11.9,"net_sales":9735.86,"net_profit":717.09,"margin_pct":7.4},{"product_id":"SKU-130","product_name":"Blackout Linen Curtain Pair","category":"Home & Furniture","orders":203,"avg_disc_pct":23.2,"return_rate_pct":14.8,"net_sales":16195.68,"net_profit":954.27,"margin_pct":5.9},{"product_id":"SKU-153","product_name":"Electric Variable-Temp Kettle","category":"Appliances","orders":145,"avg_disc_pct":22.6,"return_rate_pct":11.0,"net_sales":11791.88,"net_profit":983.55,"margin_pct":8.3},{"product_id":"SKU-160","product_name":"Ultrasonic Cool Mist Humidifier","category":"Appliances","orders":149,"avg_disc_pct":21.0,"return_rate_pct":13.4,"net_sales":12565.2,"net_profit":1156.13,"margin_pct":9.2},{"product_id":"SKU-159","product_name":"Induction Countertop Cooktop","category":"Appliances","orders":135,"avg_disc_pct":20.7,"return_rate_pct":11.9,"net_sales":15902.01,"net_profit":1322.93,"margin_pct":8.3},{"product_id":"SKU-154","product_name":"High-Speed Smoothie Blender 1200W","category":"Appliances","orders":141,"avg_disc_pct":21.9,"return_rate_pct":9.2,"net_sales":20241.9,"net_profit":1442.89,"margin_pct":7.1},{"product_id":"SKU-132","product_name":"Bamboo Expandable Pantry Rack","category":"Home & Furniture","orders":207,"avg_disc_pct":19.0,"return_rate_pct":9.7,"net_sales":16053.76,"net_profit":1534.87,"margin_pct":9.6},{"product_id":"SKU-128","product_name":"Memory Foam Orthopedic Pillow Set","category":"Home & Furniture","orders":196,"avg_disc_pct":20.6,"return_rate_pct":11.2,"net_sales":18692.52,"net_profit":1628.17,"margin_pct":8.7},{"product_id":"SKU-131","product_name":"Modular Velvet Accent Ottoman","category":"Home & Furniture","orders":197,"avg_disc_pct":22.8,"return_rate_pct":11.2,"net_sales":38396.91,"net_profit":2340.48,"margin_pct":6.1},{"product_id":"SKU-150","product_name":"HEPA Air Purifier Smart Room","category":"Appliances","orders":135,"avg_disc_pct":21.3,"return_rate_pct":12.6,"net_sales":28123.2,"net_profit":2380.23,"margin_pct":8.5}],"dq_log":[{"source_table":"raw_products","raw_rows":65,"clean_rows":60,"filtered_out":5,"cleaning_summary":"Removed 2 test SKUs & 3 duplicate SKUs; standardized categories & currency"},{"source_table":"raw_customers","raw_rows":2100,"clean_rows":2000,"filtered_out":100,"cleaning_summary":"Removed 40 internal QA accounts & 60 duplicate customer records; normalized regions"},{"source_table":"raw_orders_2025","raw_rows":13980,"clean_rows":13200,"filtered_out":780,"cleaning_summary":"Filtered 250 duplicate orders, 215 cancelled/failed, 110 QA test, 95 negative-qty/zero-price & 110 orphan orders; parsed mixed dates & currency strings"}]};
+let selReg = 'All';
+let selCat = 'All';
+
+const fmtCurr = (v) => (v < 0 ? '-$' + Math.abs(Math.round(v)).toLocaleString('en-US') : '$' + Math.round(v).toLocaleString('en-US'));
+const fmtPct = (v) => Number(v).toFixed(1) + '%';
+
+function showPage(id, btn) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function setReg(reg, btn) {
+  selReg = reg;
+  document.querySelectorAll('#regPills .pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderPage1();
+}
+
+function setCat(cat, btn) {
+  selCat = cat;
+  document.querySelectorAll('#catPills .pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderPage1();
+}
+
+function renderPage1() {
+  const rows = DATA.region_category_monthly.filter(r =>
+    (selReg === 'All' || r.region === selReg) && (selCat === 'All' || r.category === selCat)
+  );
+  const totOrders = rows.reduce((a, c) => a + c.orders, 0);
+  const totDeliv = rows.reduce((a, c) => a + c.delivered_orders, 0);
+  const totRet = rows.reduce((a, c) => a + c.returned_orders, 0);
+  const totSales = rows.reduce((a, c) => a + c.net_sales, 0);
+  const totProfit = rows.reduce((a, c) => a + c.net_profit, 0);
+  const totRetCost = rows.reduce((a, c) => a + c.return_cost_leakage, 0);
+  const margin = totSales > 0 ? (totProfit / totSales * 100) : 0;
+  const retRate = totOrders > 0 ? (totRet / totOrders * 100) : 0;
+  const aov = totDeliv > 0 ? (totSales / totDeliv) : 0;
+
+  const scopeLbl = (selReg === 'All' ? 'All Regions' : selReg) + ' • ' + (selCat === 'All' ? 'All Categories' : selCat);
+  document.getElementById('trendTitle').textContent = `Monthly Net Sales vs. Net Profit (${scopeLbl})`;
+
+  document.getElementById('p1Kpis').innerHTML = [
+    { lbl: 'Net Sales', val: fmtCurr(totSales), sub: `${totDeliv.toLocaleString()} delivered (AOV $${aov.toFixed(0)})`, cls: '' },
+    { lbl: 'Net Profit', val: fmtCurr(totProfit), sub: 'After COGS, discounts & return costs', cls: 'teal' },
+    { lbl: 'Net Profit Margin', val: margin.toFixed(2) + '%', sub: `Baseline blended: ${DATA.kpis.profit_margin_pct.toFixed(2)}%`, cls: margin >= 20 ? 'green' : 'amber' },
+    { lbl: 'Return Rate %', val: retRate.toFixed(2) + '%', sub: `${totRet.toLocaleString()} returns (-${fmtCurr(totRetCost)} shipping)`, cls: retRate > 13 ? 'red' : 'teal' },
+    { lbl: 'Clean Orders', val: totOrders.toLocaleString(), sub: `Filtered from ${DATA.kpis.raw_total_rows.toLocaleString()} raw rows`, cls: '' },
+  ].map(c => `<div class="kpi-card ${c.cls}"><div class="kpi-lbl">${c.lbl}</div><div class="kpi-val">${c.val}</div><div class="kpi-sub">${c.sub}</div></div>`).join('');
+
+  // Aggregate by month for SVG
+  const byMo = {};
+  DATA.monthly_trend.forEach(m => { byMo[m.order_month] = { label: m.month_label.slice(0, 3), sales: 0, profit: 0 }; });
+  rows.forEach(r => {
+    if (byMo[r.order_month]) {
+      byMo[r.order_month].sales += r.net_sales;
+      byMo[r.order_month].profit += r.net_profit;
+    }
+  });
+  const mArr = Object.keys(byMo).sort().map(k => byMo[k]);
+  const W = 620, H = 240, padL = 54, padR = 14, padT = 18, padB = 32;
+  const maxS = Math.max(...mArr.map(x => x.sales), 1000) * 1.15;
+  const bw = (W - padL - padR) / mArr.length;
+
+  let grid = [0, 0.25, 0.5, 0.75, 1].map(f => {
+    const y = H - padB - f * (H - padT - padB);
+    return `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+            <text x="${padL - 6}" y="${(y + 3).toFixed(1)}" text-anchor="end" font-size="10" fill="#64748b">$${Math.round(maxS * f / 1000)}K</text>`;
+  }).join('');
+
+  let bars = '';
+  mArr.forEach((m, i) => {
+    const cx = padL + i * bw + bw * 0.5;
+    const hS = (m.sales / maxS) * (H - padT - padB);
+    const hP = Math.max(0, (m.profit / maxS) * (H - padT - padB));
+    const barW = bw * 0.34;
+    bars += `<rect x="${(cx - barW - 1).toFixed(1)}" y="${(H - padB - hS).toFixed(1)}" width="${barW.toFixed(1)}" height="${hS.toFixed(1)}" rx="2" fill="#2563eb"/>`;
+    bars += `<rect x="${(cx + 1).toFixed(1)}" y="${(H - padB - hP).toFixed(1)}" width="${barW.toFixed(1)}" height="${hP.toFixed(1)}" rx="2" fill="#0d9488"/>`;
+    bars += `<text x="${cx.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="10" fill="#64748b">${m.label}</text>`;
+  });
+  document.getElementById('trendSvgWrap').innerHTML = `
+    <div style="display:flex; gap:16px; font-size:12px; font-weight:600; margin-bottom:6px;">
+      <span><span style="display:inline-block;width:10px;height:10px;background:#2563eb;border-radius:2px;margin-right:5px;"></span>Net Sales</span>
+      <span><span style="display:inline-block;width:10px;height:10px;background:#0d9488;border-radius:2px;margin-right:5px;"></span>Net Profit</span>
+    </div>
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto;">${grid}${bars}</svg>`;
+
+  // Category & Region tables (always show full portfolio comparison with active highlight)
+  document.getElementById('catBody').innerHTML = DATA.by_category.map(c => {
+    const badge = c.profit_margin_pct >= 28 ? 'b-green' : (c.profit_margin_pct < 12 ? 'b-red' : 'b-blue');
+    const hl = (selCat === c.category) ? 'style="background:#eff6ff; font-weight:700;"' : '';
+    return `<tr ${hl}>
+      <td><strong>${c.category}</strong></td>
+      <td class="num">${c.orders.toLocaleString()}</td>
+      <td class="num">${fmtCurr(c.net_sales)}</td>
+      <td class="num"><strong>${fmtCurr(c.net_profit)}</strong></td>
+      <td class="num"><span class="badge ${badge}">${fmtPct(c.profit_margin_pct)}</span></td>
+      <td class="num">${fmtPct(c.return_rate_pct)}</td>
+    </tr>`;
+  }).join('') + `<tr class="total-row">
+    <td>Total / Blended</td>
+    <td class="num">${DATA.kpis.orders.toLocaleString()}</td>
+    <td class="num">${fmtCurr(DATA.kpis.net_sales)}</td>
+    <td class="num">${fmtCurr(DATA.kpis.net_profit)}</td>
+    <td class="num">${fmtPct(DATA.kpis.profit_margin_pct)}</td>
+    <td class="num">${fmtPct(DATA.kpis.return_rate_pct)}</td>
+  </tr>`;
+
+  document.getElementById('regBody').innerHTML = DATA.by_region.map(r => {
+    const hl = (selReg === r.region) ? 'style="background:#eff6ff; font-weight:700;"' : '';
+    return `<tr ${hl}>
+      <td><strong>${r.region}</strong></td>
+      <td class="num">${r.orders.toLocaleString()}</td>
+      <td class="num">${r.delivered_orders.toLocaleString()}</td>
+      <td class="num">${r.returned_orders.toLocaleString()}</td>
+      <td class="num"><span class="badge ${r.return_rate_pct > 13 ? 'b-red' : 'b-green'}">${fmtPct(r.return_rate_pct)}</span></td>
+      <td class="num">${fmtCurr(r.net_sales)}</td>
+      <td class="num">${fmtCurr(r.discount_given)}</td>
+      <td class="num">${fmtCurr(r.return_cost_leakage)}</td>
+      <td class="num"><strong>${fmtCurr(r.net_profit)}</strong></td>
+      <td class="num">${fmtPct(r.profit_margin_pct)}</td>
+    </tr>`;
+  }).join('');
+}
+
+function renderPage2() {
+  const maxAbsM = Math.max(...DATA.by_discount_band.map(d => Math.abs(d.profit_margin_pct)), 1);
+  document.getElementById('discBarsWrap').innerHTML = DATA.by_discount_band.map(d => {
+    const w = Math.min(100, Math.abs(d.profit_margin_pct) / maxAbsM * 100);
+    const col = d.profit_margin_pct < 0 ? 'var(--red)' : (d.profit_margin_pct < 12 ? 'var(--amber)' : 'var(--green)');
+    const bCls = d.profit_margin_pct < 0 ? 'b-red' : (d.profit_margin_pct < 12 ? 'b-amber' : 'b-green');
+    return `<div style="margin-bottom:13px;">
+      <div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:4px;">
+        <span><strong>${d.discount_band}</strong> <span style="color:var(--muted);">(${d.orders.toLocaleString()} orders)</span></span>
+        <span><strong>${fmtCurr(d.net_profit)}</strong> <span class="badge ${bCls}">${d.profit_margin_pct.toFixed(1)}% Margin</span></span>
+      </div>
+      <div class="bar-track"><div class="bar-fill" style="width:${w.toFixed(1)}%; background:${col};"></div></div>
+    </div>`;
+  }).join('');
+
+  const maxRet = Math.max(...DATA.by_payment_mode.map(p => p.return_rate_pct), 1);
+  document.getElementById('payBarsWrap').innerHTML = DATA.by_payment_mode.map(p => {
+    const w = Math.min(100, p.return_rate_pct / maxRet * 100);
+    const col = p.return_rate_pct > 15 ? 'var(--red)' : 'var(--teal)';
+    return `<div style="margin-bottom:15px;">
+      <div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:4px;">
+        <span><strong>${p.payment_mode}</strong> <span style="color:var(--muted);">(${p.orders.toLocaleString()} orders)</span></span>
+        <span><strong>${p.return_rate_pct.toFixed(1)}% Return</strong> <span style="color:var(--red);">(-${fmtCurr(p.return_cost_leakage)})</span></span>
+      </div>
+      <div class="bar-track"><div class="bar-fill" style="width:${w.toFixed(1)}%; background:${col};"></div></div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('lossSkuBody').innerHTML = DATA.loss_skus.map(s => `<tr>
+    <td><strong>${s.product_name}</strong></td>
+    <td>${s.category}</td>
+    <td class="num">${s.avg_disc_pct.toFixed(1)}%</td>
+    <td class="num">${s.return_rate_pct.toFixed(1)}%</td>
+    <td class="num"><span class="badge ${s.net_profit < 0 ? 'b-red' : 'b-amber'}">${fmtCurr(s.net_profit)}</span></td>
+  </tr>`).join('');
+
+  const k = DATA.kpis;
+  document.getElementById('dqBody').innerHTML = DATA.dq_log.map(d => `<tr>
+    <td><strong>${d.source_table}</strong></td>
+    <td class="num">${d.raw_rows.toLocaleString()}</td>
+    <td class="num">${d.clean_rows.toLocaleString()}</td>
+    <td class="num" style="color:var(--red);">${d.filtered_out.toLocaleString()}</td>
+    <td class="num">${(d.clean_rows / d.raw_rows * 100).toFixed(1)}%</td>
+  </tr>`).join('') + `<tr class="total-row">
+    <td>Total Pipeline</td>
+    <td class="num">${k.raw_total_rows.toLocaleString()}</td>
+    <td class="num">${k.clean_total_rows.toLocaleString()}</td>
+    <td class="num">${k.filtered_out_rows.toLocaleString()}</td>
+    <td class="num">${(k.clean_total_rows / k.raw_total_rows * 100).toFixed(1)}%</td>
+  </tr>`;
+}
+
+function recalcSim() {
+  const k = DATA.kpis;
+  const wi = DATA.whatif_defaults;
+  const dRec = Number(document.getElementById('sDisc').value) / 100;
+  const cShift = Number(document.getElementById('sCod').value) / 100;
+  const vUp = Number(document.getElementById('sVip').value) / 100;
+  const cost = Number(document.getElementById('sCost').value);
+
+  document.getElementById('vDisc').textContent = Math.round(dRec * 100) + '%';
+  document.getElementById('vCod').textContent = Math.round(cShift * 100) + '%';
+  document.getElementById('vVip').textContent = Math.round(vUp * 100) + '%';
+  document.getElementById('vCost').textContent = fmtCurr(cost);
+
+  const l1 = wi.pool_disc_recovery * dRec;
+  const l2 = k.cod_return_cost_leakage * cShift * wi.cod_savings_factor;
+  const l3 = DATA.pareto.top_20_profit * vUp;
+  const gross = l1 + l2 + l3;
+  const net = gross - cost;
+  const roi = cost > 0 ? net / cost : 0;
+  const newProf = k.net_profit + net;
+  const newMarg = (newProf / k.net_sales) * 100;
+
+  document.getElementById('simKpis').innerHTML = `
+    <div class="kpi-card green"><div class="kpi-lbl">Net Profit Lift</div><div class="kpi-val">+${fmtCurr(net)}</div><div class="kpi-sub">Gross ${fmtCurr(gross)} &minus; Cost</div></div>
+    <div class="kpi-card teal"><div class="kpi-lbl">Projected Margin %</div><div class="kpi-val">${newMarg.toFixed(2)}%</div><div class="kpi-sub">Up from ${k.profit_margin_pct.toFixed(2)}% baseline</div></div>
+    <div class="kpi-card"><div class="kpi-lbl">Program ROI</div><div class="kpi-val">${roi.toFixed(2)}x</div><div class="kpi-sub">On ${fmtCurr(cost)} investment</div></div>
+    <div class="kpi-card amber"><div class="kpi-lbl">New Total Net Profit</div><div class="kpi-val">${fmtCurr(newProf)}</div><div class="kpi-sub">FY 2025 base: ${fmtCurr(k.net_profit)}</div></div>
+  `;
+  document.getElementById('simBreak').innerHTML = `
+    <tr><td>1. Cap &gt;30% Discounts at 20%</td><td class="num"><strong>+${fmtCurr(l1)}</strong></td></tr>
+    <tr><td>2. Shift COD Orders to UPI / Prepaid</td><td class="num"><strong>+${fmtCurr(l2)}</strong></td></tr>
+    <tr><td>3. Top 20% VIP Repeat Buyer Bundles</td><td class="num"><strong>+${fmtCurr(l3)}</strong></td></tr>
+    <tr class="total-row"><td>Net Profit Lift (After Program Cost)</td><td class="num">+${fmtCurr(net)}</td></tr>
+  `;
+}
+
+// Init dynamic headers & tables
+const k0 = DATA.kpis;
+document.getElementById('hdrSub').innerHTML =
+  `FY 2025 Audit (${k0.raw_total_rows.toLocaleString()} Raw Rows &rarr; ${k0.clean_total_rows.toLocaleString()} Clean Rows) &bull; Interactive Filtering &amp; Growth Advisor`;
+document.getElementById('discSub').textContent =
+  `${k0.heavy_discount_orders.toLocaleString()} orders with 31%+ discounts lost ${fmtCurr(Math.abs(k0.heavy_discount_net_profit))} (-14.6% margin)`;
+document.getElementById('paySub').textContent =
+  `COD (${DATA.by_payment_mode[0].return_rate_pct}% return) wastes ${fmtCurr(k0.cod_return_cost_leakage)} in shipping vs UPI (${DATA.by_payment_mode[3].return_rate_pct}%)`;
+document.getElementById('dqTitle').innerHTML =
+  `Data Filtering &amp; Cleaning Audit (${k0.raw_total_rows.toLocaleString()} Raw &rarr; ${k0.clean_total_rows.toLocaleString()} Clean)`;
+document.getElementById('dqSub').textContent =
+  `Filtered out ${k0.filtered_out_rows.toLocaleString()} duplicates, cancelled/failed orders, QA test accounts & negative glitches`;
+document.getElementById('vipPoolLbl').textContent = fmtCurr(DATA.pareto.top_20_profit);
+document.getElementById('simSub').textContent =
+  `Layered onto FY 2025 baseline (${fmtCurr(k0.net_profit)} net profit at ${k0.profit_margin_pct.toFixed(2)}% margin)`;
+
+document.getElementById('topSkuBody').innerHTML = DATA.top_skus.map(s => `<tr>
+  <td><strong>${s.product_id}</strong></td>
+  <td>${s.product_name}</td>
+  <td>${s.category}</td>
+  <td class="num">${s.orders}</td>
+  <td class="num">${s.avg_disc_pct.toFixed(1)}%</td>
+  <td class="num">${s.return_rate_pct.toFixed(1)}%</td>
+  <td class="num">${fmtCurr(s.net_sales)}</td>
+  <td class="num"><strong>${fmtCurr(s.net_profit)}</strong></td>
+  <td class="num"><span class="badge b-green">${s.margin_pct.toFixed(1)}%</span></td>
+</tr>`).join('');
+
+renderPage1();
+renderPage2();
+recalcSim();
+</script>
+</body>
+</html>

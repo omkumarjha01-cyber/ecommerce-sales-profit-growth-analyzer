@@ -1,0 +1,2001 @@
+customer_id,customer_name,email,region,segment
+CUST-0001,Aditya Das,aditya.das1@shopmail.in,East,Small Business
+CUST-0002,Rohan Verma,rohan.verma2@shopmail.in,North,Consumer
+CUST-0003,Aarav Patel,aarav.patel3@shopmail.in,East,Small Business
+CUST-0004,Ishaan Rao,ishaan.rao4@shopmail.in,South,Consumer
+CUST-0005,Rahul Verma,rahul.verma5@shopmail.in,West,Consumer
+CUST-0006,Rahul Joshi,rahul.joshi6@shopmail.in,East,Small Business
+CUST-0007,Kavya Rao,kavya.rao7@shopmail.in,North,Small Business
+CUST-0008,Karan Bose,karan.bose8@shopmail.in,West,Consumer
+CUST-0009,Vivaan Menon,vivaan.menon9@shopmail.in,North,Consumer
+CUST-0010,Diya Verma,diya.verma10@shopmail.in,West,Consumer
+CUST-0011,Tanvi Reddy,tanvi.reddy11@shopmail.in,West,Consumer
+CUST-0012,Ishaan Patel,ishaan.patel12@shopmail.in,North,Small Business
+CUST-0013,Ananya Kapoor,ananya.kapoor13@shopmail.in,West,Corporate
+CUST-0014,Ananya Menon,ananya.menon14@shopmail.in,North,Consumer
+CUST-0015,Siddharth Menon,siddharth.menon15@shopmail.in,North,Consumer
+CUST-0016,Priya Gupta,priya.gupta16@shopmail.in,North,Consumer
+CUST-0017,Priya Kapoor,priya.kapoor17@shopmail.in,West,Small Business
+CUST-0018,Pooja Bhat,pooja.bhat18@shopmail.in,East,Corporate
+CUST-0019,Aarav Das,aarav.das19@shopmail.in,North,Consumer
+CUST-0020,Rohan Patel,rohan.patel20@shopmail.in,South,Consumer
+CUST-0021,Kabir Malhotra,kabir.malhotra21@shopmail.in,East,Corporate
+CUST-0022,Meera Kulkarni,meera.kulkarni22@shopmail.in,West,Small Business
+CUST-0023,Kavya Chauhan,kavya.chauhan23@shopmail.in,East,Small Business
+CUST-0024,Tanvi Sharma,tanvi.sharma24@shopmail.in,North,Consumer
+CUST-0025,Rohan Iyer,rohan.iyer25@shopmail.in,West,Corporate
+CUST-0026,Karan Iyer,karan.iyer26@shopmail.in,West,Consumer
+CUST-0027,Diya Gupta,diya.gupta27@shopmail.in,North,Small Business
+CUST-0028,Tanvi Bose,tanvi.bose28@shopmail.in,West,Corporate
+CUST-0029,Vivaan Patel,vivaan.patel29@shopmail.in,North,Small Business
+CUST-0030,Vivaan Sharma,vivaan.sharma30@shopmail.in,South,Consumer
+CUST-0031,Priya Reddy,priya.reddy31@shopmail.in,North,Consumer
+CUST-0032,Siddharth Agarwal,siddharth.agarwal32@shopmail.in,West,Consumer
+CUST-0033,Kabir Agarwal,kabir.agarwal33@shopmail.in,West,Consumer
+CUST-0034,Karan Iyer,karan.iyer34@shopmail.in,South,Consumer
+CUST-0035,Meera Verma,meera.verma35@shopmail.in,East,Consumer
+CUST-0036,Ananya Nair,ananya.nair36@shopmail.in,South,Consumer
+CUST-0037,Siddharth Chauhan,siddharth.chauhan37@shopmail.in,North,Corporate
+CUST-0038,Ananya Reddy,ananya.reddy38@shopmail.in,East,Small Business
+CUST-0039,Siddharth Sharma,siddharth.sharma39@shopmail.in,West,Corporate
+CUST-0040,Siddharth Mehta,siddharth.mehta40@shopmail.in,West,Small Business
+CUST-0041,Rohan Kapoor,rohan.kapoor41@shopmail.in,East,Small Business
+CUST-0042,Ananya Gupta,ananya.gupta42@shopmail.in,East,Consumer
+CUST-0043,Kavya Mehta,kavya.mehta43@shopmail.in,West,Small Business
+CUST-0044,Rahul Bhat,rahul.bhat44@shopmail.in,West,Consumer
+CUST-0045,Priya Malhotra,priya.malhotra45@shopmail.in,North,Consumer
+CUST-0046,Karan Bhat,karan.bhat46@shopmail.in,East,Consumer
+CUST-0047,Priya Reddy,priya.reddy47@shopmail.in,North,Corporate
+CUST-0048,Vivaan Nair,vivaan.nair48@shopmail.in,North,Consumer
+CUST-0049,Diya Rao,diya.rao49@shopmail.in,North,Consumer
+CUST-0050,Rahul Menon,rahul.menon50@shopmail.in,West,Consumer
+CUST-0051,Siddharth Sharma,siddharth.sharma51@shopmail.in,South,Small Business
+CUST-0052,Neha Malhotra,neha.malhotra52@shopmail.in,South,Corporate
+CUST-0053,Diya Chauhan,diya.chauhan53@shopmail.in,South,Small Business
+CUST-0054,Kavya Sinha,kavya.sinha54@shopmail.in,South,Consumer
+CUST-0055,Rahul Kulkarni,rahul.kulkarni55@shopmail.in,South,Consumer
+CUST-0056,Rahul Reddy,rahul.reddy56@shopmail.in,North,Consumer
+CUST-0057,Karan Sharma,karan.sharma57@shopmail.in,South,Consumer
+CUST-0058,Sneha Chauhan,sneha.chauhan58@shopmail.in,North,Consumer
+CUST-0059,Pooja Gupta,pooja.gupta59@shopmail.in,South,Small Business
+CUST-0060,Ishaan Patel,ishaan.patel60@shopmail.in,West,Small Business
+CUST-0061,Arjun Bhat,arjun.bhat61@shopmail.in,West,Corporate
+CUST-0062,Ananya Kulkarni,ananya.kulkarni62@shopmail.in,West,Consumer
+CUST-0063,Aarav Verma,aarav.verma63@shopmail.in,West,Consumer
+CUST-0064,Aditya Das,aditya.das64@shopmail.in,South,Small Business
+CUST-0065,Neha Kapoor,neha.kapoor65@shopmail.in,South,Consumer
+CUST-0066,Aarav Nair,aarav.nair66@shopmail.in,North,Consumer
+CUST-0067,Tanvi Das,tanvi.das67@shopmail.in,West,Consumer
+CUST-0068,Rohan Das,rohan.das68@shopmail.in,West,Consumer
+CUST-0069,Tanvi Agarwal,tanvi.agarwal69@shopmail.in,North,Corporate
+CUST-0070,Pooja Chauhan,pooja.chauhan70@shopmail.in,East,Corporate
+CUST-0071,Siddharth Agarwal,siddharth.agarwal71@shopmail.in,South,Consumer
+CUST-0072,Nikhil Das,nikhil.das72@shopmail.in,West,Consumer
+CUST-0073,Priya Sinha,priya.sinha73@shopmail.in,South,Consumer
+CUST-0074,Pooja Patel,pooja.patel74@shopmail.in,North,Consumer
+CUST-0075,Diya Bhat,diya.bhat75@shopmail.in,East,Consumer
+CUST-0076,Kabir Mehta,kabir.mehta76@shopmail.in,South,Consumer
+CUST-0077,Neha Patel,neha.patel77@shopmail.in,South,Consumer
+CUST-0078,Pooja Rao,pooja.rao78@shopmail.in,West,Small Business
+CUST-0079,Rahul Menon,rahul.menon79@shopmail.in,East,Consumer
+CUST-0080,Sneha Kapoor,sneha.kapoor80@shopmail.in,South,Corporate
+CUST-0081,Kavya Kapoor,kavya.kapoor81@shopmail.in,East,Corporate
+CUST-0082,Siddharth Agarwal,siddharth.agarwal82@shopmail.in,North,Consumer
+CUST-0083,Arjun Mehta,arjun.mehta83@shopmail.in,South,Consumer
+CUST-0084,Nikhil Sharma,nikhil.sharma84@shopmail.in,South,Small Business
+CUST-0085,Rahul Reddy,rahul.reddy85@shopmail.in,East,Corporate
+CUST-0086,Arjun Agarwal,arjun.agarwal86@shopmail.in,West,Consumer
+CUST-0087,Sneha Sharma,sneha.sharma87@shopmail.in,West,Consumer
+CUST-0088,Pooja Reddy,pooja.reddy88@shopmail.in,West,Consumer
+CUST-0089,Neha Das,neha.das89@shopmail.in,South,Small Business
+CUST-0090,Rahul Joshi,rahul.joshi90@shopmail.in,North,Small Business
+CUST-0091,Priya Patel,priya.patel91@shopmail.in,South,Small Business
+CUST-0092,Vivaan Malhotra,vivaan.malhotra92@shopmail.in,West,Consumer
+CUST-0093,Vivaan Sharma,vivaan.sharma93@shopmail.in,East,Consumer
+CUST-0094,Aarav Chauhan,aarav.chauhan94@shopmail.in,West,Consumer
+CUST-0095,Rohan Menon,rohan.menon95@shopmail.in,East,Consumer
+CUST-0096,Priya Malhotra,priya.malhotra96@shopmail.in,West,Consumer
+CUST-0097,Rohan Reddy,rohan.reddy97@shopmail.in,East,Consumer
+CUST-0098,Aarav Kulkarni,aarav.kulkarni98@shopmail.in,North,Corporate
+CUST-0099,Rahul Kapoor,rahul.kapoor99@shopmail.in,East,Consumer
+CUST-0100,Sneha Mehta,sneha.mehta100@shopmail.in,West,Small Business
+CUST-0101,Arjun Nair,arjun.nair101@shopmail.in,North,Consumer
+CUST-0102,Vivaan Malhotra,vivaan.malhotra102@shopmail.in,South,Small Business
+CUST-0103,Aditya Sinha,aditya.sinha103@shopmail.in,North,Consumer
+CUST-0104,Siddharth Bose,siddharth.bose104@shopmail.in,West,Corporate
+CUST-0105,Pooja Iyer,pooja.iyer105@shopmail.in,South,Small Business
+CUST-0106,Priya Chauhan,priya.chauhan106@shopmail.in,East,Consumer
+CUST-0107,Nikhil Das,nikhil.das107@shopmail.in,South,Small Business
+CUST-0108,Priya Bhat,priya.bhat108@shopmail.in,East,Small Business
+CUST-0109,Aditya Joshi,aditya.joshi109@shopmail.in,East,Consumer
+CUST-0110,Pooja Menon,pooja.menon110@shopmail.in,North,Consumer
+CUST-0111,Aarav Bose,aarav.bose111@shopmail.in,East,Consumer
+CUST-0112,Neha Malhotra,neha.malhotra112@shopmail.in,North,Consumer
+CUST-0113,Arjun Joshi,arjun.joshi113@shopmail.in,South,Consumer
+CUST-0114,Neha Patel,neha.patel114@shopmail.in,West,Consumer
+CUST-0115,Karan Mehta,karan.mehta115@shopmail.in,North,Small Business
+CUST-0116,Nikhil Das,nikhil.das116@shopmail.in,North,Consumer
+CUST-0117,Ananya Kapoor,ananya.kapoor117@shopmail.in,North,Consumer
+CUST-0118,Sneha Malhotra,sneha.malhotra118@shopmail.in,South,Consumer
+CUST-0119,Siddharth Agarwal,siddharth.agarwal119@shopmail.in,South,Small Business
+CUST-0120,Priya Kulkarni,priya.kulkarni120@shopmail.in,West,Consumer
+CUST-0121,Neha Bhat,neha.bhat121@shopmail.in,West,Consumer
+CUST-0122,Ishaan Gupta,ishaan.gupta122@shopmail.in,West,Consumer
+CUST-0123,Sneha Sinha,sneha.sinha123@shopmail.in,North,Corporate
+CUST-0124,Neha Kulkarni,neha.kulkarni124@shopmail.in,West,Consumer
+CUST-0125,Aarav Agarwal,aarav.agarwal125@shopmail.in,West,Consumer
+CUST-0126,Vivaan Agarwal,vivaan.agarwal126@shopmail.in,South,Corporate
+CUST-0127,Nikhil Nair,nikhil.nair127@shopmail.in,East,Consumer
+CUST-0128,Nikhil Bose,nikhil.bose128@shopmail.in,South,Consumer
+CUST-0129,Vivaan Joshi,vivaan.joshi129@shopmail.in,East,Consumer
+CUST-0130,Aditya Kapoor,aditya.kapoor130@shopmail.in,South,Consumer
+CUST-0131,Vivaan Iyer,vivaan.iyer131@shopmail.in,West,Consumer
+CUST-0132,Kavya Patel,kavya.patel132@shopmail.in,East,Consumer
+CUST-0133,Siddharth Chauhan,siddharth.chauhan133@shopmail.in,North,Consumer
+CUST-0134,Tanvi Kapoor,tanvi.kapoor134@shopmail.in,South,Consumer
+CUST-0135,Sneha Rao,sneha.rao135@shopmail.in,South,Small Business
+CUST-0136,Arjun Nair,arjun.nair136@shopmail.in,East,Consumer
+CUST-0137,Neha Joshi,neha.joshi137@shopmail.in,North,Consumer
+CUST-0138,Ishaan Agarwal,ishaan.agarwal138@shopmail.in,West,Consumer
+CUST-0139,Pooja Chauhan,pooja.chauhan139@shopmail.in,South,Consumer
+CUST-0140,Kavya Kulkarni,kavya.kulkarni140@shopmail.in,North,Consumer
+CUST-0141,Ananya Joshi,ananya.joshi141@shopmail.in,North,Small Business
+CUST-0142,Neha Rao,neha.rao142@shopmail.in,West,Consumer
+CUST-0143,Kabir Joshi,kabir.joshi143@shopmail.in,East,Consumer
+CUST-0144,Ishaan Kulkarni,ishaan.kulkarni144@shopmail.in,North,Small Business
+CUST-0145,Kavya Das,kavya.das145@shopmail.in,West,Small Business
+CUST-0146,Rahul Joshi,rahul.joshi146@shopmail.in,South,Consumer
+CUST-0147,Aditya Chauhan,aditya.chauhan147@shopmail.in,West,Consumer
+CUST-0148,Diya Chauhan,diya.chauhan148@shopmail.in,West,Consumer
+CUST-0149,Sneha Menon,sneha.menon149@shopmail.in,East,Corporate
+CUST-0150,Priya Menon,priya.menon150@shopmail.in,West,Small Business
+CUST-0151,Nikhil Sinha,nikhil.sinha151@shopmail.in,North,Corporate
+CUST-0152,Ishaan Menon,ishaan.menon152@shopmail.in,South,Small Business
+CUST-0153,Aditya Bose,aditya.bose153@shopmail.in,South,Consumer
+CUST-0154,Rohan Reddy,rohan.reddy154@shopmail.in,South,Small Business
+CUST-0155,Kavya Kapoor,kavya.kapoor155@shopmail.in,East,Consumer
+CUST-0156,Pooja Patel,pooja.patel156@shopmail.in,South,Consumer
+CUST-0157,Rahul Sinha,rahul.sinha157@shopmail.in,East,Consumer
+CUST-0158,Karan Das,karan.das158@shopmail.in,South,Consumer
+CUST-0159,Meera Chauhan,meera.chauhan159@shopmail.in,North,Small Business
+CUST-0160,Vivaan Gupta,vivaan.gupta160@shopmail.in,West,Consumer
+CUST-0161,Kavya Das,kavya.das161@shopmail.in,East,Consumer
+CUST-0162,Aarav Chauhan,aarav.chauhan162@shopmail.in,North,Small Business
+CUST-0163,Kavya Agarwal,kavya.agarwal163@shopmail.in,West,Consumer
+CUST-0164,Ananya Nair,ananya.nair164@shopmail.in,South,Consumer
+CUST-0165,Kabir Bose,kabir.bose165@shopmail.in,East,Consumer
+CUST-0166,Priya Rao,priya.rao166@shopmail.in,East,Corporate
+CUST-0167,Ananya Das,ananya.das167@shopmail.in,South,Consumer
+CUST-0168,Arjun Sinha,arjun.sinha168@shopmail.in,North,Consumer
+CUST-0169,Aditya Joshi,aditya.joshi169@shopmail.in,North,Small Business
+CUST-0170,Diya Sinha,diya.sinha170@shopmail.in,West,Consumer
+CUST-0171,Kavya Menon,kavya.menon171@shopmail.in,North,Small Business
+CUST-0172,Kabir Das,kabir.das172@shopmail.in,South,Consumer
+CUST-0173,Karan Agarwal,karan.agarwal173@shopmail.in,South,Corporate
+CUST-0174,Neha Mehta,neha.mehta174@shopmail.in,North,Consumer
+CUST-0175,Siddharth Verma,siddharth.verma175@shopmail.in,South,Consumer
+CUST-0176,Rahul Kapoor,rahul.kapoor176@shopmail.in,East,Small Business
+CUST-0177,Kabir Bose,kabir.bose177@shopmail.in,East,Consumer
+CUST-0178,Sneha Bhat,sneha.bhat178@shopmail.in,East,Corporate
+CUST-0179,Pooja Nair,pooja.nair179@shopmail.in,South,Consumer
+CUST-0180,Kabir Rao,kabir.rao180@shopmail.in,East,Corporate
+CUST-0181,Aditya Bose,aditya.bose181@shopmail.in,North,Consumer
+CUST-0182,Arjun Kapoor,arjun.kapoor182@shopmail.in,North,Small Business
+CUST-0183,Karan Kapoor,karan.kapoor183@shopmail.in,East,Small Business
+CUST-0184,Nikhil Agarwal,nikhil.agarwal184@shopmail.in,West,Consumer
+CUST-0185,Kavya Mehta,kavya.mehta185@shopmail.in,North,Consumer
+CUST-0186,Rohan Nair,rohan.nair186@shopmail.in,South,Small Business
+CUST-0187,Aarav Verma,aarav.verma187@shopmail.in,South,Consumer
+CUST-0188,Meera Malhotra,meera.malhotra188@shopmail.in,South,Consumer
+CUST-0189,Siddharth Menon,siddharth.menon189@shopmail.in,North,Consumer
+CUST-0190,Ishaan Patel,ishaan.patel190@shopmail.in,North,Consumer
+CUST-0191,Ananya Bose,ananya.bose191@shopmail.in,East,Consumer
+CUST-0192,Pooja Joshi,pooja.joshi192@shopmail.in,South,Small Business
+CUST-0193,Pooja Kulkarni,pooja.kulkarni193@shopmail.in,North,Consumer
+CUST-0194,Pooja Malhotra,pooja.malhotra194@shopmail.in,East,Consumer
+CUST-0195,Siddharth Joshi,siddharth.joshi195@shopmail.in,South,Consumer
+CUST-0196,Rahul Bose,rahul.bose196@shopmail.in,West,Consumer
+CUST-0197,Meera Menon,meera.menon197@shopmail.in,South,Small Business
+CUST-0198,Aarav Kapoor,aarav.kapoor198@shopmail.in,West,Consumer
+CUST-0199,Vivaan Chauhan,vivaan.chauhan199@shopmail.in,North,Small Business
+CUST-0200,Kavya Mehta,kavya.mehta200@shopmail.in,North,Consumer
+CUST-0201,Neha Chauhan,neha.chauhan201@shopmail.in,West,Small Business
+CUST-0202,Kabir Nair,kabir.nair202@shopmail.in,East,Small Business
+CUST-0203,Kavya Das,kavya.das203@shopmail.in,West,Consumer
+CUST-0204,Kabir Patel,kabir.patel204@shopmail.in,East,Consumer
+CUST-0205,Siddharth Reddy,siddharth.reddy205@shopmail.in,West,Small Business
+CUST-0206,Meera Sinha,meera.sinha206@shopmail.in,South,Consumer
+CUST-0207,Ishaan Joshi,ishaan.joshi207@shopmail.in,East,Corporate
+CUST-0208,Kavya Bhat,kavya.bhat208@shopmail.in,East,Consumer
+CUST-0209,Aditya Iyer,aditya.iyer209@shopmail.in,North,Consumer
+CUST-0210,Rahul Agarwal,rahul.agarwal210@shopmail.in,South,Small Business
+CUST-0211,Aarav Joshi,aarav.joshi211@shopmail.in,South,Consumer
+CUST-0212,Priya Menon,priya.menon212@shopmail.in,South,Small Business
+CUST-0213,Meera Nair,meera.nair213@shopmail.in,North,Consumer
+CUST-0214,Arjun Agarwal,arjun.agarwal214@shopmail.in,South,Consumer
+CUST-0215,Aditya Das,aditya.das215@shopmail.in,East,Consumer
+CUST-0216,Siddharth Nair,siddharth.nair216@shopmail.in,West,Corporate
+CUST-0217,Kavya Bose,kavya.bose217@shopmail.in,West,Consumer
+CUST-0218,Karan Iyer,karan.iyer218@shopmail.in,South,Consumer
+CUST-0219,Karan Rao,karan.rao219@shopmail.in,North,Small Business
+CUST-0220,Siddharth Nair,siddharth.nair220@shopmail.in,East,Consumer
+CUST-0221,Priya Verma,priya.verma221@shopmail.in,North,Consumer
+CUST-0222,Pooja Mehta,pooja.mehta222@shopmail.in,East,Consumer
+CUST-0223,Meera Agarwal,meera.agarwal223@shopmail.in,East,Small Business
+CUST-0224,Vivaan Kapoor,vivaan.kapoor224@shopmail.in,West,Corporate
+CUST-0225,Pooja Patel,pooja.patel225@shopmail.in,North,Small Business
+CUST-0226,Arjun Sharma,arjun.sharma226@shopmail.in,West,Consumer
+CUST-0227,Kabir Menon,kabir.menon227@shopmail.in,West,Small Business
+CUST-0228,Karan Gupta,karan.gupta228@shopmail.in,North,Small Business
+CUST-0229,Ananya Bhat,ananya.bhat229@shopmail.in,North,Small Business
+CUST-0230,Arjun Sharma,arjun.sharma230@shopmail.in,West,Corporate
+CUST-0231,Kabir Agarwal,kabir.agarwal231@shopmail.in,West,Consumer
+CUST-0232,Aarav Iyer,aarav.iyer232@shopmail.in,West,Small Business
+CUST-0233,Ananya Menon,ananya.menon233@shopmail.in,South,Consumer
+CUST-0234,Vivaan Iyer,vivaan.iyer234@shopmail.in,North,Consumer
+CUST-0235,Aditya Bose,aditya.bose235@shopmail.in,South,Consumer
+CUST-0236,Sneha Nair,sneha.nair236@shopmail.in,South,Consumer
+CUST-0237,Arjun Verma,arjun.verma237@shopmail.in,North,Corporate
+CUST-0238,Tanvi Kulkarni,tanvi.kulkarni238@shopmail.in,South,Corporate
+CUST-0239,Vivaan Bose,vivaan.bose239@shopmail.in,East,Consumer
+CUST-0240,Rohan Bose,rohan.bose240@shopmail.in,North,Consumer
+CUST-0241,Aditya Bhat,aditya.bhat241@shopmail.in,North,Consumer
+CUST-0242,Priya Chauhan,priya.chauhan242@shopmail.in,North,Consumer
+CUST-0243,Diya Kapoor,diya.kapoor243@shopmail.in,East,Consumer
+CUST-0244,Pooja Sinha,pooja.sinha244@shopmail.in,North,Consumer
+CUST-0245,Rohan Agarwal,rohan.agarwal245@shopmail.in,North,Consumer
+CUST-0246,Pooja Mehta,pooja.mehta246@shopmail.in,South,Small Business
+CUST-0247,Rahul Rao,rahul.rao247@shopmail.in,North,Consumer
+CUST-0248,Diya Joshi,diya.joshi248@shopmail.in,South,Consumer
+CUST-0249,Nikhil Patel,nikhil.patel249@shopmail.in,West,Consumer
+CUST-0250,Siddharth Nair,siddharth.nair250@shopmail.in,North,Consumer
+CUST-0251,Kabir Agarwal,kabir.agarwal251@shopmail.in,West,Corporate
+CUST-0252,Karan Bhat,karan.bhat252@shopmail.in,North,Consumer
+CUST-0253,Siddharth Verma,siddharth.verma253@shopmail.in,East,Consumer
+CUST-0254,Meera Nair,meera.nair254@shopmail.in,North,Consumer
+CUST-0255,Nikhil Mehta,nikhil.mehta255@shopmail.in,East,Consumer
+CUST-0256,Karan Malhotra,karan.malhotra256@shopmail.in,West,Consumer
+CUST-0257,Ananya Rao,ananya.rao257@shopmail.in,East,Corporate
+CUST-0258,Arjun Chauhan,arjun.chauhan258@shopmail.in,North,Consumer
+CUST-0259,Arjun Joshi,arjun.joshi259@shopmail.in,West,Consumer
+CUST-0260,Kavya Bhat,kavya.bhat260@shopmail.in,South,Consumer
+CUST-0261,Kabir Menon,kabir.menon261@shopmail.in,North,Consumer
+CUST-0262,Aarav Patel,aarav.patel262@shopmail.in,North,Consumer
+CUST-0263,Siddharth Das,siddharth.das263@shopmail.in,South,Consumer
+CUST-0264,Diya Menon,diya.menon264@shopmail.in,North,Corporate
+CUST-0265,Kabir Reddy,kabir.reddy265@shopmail.in,North,Consumer
+CUST-0266,Aditya Joshi,aditya.joshi266@shopmail.in,South,Consumer
+CUST-0267,Arjun Das,arjun.das267@shopmail.in,South,Consumer
+CUST-0268,Tanvi Nair,tanvi.nair268@shopmail.in,South,Consumer
+CUST-0269,Sneha Bose,sneha.bose269@shopmail.in,South,Consumer
+CUST-0270,Ananya Kapoor,ananya.kapoor270@shopmail.in,East,Consumer
+CUST-0271,Neha Kulkarni,neha.kulkarni271@shopmail.in,East,Small Business
+CUST-0272,Priya Kulkarni,priya.kulkarni272@shopmail.in,South,Consumer
+CUST-0273,Siddharth Reddy,siddharth.reddy273@shopmail.in,West,Consumer
+CUST-0274,Ananya Sinha,ananya.sinha274@shopmail.in,South,Small Business
+CUST-0275,Meera Patel,meera.patel275@shopmail.in,South,Small Business
+CUST-0276,Siddharth Sharma,siddharth.sharma276@shopmail.in,South,Consumer
+CUST-0277,Diya Menon,diya.menon277@shopmail.in,South,Consumer
+CUST-0278,Siddharth Kulkarni,siddharth.kulkarni278@shopmail.in,West,Consumer
+CUST-0279,Diya Reddy,diya.reddy279@shopmail.in,East,Consumer
+CUST-0280,Meera Patel,meera.patel280@shopmail.in,South,Consumer
+CUST-0281,Siddharth Menon,siddharth.menon281@shopmail.in,South,Consumer
+CUST-0282,Kavya Bhat,kavya.bhat282@shopmail.in,West,Small Business
+CUST-0283,Aditya Sinha,aditya.sinha283@shopmail.in,North,Consumer
+CUST-0284,Neha Malhotra,neha.malhotra284@shopmail.in,South,Corporate
+CUST-0285,Kabir Mehta,kabir.mehta285@shopmail.in,West,Consumer
+CUST-0286,Ishaan Chauhan,ishaan.chauhan286@shopmail.in,West,Small Business
+CUST-0287,Aditya Reddy,aditya.reddy287@shopmail.in,East,Small Business
+CUST-0288,Pooja Menon,pooja.menon288@shopmail.in,North,Consumer
+CUST-0289,Sneha Chauhan,sneha.chauhan289@shopmail.in,South,Corporate
+CUST-0290,Diya Iyer,diya.iyer290@shopmail.in,South,Consumer
+CUST-0291,Kavya Joshi,kavya.joshi291@shopmail.in,North,Consumer
+CUST-0292,Aditya Kulkarni,aditya.kulkarni292@shopmail.in,South,Consumer
+CUST-0293,Meera Kulkarni,meera.kulkarni293@shopmail.in,West,Corporate
+CUST-0294,Aditya Chauhan,aditya.chauhan294@shopmail.in,North,Consumer
+CUST-0295,Sneha Agarwal,sneha.agarwal295@shopmail.in,East,Small Business
+CUST-0296,Vivaan Das,vivaan.das296@shopmail.in,East,Consumer
+CUST-0297,Neha Bhat,neha.bhat297@shopmail.in,North,Consumer
+CUST-0298,Vivaan Das,vivaan.das298@shopmail.in,West,Corporate
+CUST-0299,Diya Patel,diya.patel299@shopmail.in,South,Consumer
+CUST-0300,Ananya Das,ananya.das300@shopmail.in,East,Consumer
+CUST-0301,Arjun Reddy,arjun.reddy301@shopmail.in,South,Corporate
+CUST-0302,Rahul Rao,rahul.rao302@shopmail.in,North,Small Business
+CUST-0303,Vivaan Bhat,vivaan.bhat303@shopmail.in,West,Consumer
+CUST-0304,Rahul Kulkarni,rahul.kulkarni304@shopmail.in,West,Small Business
+CUST-0305,Arjun Iyer,arjun.iyer305@shopmail.in,South,Consumer
+CUST-0306,Kabir Malhotra,kabir.malhotra306@shopmail.in,South,Small Business
+CUST-0307,Rahul Iyer,rahul.iyer307@shopmail.in,North,Corporate
+CUST-0308,Kavya Agarwal,kavya.agarwal308@shopmail.in,South,Small Business
+CUST-0309,Kabir Sinha,kabir.sinha309@shopmail.in,West,Small Business
+CUST-0310,Tanvi Malhotra,tanvi.malhotra310@shopmail.in,West,Consumer
+CUST-0311,Neha Bhat,neha.bhat311@shopmail.in,East,Consumer
+CUST-0312,Ananya Iyer,ananya.iyer312@shopmail.in,West,Consumer
+CUST-0313,Rohan Sinha,rohan.sinha313@shopmail.in,North,Small Business
+CUST-0314,Tanvi Verma,tanvi.verma314@shopmail.in,North,Corporate
+CUST-0315,Arjun Iyer,arjun.iyer315@shopmail.in,North,Consumer
+CUST-0316,Ishaan Chauhan,ishaan.chauhan316@shopmail.in,East,Consumer
+CUST-0317,Pooja Verma,pooja.verma317@shopmail.in,South,Small Business
+CUST-0318,Ananya Das,ananya.das318@shopmail.in,North,Small Business
+CUST-0319,Pooja Mehta,pooja.mehta319@shopmail.in,South,Consumer
+CUST-0320,Nikhil Gupta,nikhil.gupta320@shopmail.in,South,Corporate
+CUST-0321,Pooja Das,pooja.das321@shopmail.in,North,Small Business
+CUST-0322,Tanvi Sinha,tanvi.sinha322@shopmail.in,South,Consumer
+CUST-0323,Neha Chauhan,neha.chauhan323@shopmail.in,West,Consumer
+CUST-0324,Nikhil Malhotra,nikhil.malhotra324@shopmail.in,South,Consumer
+CUST-0325,Tanvi Nair,tanvi.nair325@shopmail.in,West,Small Business
+CUST-0326,Priya Das,priya.das326@shopmail.in,East,Consumer
+CUST-0327,Siddharth Patel,siddharth.patel327@shopmail.in,East,Consumer
+CUST-0328,Pooja Malhotra,pooja.malhotra328@shopmail.in,East,Consumer
+CUST-0329,Rahul Sinha,rahul.sinha329@shopmail.in,South,Consumer
+CUST-0330,Aditya Malhotra,aditya.malhotra330@shopmail.in,West,Consumer
+CUST-0331,Rohan Bhat,rohan.bhat331@shopmail.in,North,Consumer
+CUST-0332,Kavya Bose,kavya.bose332@shopmail.in,North,Consumer
+CUST-0333,Nikhil Das,nikhil.das333@shopmail.in,North,Corporate
+CUST-0334,Aarav Joshi,aarav.joshi334@shopmail.in,West,Consumer
+CUST-0335,Arjun Sinha,arjun.sinha335@shopmail.in,South,Small Business
+CUST-0336,Ananya Kulkarni,ananya.kulkarni336@shopmail.in,West,Consumer
+CUST-0337,Arjun Das,arjun.das337@shopmail.in,West,Small Business
+CUST-0338,Nikhil Chauhan,nikhil.chauhan338@shopmail.in,South,Small Business
+CUST-0339,Sneha Mehta,sneha.mehta339@shopmail.in,North,Consumer
+CUST-0340,Aarav Chauhan,aarav.chauhan340@shopmail.in,South,Consumer
+CUST-0341,Ishaan Patel,ishaan.patel341@shopmail.in,South,Consumer
+CUST-0342,Tanvi Agarwal,tanvi.agarwal342@shopmail.in,South,Corporate
+CUST-0343,Karan Sharma,karan.sharma343@shopmail.in,South,Consumer
+CUST-0344,Rahul Malhotra,rahul.malhotra344@shopmail.in,West,Consumer
+CUST-0345,Aditya Malhotra,aditya.malhotra345@shopmail.in,West,Small Business
+CUST-0346,Rohan Menon,rohan.menon346@shopmail.in,North,Consumer
+CUST-0347,Vivaan Malhotra,vivaan.malhotra347@shopmail.in,South,Small Business
+CUST-0348,Ishaan Das,ishaan.das348@shopmail.in,East,Consumer
+CUST-0349,Ishaan Iyer,ishaan.iyer349@shopmail.in,West,Small Business
+CUST-0350,Pooja Verma,pooja.verma350@shopmail.in,South,Consumer
+CUST-0351,Neha Verma,neha.verma351@shopmail.in,South,Consumer
+CUST-0352,Rahul Agarwal,rahul.agarwal352@shopmail.in,South,Consumer
+CUST-0353,Neha Kulkarni,neha.kulkarni353@shopmail.in,South,Small Business
+CUST-0354,Diya Joshi,diya.joshi354@shopmail.in,West,Consumer
+CUST-0355,Rahul Das,rahul.das355@shopmail.in,East,Consumer
+CUST-0356,Ishaan Bose,ishaan.bose356@shopmail.in,North,Consumer
+CUST-0357,Tanvi Joshi,tanvi.joshi357@shopmail.in,East,Small Business
+CUST-0358,Aditya Rao,aditya.rao358@shopmail.in,North,Small Business
+CUST-0359,Karan Kulkarni,karan.kulkarni359@shopmail.in,South,Consumer
+CUST-0360,Kavya Kulkarni,kavya.kulkarni360@shopmail.in,South,Small Business
+CUST-0361,Ishaan Das,ishaan.das361@shopmail.in,South,Consumer
+CUST-0362,Meera Chauhan,meera.chauhan362@shopmail.in,East,Consumer
+CUST-0363,Vivaan Patel,vivaan.patel363@shopmail.in,North,Consumer
+CUST-0364,Tanvi Reddy,tanvi.reddy364@shopmail.in,East,Consumer
+CUST-0365,Arjun Das,arjun.das365@shopmail.in,West,Consumer
+CUST-0366,Meera Malhotra,meera.malhotra366@shopmail.in,South,Consumer
+CUST-0367,Arjun Iyer,arjun.iyer367@shopmail.in,North,Corporate
+CUST-0368,Meera Das,meera.das368@shopmail.in,North,Consumer
+CUST-0369,Tanvi Malhotra,tanvi.malhotra369@shopmail.in,South,Small Business
+CUST-0370,Ananya Nair,ananya.nair370@shopmail.in,West,Consumer
+CUST-0371,Tanvi Kapoor,tanvi.kapoor371@shopmail.in,East,Consumer
+CUST-0372,Priya Das,priya.das372@shopmail.in,West,Consumer
+CUST-0373,Nikhil Gupta,nikhil.gupta373@shopmail.in,West,Small Business
+CUST-0374,Pooja Reddy,pooja.reddy374@shopmail.in,East,Consumer
+CUST-0375,Aditya Bhat,aditya.bhat375@shopmail.in,North,Small Business
+CUST-0376,Karan Agarwal,karan.agarwal376@shopmail.in,South,Consumer
+CUST-0377,Ishaan Reddy,ishaan.reddy377@shopmail.in,North,Consumer
+CUST-0378,Rohan Gupta,rohan.gupta378@shopmail.in,North,Consumer
+CUST-0379,Nikhil Sharma,nikhil.sharma379@shopmail.in,South,Consumer
+CUST-0380,Pooja Agarwal,pooja.agarwal380@shopmail.in,West,Corporate
+CUST-0381,Aditya Kulkarni,aditya.kulkarni381@shopmail.in,South,Small Business
+CUST-0382,Nikhil Sinha,nikhil.sinha382@shopmail.in,South,Consumer
+CUST-0383,Sneha Patel,sneha.patel383@shopmail.in,West,Consumer
+CUST-0384,Aditya Das,aditya.das384@shopmail.in,South,Consumer
+CUST-0385,Kabir Agarwal,kabir.agarwal385@shopmail.in,North,Consumer
+CUST-0386,Kabir Rao,kabir.rao386@shopmail.in,South,Corporate
+CUST-0387,Rohan Sinha,rohan.sinha387@shopmail.in,West,Consumer
+CUST-0388,Diya Mehta,diya.mehta388@shopmail.in,South,Corporate
+CUST-0389,Kavya Patel,kavya.patel389@shopmail.in,West,Small Business
+CUST-0390,Karan Joshi,karan.joshi390@shopmail.in,West,Consumer
+CUST-0391,Karan Patel,karan.patel391@shopmail.in,South,Consumer
+CUST-0392,Sneha Iyer,sneha.iyer392@shopmail.in,West,Small Business
+CUST-0393,Arjun Bhat,arjun.bhat393@shopmail.in,East,Consumer
+CUST-0394,Aarav Patel,aarav.patel394@shopmail.in,West,Small Business
+CUST-0395,Sneha Joshi,sneha.joshi395@shopmail.in,North,Small Business
+CUST-0396,Siddharth Chauhan,siddharth.chauhan396@shopmail.in,North,Consumer
+CUST-0397,Karan Kulkarni,karan.kulkarni397@shopmail.in,North,Consumer
+CUST-0398,Ananya Kapoor,ananya.kapoor398@shopmail.in,South,Consumer
+CUST-0399,Vivaan Reddy,vivaan.reddy399@shopmail.in,South,Consumer
+CUST-0400,Neha Bhat,neha.bhat400@shopmail.in,North,Consumer
+CUST-0401,Diya Malhotra,diya.malhotra401@shopmail.in,East,Consumer
+CUST-0402,Meera Sinha,meera.sinha402@shopmail.in,North,Consumer
+CUST-0403,Pooja Nair,pooja.nair403@shopmail.in,West,Consumer
+CUST-0404,Rohan Verma,rohan.verma404@shopmail.in,South,Consumer
+CUST-0405,Arjun Rao,arjun.rao405@shopmail.in,West,Corporate
+CUST-0406,Ishaan Bhat,ishaan.bhat406@shopmail.in,East,Small Business
+CUST-0407,Neha Reddy,neha.reddy407@shopmail.in,South,Consumer
+CUST-0408,Nikhil Kulkarni,nikhil.kulkarni408@shopmail.in,South,Consumer
+CUST-0409,Rahul Sinha,rahul.sinha409@shopmail.in,South,Consumer
+CUST-0410,Sneha Malhotra,sneha.malhotra410@shopmail.in,West,Consumer
+CUST-0411,Arjun Bose,arjun.bose411@shopmail.in,West,Consumer
+CUST-0412,Rohan Rao,rohan.rao412@shopmail.in,West,Consumer
+CUST-0413,Meera Kapoor,meera.kapoor413@shopmail.in,South,Consumer
+CUST-0414,Sneha Agarwal,sneha.agarwal414@shopmail.in,West,Consumer
+CUST-0415,Aditya Kapoor,aditya.kapoor415@shopmail.in,South,Small Business
+CUST-0416,Priya Chauhan,priya.chauhan416@shopmail.in,North,Consumer
+CUST-0417,Rohan Kapoor,rohan.kapoor417@shopmail.in,South,Corporate
+CUST-0418,Karan Malhotra,karan.malhotra418@shopmail.in,North,Consumer
+CUST-0419,Tanvi Kapoor,tanvi.kapoor419@shopmail.in,South,Consumer
+CUST-0420,Kabir Bhat,kabir.bhat420@shopmail.in,East,Consumer
+CUST-0421,Kabir Chauhan,kabir.chauhan421@shopmail.in,East,Consumer
+CUST-0422,Arjun Bhat,arjun.bhat422@shopmail.in,West,Corporate
+CUST-0423,Kavya Menon,kavya.menon423@shopmail.in,South,Small Business
+CUST-0424,Karan Bose,karan.bose424@shopmail.in,North,Consumer
+CUST-0425,Aarav Malhotra,aarav.malhotra425@shopmail.in,South,Consumer
+CUST-0426,Siddharth Menon,siddharth.menon426@shopmail.in,South,Corporate
+CUST-0427,Aarav Chauhan,aarav.chauhan427@shopmail.in,South,Corporate
+CUST-0428,Sneha Menon,sneha.menon428@shopmail.in,West,Consumer
+CUST-0429,Nikhil Reddy,nikhil.reddy429@shopmail.in,South,Small Business
+CUST-0430,Rahul Iyer,rahul.iyer430@shopmail.in,East,Consumer
+CUST-0431,Sneha Nair,sneha.nair431@shopmail.in,West,Consumer
+CUST-0432,Siddharth Iyer,siddharth.iyer432@shopmail.in,South,Consumer
+CUST-0433,Tanvi Chauhan,tanvi.chauhan433@shopmail.in,East,Corporate
+CUST-0434,Vivaan Iyer,vivaan.iyer434@shopmail.in,South,Consumer
+CUST-0435,Nikhil Sinha,nikhil.sinha435@shopmail.in,South,Corporate
+CUST-0436,Pooja Agarwal,pooja.agarwal436@shopmail.in,South,Consumer
+CUST-0437,Priya Chauhan,priya.chauhan437@shopmail.in,South,Corporate
+CUST-0438,Priya Agarwal,priya.agarwal438@shopmail.in,South,Corporate
+CUST-0439,Kavya Kulkarni,kavya.kulkarni439@shopmail.in,North,Small Business
+CUST-0440,Nikhil Bhat,nikhil.bhat440@shopmail.in,South,Consumer
+CUST-0441,Priya Kulkarni,priya.kulkarni441@shopmail.in,West,Small Business
+CUST-0442,Rahul Kapoor,rahul.kapoor442@shopmail.in,East,Corporate
+CUST-0443,Kabir Kulkarni,kabir.kulkarni443@shopmail.in,West,Corporate
+CUST-0444,Aditya Malhotra,aditya.malhotra444@shopmail.in,East,Small Business
+CUST-0445,Nikhil Gupta,nikhil.gupta445@shopmail.in,West,Consumer
+CUST-0446,Karan Joshi,karan.joshi446@shopmail.in,West,Consumer
+CUST-0447,Sneha Mehta,sneha.mehta447@shopmail.in,West,Small Business
+CUST-0448,Tanvi Mehta,tanvi.mehta448@shopmail.in,North,Consumer
+CUST-0449,Siddharth Bhat,siddharth.bhat449@shopmail.in,North,Consumer
+CUST-0450,Kabir Sharma,kabir.sharma450@shopmail.in,East,Corporate
+CUST-0451,Ishaan Rao,ishaan.rao451@shopmail.in,North,Corporate
+CUST-0452,Nikhil Bose,nikhil.bose452@shopmail.in,North,Small Business
+CUST-0453,Kavya Bhat,kavya.bhat453@shopmail.in,West,Consumer
+CUST-0454,Aditya Menon,aditya.menon454@shopmail.in,West,Small Business
+CUST-0455,Vivaan Reddy,vivaan.reddy455@shopmail.in,South,Small Business
+CUST-0456,Vivaan Kapoor,vivaan.kapoor456@shopmail.in,North,Consumer
+CUST-0457,Kavya Verma,kavya.verma457@shopmail.in,West,Consumer
+CUST-0458,Rohan Bhat,rohan.bhat458@shopmail.in,West,Corporate
+CUST-0459,Karan Sinha,karan.sinha459@shopmail.in,South,Corporate
+CUST-0460,Tanvi Das,tanvi.das460@shopmail.in,West,Small Business
+CUST-0461,Diya Reddy,diya.reddy461@shopmail.in,North,Small Business
+CUST-0462,Ishaan Sharma,ishaan.sharma462@shopmail.in,North,Small Business
+CUST-0463,Sneha Gupta,sneha.gupta463@shopmail.in,West,Small Business
+CUST-0464,Rahul Rao,rahul.rao464@shopmail.in,South,Consumer
+CUST-0465,Rohan Reddy,rohan.reddy465@shopmail.in,East,Consumer
+CUST-0466,Ananya Sharma,ananya.sharma466@shopmail.in,West,Consumer
+CUST-0467,Priya Bhat,priya.bhat467@shopmail.in,South,Small Business
+CUST-0468,Aarav Joshi,aarav.joshi468@shopmail.in,North,Small Business
+CUST-0469,Vivaan Nair,vivaan.nair469@shopmail.in,South,Consumer
+CUST-0470,Tanvi Kulkarni,tanvi.kulkarni470@shopmail.in,North,Small Business
+CUST-0471,Kavya Malhotra,kavya.malhotra471@shopmail.in,North,Consumer
+CUST-0472,Kabir Bose,kabir.bose472@shopmail.in,West,Small Business
+CUST-0473,Arjun Malhotra,arjun.malhotra473@shopmail.in,South,Consumer
+CUST-0474,Nikhil Agarwal,nikhil.agarwal474@shopmail.in,East,Small Business
+CUST-0475,Ananya Chauhan,ananya.chauhan475@shopmail.in,East,Consumer
+CUST-0476,Pooja Sinha,pooja.sinha476@shopmail.in,North,Consumer
+CUST-0477,Sneha Nair,sneha.nair477@shopmail.in,West,Consumer
+CUST-0478,Tanvi Gupta,tanvi.gupta478@shopmail.in,North,Consumer
+CUST-0479,Diya Sinha,diya.sinha479@shopmail.in,South,Small Business
+CUST-0480,Sneha Bose,sneha.bose480@shopmail.in,West,Consumer
+CUST-0481,Vivaan Das,vivaan.das481@shopmail.in,West,Consumer
+CUST-0482,Sneha Verma,sneha.verma482@shopmail.in,South,Small Business
+CUST-0483,Kavya Sharma,kavya.sharma483@shopmail.in,South,Small Business
+CUST-0484,Neha Menon,neha.menon484@shopmail.in,West,Consumer
+CUST-0485,Aditya Agarwal,aditya.agarwal485@shopmail.in,East,Corporate
+CUST-0486,Aditya Bose,aditya.bose486@shopmail.in,West,Consumer
+CUST-0487,Kabir Rao,kabir.rao487@shopmail.in,South,Corporate
+CUST-0488,Pooja Kapoor,pooja.kapoor488@shopmail.in,South,Small Business
+CUST-0489,Karan Iyer,karan.iyer489@shopmail.in,North,Consumer
+CUST-0490,Ishaan Agarwal,ishaan.agarwal490@shopmail.in,South,Consumer
+CUST-0491,Ananya Sharma,ananya.sharma491@shopmail.in,North,Corporate
+CUST-0492,Pooja Agarwal,pooja.agarwal492@shopmail.in,South,Consumer
+CUST-0493,Ananya Mehta,ananya.mehta493@shopmail.in,South,Consumer
+CUST-0494,Neha Nair,neha.nair494@shopmail.in,West,Small Business
+CUST-0495,Arjun Sharma,arjun.sharma495@shopmail.in,West,Consumer
+CUST-0496,Arjun Verma,arjun.verma496@shopmail.in,South,Small Business
+CUST-0497,Vivaan Mehta,vivaan.mehta497@shopmail.in,North,Consumer
+CUST-0498,Ananya Agarwal,ananya.agarwal498@shopmail.in,West,Corporate
+CUST-0499,Vivaan Iyer,vivaan.iyer499@shopmail.in,South,Consumer
+CUST-0500,Sneha Bhat,sneha.bhat500@shopmail.in,North,Small Business
+CUST-0501,Diya Mehta,diya.mehta501@shopmail.in,South,Consumer
+CUST-0502,Tanvi Mehta,tanvi.mehta502@shopmail.in,South,Consumer
+CUST-0503,Karan Menon,karan.menon503@shopmail.in,East,Corporate
+CUST-0504,Siddharth Agarwal,siddharth.agarwal504@shopmail.in,South,Corporate
+CUST-0505,Rahul Sinha,rahul.sinha505@shopmail.in,South,Consumer
+CUST-0506,Kabir Kulkarni,kabir.kulkarni506@shopmail.in,South,Small Business
+CUST-0507,Nikhil Mehta,nikhil.mehta507@shopmail.in,East,Consumer
+CUST-0508,Kabir Das,kabir.das508@shopmail.in,East,Consumer
+CUST-0509,Siddharth Agarwal,siddharth.agarwal509@shopmail.in,South,Consumer
+CUST-0510,Priya Gupta,priya.gupta510@shopmail.in,South,Consumer
+CUST-0511,Pooja Malhotra,pooja.malhotra511@shopmail.in,West,Small Business
+CUST-0512,Neha Verma,neha.verma512@shopmail.in,West,Small Business
+CUST-0513,Arjun Verma,arjun.verma513@shopmail.in,East,Consumer
+CUST-0514,Sneha Agarwal,sneha.agarwal514@shopmail.in,West,Consumer
+CUST-0515,Diya Kulkarni,diya.kulkarni515@shopmail.in,East,Consumer
+CUST-0516,Neha Nair,neha.nair516@shopmail.in,North,Small Business
+CUST-0517,Ananya Chauhan,ananya.chauhan517@shopmail.in,North,Consumer
+CUST-0518,Ananya Agarwal,ananya.agarwal518@shopmail.in,South,Consumer
+CUST-0519,Pooja Agarwal,pooja.agarwal519@shopmail.in,North,Consumer
+CUST-0520,Meera Sinha,meera.sinha520@shopmail.in,East,Consumer
+CUST-0521,Nikhil Bhat,nikhil.bhat521@shopmail.in,East,Consumer
+CUST-0522,Siddharth Verma,siddharth.verma522@shopmail.in,North,Consumer
+CUST-0523,Kabir Sharma,kabir.sharma523@shopmail.in,West,Corporate
+CUST-0524,Sneha Rao,sneha.rao524@shopmail.in,South,Consumer
+CUST-0525,Ananya Kapoor,ananya.kapoor525@shopmail.in,North,Consumer
+CUST-0526,Karan Bhat,karan.bhat526@shopmail.in,West,Small Business
+CUST-0527,Nikhil Das,nikhil.das527@shopmail.in,West,Small Business
+CUST-0528,Ishaan Iyer,ishaan.iyer528@shopmail.in,North,Consumer
+CUST-0529,Karan Verma,karan.verma529@shopmail.in,South,Small Business
+CUST-0530,Aditya Verma,aditya.verma530@shopmail.in,North,Consumer
+CUST-0531,Ananya Patel,ananya.patel531@shopmail.in,North,Consumer
+CUST-0532,Tanvi Das,tanvi.das532@shopmail.in,South,Consumer
+CUST-0533,Arjun Bose,arjun.bose533@shopmail.in,North,Consumer
+CUST-0534,Karan Agarwal,karan.agarwal534@shopmail.in,South,Consumer
+CUST-0535,Priya Agarwal,priya.agarwal535@shopmail.in,East,Consumer
+CUST-0536,Siddharth Reddy,siddharth.reddy536@shopmail.in,West,Consumer
+CUST-0537,Kabir Mehta,kabir.mehta537@shopmail.in,West,Consumer
+CUST-0538,Meera Joshi,meera.joshi538@shopmail.in,North,Consumer
+CUST-0539,Rahul Das,rahul.das539@shopmail.in,North,Corporate
+CUST-0540,Ananya Kulkarni,ananya.kulkarni540@shopmail.in,North,Small Business
+CUST-0541,Vivaan Patel,vivaan.patel541@shopmail.in,South,Consumer
+CUST-0542,Nikhil Verma,nikhil.verma542@shopmail.in,North,Small Business
+CUST-0543,Aditya Bose,aditya.bose543@shopmail.in,East,Small Business
+CUST-0544,Diya Menon,diya.menon544@shopmail.in,East,Corporate
+CUST-0545,Tanvi Verma,tanvi.verma545@shopmail.in,West,Corporate
+CUST-0546,Sneha Bose,sneha.bose546@shopmail.in,West,Corporate
+CUST-0547,Priya Agarwal,priya.agarwal547@shopmail.in,North,Consumer
+CUST-0548,Diya Sharma,diya.sharma548@shopmail.in,East,Consumer
+CUST-0549,Rahul Patel,rahul.patel549@shopmail.in,South,Consumer
+CUST-0550,Sneha Kapoor,sneha.kapoor550@shopmail.in,North,Consumer
+CUST-0551,Rahul Iyer,rahul.iyer551@shopmail.in,North,Small Business
+CUST-0552,Aditya Sinha,aditya.sinha552@shopmail.in,North,Consumer
+CUST-0553,Rohan Rao,rohan.rao553@shopmail.in,West,Consumer
+CUST-0554,Arjun Chauhan,arjun.chauhan554@shopmail.in,East,Consumer
+CUST-0555,Diya Sharma,diya.sharma555@shopmail.in,North,Small Business
+CUST-0556,Pooja Bose,pooja.bose556@shopmail.in,West,Consumer
+CUST-0557,Rahul Rao,rahul.rao557@shopmail.in,West,Consumer
+CUST-0558,Rahul Patel,rahul.patel558@shopmail.in,North,Consumer
+CUST-0559,Ananya Patel,ananya.patel559@shopmail.in,West,Consumer
+CUST-0560,Kabir Kapoor,kabir.kapoor560@shopmail.in,South,Consumer
+CUST-0561,Aarav Kulkarni,aarav.kulkarni561@shopmail.in,South,Small Business
+CUST-0562,Rohan Iyer,rohan.iyer562@shopmail.in,West,Consumer
+CUST-0563,Karan Agarwal,karan.agarwal563@shopmail.in,South,Consumer
+CUST-0564,Aditya Malhotra,aditya.malhotra564@shopmail.in,South,Consumer
+CUST-0565,Diya Kapoor,diya.kapoor565@shopmail.in,West,Consumer
+CUST-0566,Aditya Agarwal,aditya.agarwal566@shopmail.in,East,Corporate
+CUST-0567,Sneha Sinha,sneha.sinha567@shopmail.in,West,Consumer
+CUST-0568,Kabir Joshi,kabir.joshi568@shopmail.in,South,Consumer
+CUST-0569,Aditya Reddy,aditya.reddy569@shopmail.in,South,Consumer
+CUST-0570,Nikhil Patel,nikhil.patel570@shopmail.in,South,Corporate
+CUST-0571,Nikhil Chauhan,nikhil.chauhan571@shopmail.in,North,Consumer
+CUST-0572,Kabir Kulkarni,kabir.kulkarni572@shopmail.in,West,Consumer
+CUST-0573,Arjun Kapoor,arjun.kapoor573@shopmail.in,East,Consumer
+CUST-0574,Diya Rao,diya.rao574@shopmail.in,East,Small Business
+CUST-0575,Arjun Iyer,arjun.iyer575@shopmail.in,South,Consumer
+CUST-0576,Neha Bose,neha.bose576@shopmail.in,South,Corporate
+CUST-0577,Diya Kulkarni,diya.kulkarni577@shopmail.in,North,Small Business
+CUST-0578,Sneha Mehta,sneha.mehta578@shopmail.in,South,Consumer
+CUST-0579,Rahul Malhotra,rahul.malhotra579@shopmail.in,West,Consumer
+CUST-0580,Sneha Agarwal,sneha.agarwal580@shopmail.in,West,Small Business
+CUST-0581,Aarav Das,aarav.das581@shopmail.in,East,Consumer
+CUST-0582,Kavya Patel,kavya.patel582@shopmail.in,East,Small Business
+CUST-0583,Siddharth Bose,siddharth.bose583@shopmail.in,West,Consumer
+CUST-0584,Priya Iyer,priya.iyer584@shopmail.in,North,Small Business
+CUST-0585,Aditya Das,aditya.das585@shopmail.in,East,Consumer
+CUST-0586,Rahul Agarwal,rahul.agarwal586@shopmail.in,South,Corporate
+CUST-0587,Siddharth Agarwal,siddharth.agarwal587@shopmail.in,West,Corporate
+CUST-0588,Karan Chauhan,karan.chauhan588@shopmail.in,North,Consumer
+CUST-0589,Ananya Malhotra,ananya.malhotra589@shopmail.in,West,Consumer
+CUST-0590,Sneha Kapoor,sneha.kapoor590@shopmail.in,East,Consumer
+CUST-0591,Siddharth Nair,siddharth.nair591@shopmail.in,West,Consumer
+CUST-0592,Tanvi Sinha,tanvi.sinha592@shopmail.in,South,Small Business
+CUST-0593,Ananya Das,ananya.das593@shopmail.in,South,Consumer
+CUST-0594,Sneha Sinha,sneha.sinha594@shopmail.in,West,Corporate
+CUST-0595,Nikhil Nair,nikhil.nair595@shopmail.in,South,Corporate
+CUST-0596,Aditya Nair,aditya.nair596@shopmail.in,East,Small Business
+CUST-0597,Meera Kulkarni,meera.kulkarni597@shopmail.in,South,Small Business
+CUST-0598,Tanvi Bose,tanvi.bose598@shopmail.in,South,Consumer
+CUST-0599,Pooja Bhat,pooja.bhat599@shopmail.in,West,Consumer
+CUST-0600,Rohan Sharma,rohan.sharma600@shopmail.in,East,Small Business
+CUST-0601,Ishaan Mehta,ishaan.mehta601@shopmail.in,South,Consumer
+CUST-0602,Diya Agarwal,diya.agarwal602@shopmail.in,South,Consumer
+CUST-0603,Rahul Reddy,rahul.reddy603@shopmail.in,West,Small Business
+CUST-0604,Rahul Sharma,rahul.sharma604@shopmail.in,North,Corporate
+CUST-0605,Pooja Menon,pooja.menon605@shopmail.in,South,Consumer
+CUST-0606,Neha Gupta,neha.gupta606@shopmail.in,West,Small Business
+CUST-0607,Aditya Menon,aditya.menon607@shopmail.in,West,Corporate
+CUST-0608,Ishaan Malhotra,ishaan.malhotra608@shopmail.in,South,Consumer
+CUST-0609,Priya Bose,priya.bose609@shopmail.in,South,Small Business
+CUST-0610,Arjun Kapoor,arjun.kapoor610@shopmail.in,North,Consumer
+CUST-0611,Meera Malhotra,meera.malhotra611@shopmail.in,East,Consumer
+CUST-0612,Kavya Chauhan,kavya.chauhan612@shopmail.in,North,Small Business
+CUST-0613,Diya Nair,diya.nair613@shopmail.in,West,Consumer
+CUST-0614,Meera Iyer,meera.iyer614@shopmail.in,South,Consumer
+CUST-0615,Kabir Menon,kabir.menon615@shopmail.in,South,Consumer
+CUST-0616,Karan Reddy,karan.reddy616@shopmail.in,South,Consumer
+CUST-0617,Kabir Reddy,kabir.reddy617@shopmail.in,South,Consumer
+CUST-0618,Vivaan Malhotra,vivaan.malhotra618@shopmail.in,East,Consumer
+CUST-0619,Neha Kapoor,neha.kapoor619@shopmail.in,East,Consumer
+CUST-0620,Nikhil Rao,nikhil.rao620@shopmail.in,North,Consumer
+CUST-0621,Pooja Bose,pooja.bose621@shopmail.in,West,Consumer
+CUST-0622,Ananya Kulkarni,ananya.kulkarni622@shopmail.in,West,Consumer
+CUST-0623,Kavya Reddy,kavya.reddy623@shopmail.in,North,Consumer
+CUST-0624,Nikhil Agarwal,nikhil.agarwal624@shopmail.in,South,Consumer
+CUST-0625,Priya Agarwal,priya.agarwal625@shopmail.in,East,Consumer
+CUST-0626,Vivaan Das,vivaan.das626@shopmail.in,South,Corporate
+CUST-0627,Rohan Mehta,rohan.mehta627@shopmail.in,South,Corporate
+CUST-0628,Pooja Joshi,pooja.joshi628@shopmail.in,South,Small Business
+CUST-0629,Pooja Nair,pooja.nair629@shopmail.in,North,Consumer
+CUST-0630,Sneha Malhotra,sneha.malhotra630@shopmail.in,East,Consumer
+CUST-0631,Siddharth Reddy,siddharth.reddy631@shopmail.in,North,Small Business
+CUST-0632,Neha Verma,neha.verma632@shopmail.in,North,Consumer
+CUST-0633,Arjun Agarwal,arjun.agarwal633@shopmail.in,West,Corporate
+CUST-0634,Kavya Kulkarni,kavya.kulkarni634@shopmail.in,North,Corporate
+CUST-0635,Tanvi Nair,tanvi.nair635@shopmail.in,West,Small Business
+CUST-0636,Siddharth Verma,siddharth.verma636@shopmail.in,East,Corporate
+CUST-0637,Kabir Iyer,kabir.iyer637@shopmail.in,West,Small Business
+CUST-0638,Ananya Kapoor,ananya.kapoor638@shopmail.in,South,Consumer
+CUST-0639,Priya Rao,priya.rao639@shopmail.in,South,Consumer
+CUST-0640,Aditya Kapoor,aditya.kapoor640@shopmail.in,South,Consumer
+CUST-0641,Meera Das,meera.das641@shopmail.in,East,Consumer
+CUST-0642,Aarav Patel,aarav.patel642@shopmail.in,North,Consumer
+CUST-0643,Meera Patel,meera.patel643@shopmail.in,North,Consumer
+CUST-0644,Siddharth Gupta,siddharth.gupta644@shopmail.in,South,Consumer
+CUST-0645,Kavya Bhat,kavya.bhat645@shopmail.in,South,Consumer
+CUST-0646,Nikhil Bhat,nikhil.bhat646@shopmail.in,East,Small Business
+CUST-0647,Vivaan Nair,vivaan.nair647@shopmail.in,North,Small Business
+CUST-0648,Aarav Nair,aarav.nair648@shopmail.in,East,Consumer
+CUST-0649,Pooja Sharma,pooja.sharma649@shopmail.in,East,Consumer
+CUST-0650,Kabir Kulkarni,kabir.kulkarni650@shopmail.in,West,Corporate
+CUST-0651,Priya Patel,priya.patel651@shopmail.in,North,Consumer
+CUST-0652,Meera Reddy,meera.reddy652@shopmail.in,West,Small Business
+CUST-0653,Ananya Rao,ananya.rao653@shopmail.in,North,Small Business
+CUST-0654,Aarav Gupta,aarav.gupta654@shopmail.in,South,Consumer
+CUST-0655,Ananya Sinha,ananya.sinha655@shopmail.in,North,Consumer
+CUST-0656,Diya Nair,diya.nair656@shopmail.in,East,Consumer
+CUST-0657,Kabir Bose,kabir.bose657@shopmail.in,West,Consumer
+CUST-0658,Rohan Nair,rohan.nair658@shopmail.in,South,Corporate
+CUST-0659,Kabir Kapoor,kabir.kapoor659@shopmail.in,North,Small Business
+CUST-0660,Kabir Iyer,kabir.iyer660@shopmail.in,West,Consumer
+CUST-0661,Arjun Reddy,arjun.reddy661@shopmail.in,South,Small Business
+CUST-0662,Kabir Rao,kabir.rao662@shopmail.in,North,Consumer
+CUST-0663,Neha Patel,neha.patel663@shopmail.in,East,Consumer
+CUST-0664,Rohan Menon,rohan.menon664@shopmail.in,North,Consumer
+CUST-0665,Siddharth Bhat,siddharth.bhat665@shopmail.in,North,Consumer
+CUST-0666,Aditya Mehta,aditya.mehta666@shopmail.in,South,Consumer
+CUST-0667,Arjun Kulkarni,arjun.kulkarni667@shopmail.in,North,Small Business
+CUST-0668,Kavya Gupta,kavya.gupta668@shopmail.in,South,Consumer
+CUST-0669,Rahul Kulkarni,rahul.kulkarni669@shopmail.in,North,Small Business
+CUST-0670,Ananya Bose,ananya.bose670@shopmail.in,South,Consumer
+CUST-0671,Arjun Patel,arjun.patel671@shopmail.in,South,Corporate
+CUST-0672,Meera Bhat,meera.bhat672@shopmail.in,West,Corporate
+CUST-0673,Sneha Rao,sneha.rao673@shopmail.in,South,Small Business
+CUST-0674,Nikhil Patel,nikhil.patel674@shopmail.in,West,Consumer
+CUST-0675,Priya Gupta,priya.gupta675@shopmail.in,West,Consumer
+CUST-0676,Rahul Sinha,rahul.sinha676@shopmail.in,West,Small Business
+CUST-0677,Siddharth Rao,siddharth.rao677@shopmail.in,North,Consumer
+CUST-0678,Karan Agarwal,karan.agarwal678@shopmail.in,North,Consumer
+CUST-0679,Kavya Patel,kavya.patel679@shopmail.in,South,Consumer
+CUST-0680,Kabir Agarwal,kabir.agarwal680@shopmail.in,South,Consumer
+CUST-0681,Aditya Kulkarni,aditya.kulkarni681@shopmail.in,North,Small Business
+CUST-0682,Ananya Verma,ananya.verma682@shopmail.in,West,Corporate
+CUST-0683,Rohan Das,rohan.das683@shopmail.in,North,Consumer
+CUST-0684,Ishaan Nair,ishaan.nair684@shopmail.in,West,Consumer
+CUST-0685,Aarav Reddy,aarav.reddy685@shopmail.in,South,Consumer
+CUST-0686,Tanvi Joshi,tanvi.joshi686@shopmail.in,West,Consumer
+CUST-0687,Priya Nair,priya.nair687@shopmail.in,North,Consumer
+CUST-0688,Siddharth Joshi,siddharth.joshi688@shopmail.in,South,Consumer
+CUST-0689,Sneha Patel,sneha.patel689@shopmail.in,South,Consumer
+CUST-0690,Vivaan Bose,vivaan.bose690@shopmail.in,East,Consumer
+CUST-0691,Ishaan Joshi,ishaan.joshi691@shopmail.in,North,Corporate
+CUST-0692,Rohan Mehta,rohan.mehta692@shopmail.in,North,Consumer
+CUST-0693,Aarav Mehta,aarav.mehta693@shopmail.in,West,Consumer
+CUST-0694,Kabir Reddy,kabir.reddy694@shopmail.in,East,Small Business
+CUST-0695,Karan Rao,karan.rao695@shopmail.in,West,Consumer
+CUST-0696,Diya Joshi,diya.joshi696@shopmail.in,East,Consumer
+CUST-0697,Rohan Sinha,rohan.sinha697@shopmail.in,North,Consumer
+CUST-0698,Ananya Sinha,ananya.sinha698@shopmail.in,East,Corporate
+CUST-0699,Aditya Das,aditya.das699@shopmail.in,East,Small Business
+CUST-0700,Kavya Bhat,kavya.bhat700@shopmail.in,West,Consumer
+CUST-0701,Meera Gupta,meera.gupta701@shopmail.in,South,Small Business
+CUST-0702,Arjun Mehta,arjun.mehta702@shopmail.in,South,Consumer
+CUST-0703,Nikhil Gupta,nikhil.gupta703@shopmail.in,North,Consumer
+CUST-0704,Ananya Iyer,ananya.iyer704@shopmail.in,West,Consumer
+CUST-0705,Ananya Agarwal,ananya.agarwal705@shopmail.in,South,Small Business
+CUST-0706,Aarav Bhat,aarav.bhat706@shopmail.in,West,Small Business
+CUST-0707,Kavya Nair,kavya.nair707@shopmail.in,West,Corporate
+CUST-0708,Siddharth Bose,siddharth.bose708@shopmail.in,East,Corporate
+CUST-0709,Kabir Joshi,kabir.joshi709@shopmail.in,West,Corporate
+CUST-0710,Tanvi Rao,tanvi.rao710@shopmail.in,North,Consumer
+CUST-0711,Aditya Menon,aditya.menon711@shopmail.in,West,Consumer
+CUST-0712,Rahul Patel,rahul.patel712@shopmail.in,North,Consumer
+CUST-0713,Kabir Mehta,kabir.mehta713@shopmail.in,South,Small Business
+CUST-0714,Rahul Bhat,rahul.bhat714@shopmail.in,South,Consumer
+CUST-0715,Aditya Gupta,aditya.gupta715@shopmail.in,West,Small Business
+CUST-0716,Rohan Iyer,rohan.iyer716@shopmail.in,West,Consumer
+CUST-0717,Diya Rao,diya.rao717@shopmail.in,West,Consumer
+CUST-0718,Neha Das,neha.das718@shopmail.in,South,Consumer
+CUST-0719,Rohan Patel,rohan.patel719@shopmail.in,West,Small Business
+CUST-0720,Arjun Verma,arjun.verma720@shopmail.in,West,Small Business
+CUST-0721,Kabir Patel,kabir.patel721@shopmail.in,North,Corporate
+CUST-0722,Rahul Sinha,rahul.sinha722@shopmail.in,West,Consumer
+CUST-0723,Ishaan Sharma,ishaan.sharma723@shopmail.in,East,Small Business
+CUST-0724,Karan Agarwal,karan.agarwal724@shopmail.in,West,Consumer
+CUST-0725,Kabir Nair,kabir.nair725@shopmail.in,West,Small Business
+CUST-0726,Ananya Iyer,ananya.iyer726@shopmail.in,West,Consumer
+CUST-0727,Aditya Menon,aditya.menon727@shopmail.in,North,Corporate
+CUST-0728,Aditya Sharma,aditya.sharma728@shopmail.in,East,Consumer
+CUST-0729,Pooja Iyer,pooja.iyer729@shopmail.in,West,Small Business
+CUST-0730,Diya Nair,diya.nair730@shopmail.in,West,Consumer
+CUST-0731,Ishaan Menon,ishaan.menon731@shopmail.in,South,Small Business
+CUST-0732,Nikhil Sharma,nikhil.sharma732@shopmail.in,South,Consumer
+CUST-0733,Meera Gupta,meera.gupta733@shopmail.in,East,Consumer
+CUST-0734,Pooja Iyer,pooja.iyer734@shopmail.in,West,Consumer
+CUST-0735,Ananya Kulkarni,ananya.kulkarni735@shopmail.in,South,Corporate
+CUST-0736,Nikhil Verma,nikhil.verma736@shopmail.in,West,Consumer
+CUST-0737,Siddharth Gupta,siddharth.gupta737@shopmail.in,North,Small Business
+CUST-0738,Ananya Agarwal,ananya.agarwal738@shopmail.in,North,Corporate
+CUST-0739,Meera Bose,meera.bose739@shopmail.in,South,Consumer
+CUST-0740,Sneha Sinha,sneha.sinha740@shopmail.in,South,Consumer
+CUST-0741,Aarav Bhat,aarav.bhat741@shopmail.in,North,Consumer
+CUST-0742,Priya Verma,priya.verma742@shopmail.in,East,Consumer
+CUST-0743,Meera Menon,meera.menon743@shopmail.in,East,Corporate
+CUST-0744,Rohan Mehta,rohan.mehta744@shopmail.in,North,Consumer
+CUST-0745,Vivaan Mehta,vivaan.mehta745@shopmail.in,North,Corporate
+CUST-0746,Rahul Malhotra,rahul.malhotra746@shopmail.in,East,Corporate
+CUST-0747,Ishaan Reddy,ishaan.reddy747@shopmail.in,West,Consumer
+CUST-0748,Meera Menon,meera.menon748@shopmail.in,West,Small Business
+CUST-0749,Sneha Menon,sneha.menon749@shopmail.in,West,Corporate
+CUST-0750,Nikhil Agarwal,nikhil.agarwal750@shopmail.in,South,Consumer
+CUST-0751,Aditya Verma,aditya.verma751@shopmail.in,West,Consumer
+CUST-0752,Tanvi Bose,tanvi.bose752@shopmail.in,West,Corporate
+CUST-0753,Neha Iyer,neha.iyer753@shopmail.in,South,Consumer
+CUST-0754,Diya Verma,diya.verma754@shopmail.in,West,Consumer
+CUST-0755,Kabir Nair,kabir.nair755@shopmail.in,East,Corporate
+CUST-0756,Aditya Malhotra,aditya.malhotra756@shopmail.in,North,Small Business
+CUST-0757,Sneha Nair,sneha.nair757@shopmail.in,South,Consumer
+CUST-0758,Ishaan Rao,ishaan.rao758@shopmail.in,North,Corporate
+CUST-0759,Diya Reddy,diya.reddy759@shopmail.in,North,Consumer
+CUST-0760,Arjun Malhotra,arjun.malhotra760@shopmail.in,West,Consumer
+CUST-0761,Ishaan Kapoor,ishaan.kapoor761@shopmail.in,South,Small Business
+CUST-0762,Kabir Reddy,kabir.reddy762@shopmail.in,North,Corporate
+CUST-0763,Sneha Kapoor,sneha.kapoor763@shopmail.in,East,Small Business
+CUST-0764,Sneha Verma,sneha.verma764@shopmail.in,West,Consumer
+CUST-0765,Arjun Mehta,arjun.mehta765@shopmail.in,North,Consumer
+CUST-0766,Nikhil Iyer,nikhil.iyer766@shopmail.in,South,Consumer
+CUST-0767,Meera Bhat,meera.bhat767@shopmail.in,West,Corporate
+CUST-0768,Aditya Bhat,aditya.bhat768@shopmail.in,South,Consumer
+CUST-0769,Ananya Patel,ananya.patel769@shopmail.in,South,Small Business
+CUST-0770,Aarav Verma,aarav.verma770@shopmail.in,South,Small Business
+CUST-0771,Ishaan Rao,ishaan.rao771@shopmail.in,South,Consumer
+CUST-0772,Karan Kapoor,karan.kapoor772@shopmail.in,West,Consumer
+CUST-0773,Sneha Mehta,sneha.mehta773@shopmail.in,West,Consumer
+CUST-0774,Vivaan Kulkarni,vivaan.kulkarni774@shopmail.in,West,Consumer
+CUST-0775,Rohan Patel,rohan.patel775@shopmail.in,South,Corporate
+CUST-0776,Ishaan Patel,ishaan.patel776@shopmail.in,South,Corporate
+CUST-0777,Aditya Bhat,aditya.bhat777@shopmail.in,North,Consumer
+CUST-0778,Nikhil Sharma,nikhil.sharma778@shopmail.in,South,Small Business
+CUST-0779,Arjun Rao,arjun.rao779@shopmail.in,West,Consumer
+CUST-0780,Neha Gupta,neha.gupta780@shopmail.in,South,Consumer
+CUST-0781,Karan Joshi,karan.joshi781@shopmail.in,North,Consumer
+CUST-0782,Rohan Verma,rohan.verma782@shopmail.in,South,Consumer
+CUST-0783,Nikhil Iyer,nikhil.iyer783@shopmail.in,West,Consumer
+CUST-0784,Aditya Kulkarni,aditya.kulkarni784@shopmail.in,East,Small Business
+CUST-0785,Nikhil Gupta,nikhil.gupta785@shopmail.in,West,Consumer
+CUST-0786,Kavya Patel,kavya.patel786@shopmail.in,South,Consumer
+CUST-0787,Rahul Bose,rahul.bose787@shopmail.in,South,Small Business
+CUST-0788,Aditya Agarwal,aditya.agarwal788@shopmail.in,South,Consumer
+CUST-0789,Rahul Malhotra,rahul.malhotra789@shopmail.in,West,Consumer
+CUST-0790,Pooja Das,pooja.das790@shopmail.in,West,Small Business
+CUST-0791,Sneha Verma,sneha.verma791@shopmail.in,West,Small Business
+CUST-0792,Rohan Patel,rohan.patel792@shopmail.in,North,Small Business
+CUST-0793,Siddharth Menon,siddharth.menon793@shopmail.in,West,Consumer
+CUST-0794,Rahul Sinha,rahul.sinha794@shopmail.in,South,Consumer
+CUST-0795,Nikhil Menon,nikhil.menon795@shopmail.in,East,Consumer
+CUST-0796,Aditya Kapoor,aditya.kapoor796@shopmail.in,East,Small Business
+CUST-0797,Tanvi Menon,tanvi.menon797@shopmail.in,East,Small Business
+CUST-0798,Arjun Iyer,arjun.iyer798@shopmail.in,West,Small Business
+CUST-0799,Ishaan Reddy,ishaan.reddy799@shopmail.in,East,Small Business
+CUST-0800,Kabir Verma,kabir.verma800@shopmail.in,South,Corporate
+CUST-0801,Siddharth Gupta,siddharth.gupta801@shopmail.in,East,Small Business
+CUST-0802,Arjun Joshi,arjun.joshi802@shopmail.in,South,Small Business
+CUST-0803,Aditya Patel,aditya.patel803@shopmail.in,South,Consumer
+CUST-0804,Diya Joshi,diya.joshi804@shopmail.in,South,Corporate
+CUST-0805,Aarav Chauhan,aarav.chauhan805@shopmail.in,North,Small Business
+CUST-0806,Rohan Rao,rohan.rao806@shopmail.in,West,Consumer
+CUST-0807,Sneha Nair,sneha.nair807@shopmail.in,East,Consumer
+CUST-0808,Rohan Kulkarni,rohan.kulkarni808@shopmail.in,East,Corporate
+CUST-0809,Siddharth Joshi,siddharth.joshi809@shopmail.in,South,Consumer
+CUST-0810,Arjun Bose,arjun.bose810@shopmail.in,West,Consumer
+CUST-0811,Kabir Chauhan,kabir.chauhan811@shopmail.in,North,Small Business
+CUST-0812,Vivaan Kapoor,vivaan.kapoor812@shopmail.in,East,Consumer
+CUST-0813,Ananya Verma,ananya.verma813@shopmail.in,North,Corporate
+CUST-0814,Meera Sharma,meera.sharma814@shopmail.in,South,Small Business
+CUST-0815,Kavya Joshi,kavya.joshi815@shopmail.in,East,Small Business
+CUST-0816,Rohan Mehta,rohan.mehta816@shopmail.in,West,Corporate
+CUST-0817,Pooja Bhat,pooja.bhat817@shopmail.in,West,Consumer
+CUST-0818,Aditya Gupta,aditya.gupta818@shopmail.in,South,Corporate
+CUST-0819,Siddharth Bose,siddharth.bose819@shopmail.in,North,Corporate
+CUST-0820,Vivaan Sinha,vivaan.sinha820@shopmail.in,North,Consumer
+CUST-0821,Tanvi Kapoor,tanvi.kapoor821@shopmail.in,West,Small Business
+CUST-0822,Sneha Sharma,sneha.sharma822@shopmail.in,West,Corporate
+CUST-0823,Neha Verma,neha.verma823@shopmail.in,West,Consumer
+CUST-0824,Meera Gupta,meera.gupta824@shopmail.in,West,Small Business
+CUST-0825,Tanvi Kapoor,tanvi.kapoor825@shopmail.in,North,Consumer
+CUST-0826,Aarav Mehta,aarav.mehta826@shopmail.in,South,Consumer
+CUST-0827,Ishaan Bose,ishaan.bose827@shopmail.in,North,Consumer
+CUST-0828,Ishaan Joshi,ishaan.joshi828@shopmail.in,North,Small Business
+CUST-0829,Kavya Sharma,kavya.sharma829@shopmail.in,South,Consumer
+CUST-0830,Sneha Gupta,sneha.gupta830@shopmail.in,East,Small Business
+CUST-0831,Neha Joshi,neha.joshi831@shopmail.in,North,Consumer
+CUST-0832,Aarav Bose,aarav.bose832@shopmail.in,East,Small Business
+CUST-0833,Arjun Sharma,arjun.sharma833@shopmail.in,West,Consumer
+CUST-0834,Kavya Joshi,kavya.joshi834@shopmail.in,South,Consumer
+CUST-0835,Meera Das,meera.das835@shopmail.in,West,Consumer
+CUST-0836,Tanvi Chauhan,tanvi.chauhan836@shopmail.in,South,Consumer
+CUST-0837,Tanvi Malhotra,tanvi.malhotra837@shopmail.in,North,Consumer
+CUST-0838,Kavya Kulkarni,kavya.kulkarni838@shopmail.in,North,Consumer
+CUST-0839,Diya Joshi,diya.joshi839@shopmail.in,North,Corporate
+CUST-0840,Priya Kulkarni,priya.kulkarni840@shopmail.in,West,Consumer
+CUST-0841,Ananya Verma,ananya.verma841@shopmail.in,East,Small Business
+CUST-0842,Arjun Kapoor,arjun.kapoor842@shopmail.in,North,Small Business
+CUST-0843,Aarav Bose,aarav.bose843@shopmail.in,East,Consumer
+CUST-0844,Siddharth Kapoor,siddharth.kapoor844@shopmail.in,South,Consumer
+CUST-0845,Sneha Gupta,sneha.gupta845@shopmail.in,South,Small Business
+CUST-0846,Karan Bose,karan.bose846@shopmail.in,East,Small Business
+CUST-0847,Tanvi Kulkarni,tanvi.kulkarni847@shopmail.in,East,Small Business
+CUST-0848,Karan Reddy,karan.reddy848@shopmail.in,South,Consumer
+CUST-0849,Priya Agarwal,priya.agarwal849@shopmail.in,North,Consumer
+CUST-0850,Diya Patel,diya.patel850@shopmail.in,West,Consumer
+CUST-0851,Kavya Rao,kavya.rao851@shopmail.in,North,Consumer
+CUST-0852,Priya Menon,priya.menon852@shopmail.in,South,Small Business
+CUST-0853,Nikhil Verma,nikhil.verma853@shopmail.in,East,Consumer
+CUST-0854,Arjun Patel,arjun.patel854@shopmail.in,South,Consumer
+CUST-0855,Rohan Kapoor,rohan.kapoor855@shopmail.in,South,Consumer
+CUST-0856,Kabir Iyer,kabir.iyer856@shopmail.in,East,Consumer
+CUST-0857,Sneha Das,sneha.das857@shopmail.in,West,Corporate
+CUST-0858,Ishaan Patel,ishaan.patel858@shopmail.in,South,Small Business
+CUST-0859,Ishaan Bhat,ishaan.bhat859@shopmail.in,North,Consumer
+CUST-0860,Priya Gupta,priya.gupta860@shopmail.in,North,Consumer
+CUST-0861,Ishaan Bose,ishaan.bose861@shopmail.in,North,Small Business
+CUST-0862,Kabir Chauhan,kabir.chauhan862@shopmail.in,South,Consumer
+CUST-0863,Siddharth Bose,siddharth.bose863@shopmail.in,South,Consumer
+CUST-0864,Neha Malhotra,neha.malhotra864@shopmail.in,East,Corporate
+CUST-0865,Tanvi Gupta,tanvi.gupta865@shopmail.in,West,Consumer
+CUST-0866,Ananya Mehta,ananya.mehta866@shopmail.in,North,Consumer
+CUST-0867,Kabir Nair,kabir.nair867@shopmail.in,South,Consumer
+CUST-0868,Ishaan Patel,ishaan.patel868@shopmail.in,East,Consumer
+CUST-0869,Kavya Das,kavya.das869@shopmail.in,North,Consumer
+CUST-0870,Diya Rao,diya.rao870@shopmail.in,East,Corporate
+CUST-0871,Diya Bose,diya.bose871@shopmail.in,South,Consumer
+CUST-0872,Rahul Sharma,rahul.sharma872@shopmail.in,West,Small Business
+CUST-0873,Kabir Gupta,kabir.gupta873@shopmail.in,North,Consumer
+CUST-0874,Ishaan Nair,ishaan.nair874@shopmail.in,South,Small Business
+CUST-0875,Vivaan Kapoor,vivaan.kapoor875@shopmail.in,East,Consumer
+CUST-0876,Karan Chauhan,karan.chauhan876@shopmail.in,West,Corporate
+CUST-0877,Rohan Sharma,rohan.sharma877@shopmail.in,West,Consumer
+CUST-0878,Pooja Kapoor,pooja.kapoor878@shopmail.in,West,Consumer
+CUST-0879,Kabir Gupta,kabir.gupta879@shopmail.in,North,Small Business
+CUST-0880,Kavya Rao,kavya.rao880@shopmail.in,North,Small Business
+CUST-0881,Priya Chauhan,priya.chauhan881@shopmail.in,North,Consumer
+CUST-0882,Rohan Sinha,rohan.sinha882@shopmail.in,North,Consumer
+CUST-0883,Rohan Nair,rohan.nair883@shopmail.in,South,Consumer
+CUST-0884,Priya Sinha,priya.sinha884@shopmail.in,East,Consumer
+CUST-0885,Siddharth Kulkarni,siddharth.kulkarni885@shopmail.in,West,Consumer
+CUST-0886,Neha Bose,neha.bose886@shopmail.in,South,Consumer
+CUST-0887,Aditya Nair,aditya.nair887@shopmail.in,East,Small Business
+CUST-0888,Kabir Patel,kabir.patel888@shopmail.in,North,Consumer
+CUST-0889,Rohan Joshi,rohan.joshi889@shopmail.in,North,Consumer
+CUST-0890,Kavya Joshi,kavya.joshi890@shopmail.in,South,Consumer
+CUST-0891,Ishaan Verma,ishaan.verma891@shopmail.in,East,Consumer
+CUST-0892,Diya Rao,diya.rao892@shopmail.in,North,Consumer
+CUST-0893,Vivaan Sharma,vivaan.sharma893@shopmail.in,East,Small Business
+CUST-0894,Ishaan Bhat,ishaan.bhat894@shopmail.in,South,Consumer
+CUST-0895,Arjun Joshi,arjun.joshi895@shopmail.in,East,Consumer
+CUST-0896,Diya Reddy,diya.reddy896@shopmail.in,West,Consumer
+CUST-0897,Pooja Joshi,pooja.joshi897@shopmail.in,East,Small Business
+CUST-0898,Nikhil Rao,nikhil.rao898@shopmail.in,North,Small Business
+CUST-0899,Rohan Iyer,rohan.iyer899@shopmail.in,North,Consumer
+CUST-0900,Ishaan Nair,ishaan.nair900@shopmail.in,South,Consumer
+CUST-0901,Sneha Das,sneha.das901@shopmail.in,West,Consumer
+CUST-0902,Meera Chauhan,meera.chauhan902@shopmail.in,West,Small Business
+CUST-0903,Kabir Bose,kabir.bose903@shopmail.in,East,Consumer
+CUST-0904,Siddharth Das,siddharth.das904@shopmail.in,West,Consumer
+CUST-0905,Diya Sharma,diya.sharma905@shopmail.in,North,Small Business
+CUST-0906,Sneha Menon,sneha.menon906@shopmail.in,West,Corporate
+CUST-0907,Diya Sinha,diya.sinha907@shopmail.in,South,Small Business
+CUST-0908,Rohan Rao,rohan.rao908@shopmail.in,North,Consumer
+CUST-0909,Meera Kapoor,meera.kapoor909@shopmail.in,West,Small Business
+CUST-0910,Arjun Verma,arjun.verma910@shopmail.in,West,Corporate
+CUST-0911,Tanvi Bose,tanvi.bose911@shopmail.in,East,Corporate
+CUST-0912,Aditya Bose,aditya.bose912@shopmail.in,South,Consumer
+CUST-0913,Priya Verma,priya.verma913@shopmail.in,South,Consumer
+CUST-0914,Rahul Kapoor,rahul.kapoor914@shopmail.in,East,Consumer
+CUST-0915,Pooja Menon,pooja.menon915@shopmail.in,South,Small Business
+CUST-0916,Pooja Bhat,pooja.bhat916@shopmail.in,West,Consumer
+CUST-0917,Aarav Nair,aarav.nair917@shopmail.in,South,Consumer
+CUST-0918,Karan Sharma,karan.sharma918@shopmail.in,East,Small Business
+CUST-0919,Arjun Kulkarni,arjun.kulkarni919@shopmail.in,East,Consumer
+CUST-0920,Pooja Bhat,pooja.bhat920@shopmail.in,South,Consumer
+CUST-0921,Ananya Das,ananya.das921@shopmail.in,South,Small Business
+CUST-0922,Arjun Bose,arjun.bose922@shopmail.in,North,Consumer
+CUST-0923,Pooja Nair,pooja.nair923@shopmail.in,West,Small Business
+CUST-0924,Aarav Bhat,aarav.bhat924@shopmail.in,South,Small Business
+CUST-0925,Kavya Agarwal,kavya.agarwal925@shopmail.in,South,Small Business
+CUST-0926,Vivaan Reddy,vivaan.reddy926@shopmail.in,South,Small Business
+CUST-0927,Siddharth Nair,siddharth.nair927@shopmail.in,West,Consumer
+CUST-0928,Rohan Kapoor,rohan.kapoor928@shopmail.in,West,Small Business
+CUST-0929,Neha Bhat,neha.bhat929@shopmail.in,West,Consumer
+CUST-0930,Sneha Nair,sneha.nair930@shopmail.in,North,Consumer
+CUST-0931,Sneha Sinha,sneha.sinha931@shopmail.in,West,Consumer
+CUST-0932,Tanvi Verma,tanvi.verma932@shopmail.in,South,Consumer
+CUST-0933,Sneha Bose,sneha.bose933@shopmail.in,East,Small Business
+CUST-0934,Ishaan Menon,ishaan.menon934@shopmail.in,West,Small Business
+CUST-0935,Rohan Kapoor,rohan.kapoor935@shopmail.in,North,Consumer
+CUST-0936,Diya Sinha,diya.sinha936@shopmail.in,East,Consumer
+CUST-0937,Arjun Mehta,arjun.mehta937@shopmail.in,West,Corporate
+CUST-0938,Kavya Das,kavya.das938@shopmail.in,East,Consumer
+CUST-0939,Arjun Sinha,arjun.sinha939@shopmail.in,South,Small Business
+CUST-0940,Diya Agarwal,diya.agarwal940@shopmail.in,North,Consumer
+CUST-0941,Arjun Kulkarni,arjun.kulkarni941@shopmail.in,North,Corporate
+CUST-0942,Kabir Reddy,kabir.reddy942@shopmail.in,South,Small Business
+CUST-0943,Diya Nair,diya.nair943@shopmail.in,North,Consumer
+CUST-0944,Sneha Menon,sneha.menon944@shopmail.in,East,Small Business
+CUST-0945,Karan Kulkarni,karan.kulkarni945@shopmail.in,East,Consumer
+CUST-0946,Aarav Sinha,aarav.sinha946@shopmail.in,West,Consumer
+CUST-0947,Vivaan Verma,vivaan.verma947@shopmail.in,West,Small Business
+CUST-0948,Ishaan Kulkarni,ishaan.kulkarni948@shopmail.in,North,Consumer
+CUST-0949,Vivaan Kulkarni,vivaan.kulkarni949@shopmail.in,West,Consumer
+CUST-0950,Meera Das,meera.das950@shopmail.in,West,Corporate
+CUST-0951,Karan Mehta,karan.mehta951@shopmail.in,North,Consumer
+CUST-0952,Ananya Sinha,ananya.sinha952@shopmail.in,North,Small Business
+CUST-0953,Kavya Verma,kavya.verma953@shopmail.in,East,Consumer
+CUST-0954,Diya Agarwal,diya.agarwal954@shopmail.in,West,Small Business
+CUST-0955,Neha Chauhan,neha.chauhan955@shopmail.in,East,Corporate
+CUST-0956,Pooja Mehta,pooja.mehta956@shopmail.in,East,Small Business
+CUST-0957,Meera Menon,meera.menon957@shopmail.in,South,Consumer
+CUST-0958,Neha Kulkarni,neha.kulkarni958@shopmail.in,South,Corporate
+CUST-0959,Aditya Reddy,aditya.reddy959@shopmail.in,East,Small Business
+CUST-0960,Rohan Kapoor,rohan.kapoor960@shopmail.in,West,Consumer
+CUST-0961,Priya Iyer,priya.iyer961@shopmail.in,West,Small Business
+CUST-0962,Aarav Bhat,aarav.bhat962@shopmail.in,South,Corporate
+CUST-0963,Vivaan Iyer,vivaan.iyer963@shopmail.in,East,Consumer
+CUST-0964,Arjun Kulkarni,arjun.kulkarni964@shopmail.in,South,Consumer
+CUST-0965,Meera Patel,meera.patel965@shopmail.in,North,Consumer
+CUST-0966,Ananya Reddy,ananya.reddy966@shopmail.in,South,Small Business
+CUST-0967,Ishaan Rao,ishaan.rao967@shopmail.in,South,Consumer
+CUST-0968,Meera Mehta,meera.mehta968@shopmail.in,East,Small Business
+CUST-0969,Diya Malhotra,diya.malhotra969@shopmail.in,South,Corporate
+CUST-0970,Arjun Sinha,arjun.sinha970@shopmail.in,South,Consumer
+CUST-0971,Aarav Nair,aarav.nair971@shopmail.in,North,Consumer
+CUST-0972,Arjun Chauhan,arjun.chauhan972@shopmail.in,West,Consumer
+CUST-0973,Diya Kapoor,diya.kapoor973@shopmail.in,East,Corporate
+CUST-0974,Rahul Joshi,rahul.joshi974@shopmail.in,South,Consumer
+CUST-0975,Tanvi Malhotra,tanvi.malhotra975@shopmail.in,South,Consumer
+CUST-0976,Nikhil Verma,nikhil.verma976@shopmail.in,South,Small Business
+CUST-0977,Diya Sinha,diya.sinha977@shopmail.in,West,Consumer
+CUST-0978,Karan Agarwal,karan.agarwal978@shopmail.in,West,Consumer
+CUST-0979,Neha Rao,neha.rao979@shopmail.in,East,Consumer
+CUST-0980,Siddharth Patel,siddharth.patel980@shopmail.in,North,Consumer
+CUST-0981,Pooja Bhat,pooja.bhat981@shopmail.in,West,Consumer
+CUST-0982,Ishaan Joshi,ishaan.joshi982@shopmail.in,South,Consumer
+CUST-0983,Ananya Joshi,ananya.joshi983@shopmail.in,South,Consumer
+CUST-0984,Rahul Rao,rahul.rao984@shopmail.in,South,Consumer
+CUST-0985,Rohan Agarwal,rohan.agarwal985@shopmail.in,West,Small Business
+CUST-0986,Aditya Menon,aditya.menon986@shopmail.in,West,Small Business
+CUST-0987,Meera Sinha,meera.sinha987@shopmail.in,West,Small Business
+CUST-0988,Kavya Chauhan,kavya.chauhan988@shopmail.in,West,Small Business
+CUST-0989,Pooja Kapoor,pooja.kapoor989@shopmail.in,South,Small Business
+CUST-0990,Nikhil Reddy,nikhil.reddy990@shopmail.in,South,Consumer
+CUST-0991,Rahul Agarwal,rahul.agarwal991@shopmail.in,South,Small Business
+CUST-0992,Kavya Malhotra,kavya.malhotra992@shopmail.in,East,Consumer
+CUST-0993,Karan Iyer,karan.iyer993@shopmail.in,West,Consumer
+CUST-0994,Arjun Kapoor,arjun.kapoor994@shopmail.in,South,Corporate
+CUST-0995,Kavya Gupta,kavya.gupta995@shopmail.in,North,Corporate
+CUST-0996,Meera Gupta,meera.gupta996@shopmail.in,South,Small Business
+CUST-0997,Tanvi Iyer,tanvi.iyer997@shopmail.in,West,Consumer
+CUST-0998,Priya Gupta,priya.gupta998@shopmail.in,West,Small Business
+CUST-0999,Sneha Verma,sneha.verma999@shopmail.in,East,Corporate
+CUST-1000,Karan Das,karan.das1000@shopmail.in,North,Consumer
+CUST-1001,Aditya Joshi,aditya.joshi1001@shopmail.in,West,Small Business
+CUST-1002,Nikhil Bhat,nikhil.bhat1002@shopmail.in,South,Small Business
+CUST-1003,Ananya Nair,ananya.nair1003@shopmail.in,West,Consumer
+CUST-1004,Neha Bhat,neha.bhat1004@shopmail.in,South,Consumer
+CUST-1005,Kavya Menon,kavya.menon1005@shopmail.in,West,Consumer
+CUST-1006,Diya Rao,diya.rao1006@shopmail.in,West,Consumer
+CUST-1007,Ananya Rao,ananya.rao1007@shopmail.in,West,Consumer
+CUST-1008,Diya Bose,diya.bose1008@shopmail.in,South,Consumer
+CUST-1009,Kavya Bose,kavya.bose1009@shopmail.in,South,Consumer
+CUST-1010,Arjun Patel,arjun.patel1010@shopmail.in,East,Small Business
+CUST-1011,Kabir Agarwal,kabir.agarwal1011@shopmail.in,West,Small Business
+CUST-1012,Aditya Patel,aditya.patel1012@shopmail.in,East,Small Business
+CUST-1013,Aarav Menon,aarav.menon1013@shopmail.in,North,Small Business
+CUST-1014,Neha Verma,neha.verma1014@shopmail.in,South,Consumer
+CUST-1015,Karan Bose,karan.bose1015@shopmail.in,North,Consumer
+CUST-1016,Rahul Mehta,rahul.mehta1016@shopmail.in,East,Consumer
+CUST-1017,Kavya Iyer,kavya.iyer1017@shopmail.in,South,Consumer
+CUST-1018,Rahul Malhotra,rahul.malhotra1018@shopmail.in,South,Small Business
+CUST-1019,Arjun Reddy,arjun.reddy1019@shopmail.in,North,Consumer
+CUST-1020,Ishaan Reddy,ishaan.reddy1020@shopmail.in,North,Consumer
+CUST-1021,Kabir Bose,kabir.bose1021@shopmail.in,East,Consumer
+CUST-1022,Nikhil Mehta,nikhil.mehta1022@shopmail.in,West,Consumer
+CUST-1023,Vivaan Gupta,vivaan.gupta1023@shopmail.in,South,Small Business
+CUST-1024,Rahul Bose,rahul.bose1024@shopmail.in,East,Corporate
+CUST-1025,Vivaan Bhat,vivaan.bhat1025@shopmail.in,West,Corporate
+CUST-1026,Priya Joshi,priya.joshi1026@shopmail.in,North,Consumer
+CUST-1027,Rahul Kapoor,rahul.kapoor1027@shopmail.in,South,Small Business
+CUST-1028,Aditya Sinha,aditya.sinha1028@shopmail.in,West,Corporate
+CUST-1029,Ananya Sinha,ananya.sinha1029@shopmail.in,South,Small Business
+CUST-1030,Meera Bose,meera.bose1030@shopmail.in,North,Corporate
+CUST-1031,Aarav Sinha,aarav.sinha1031@shopmail.in,East,Consumer
+CUST-1032,Ananya Patel,ananya.patel1032@shopmail.in,South,Consumer
+CUST-1033,Kabir Reddy,kabir.reddy1033@shopmail.in,West,Consumer
+CUST-1034,Rohan Mehta,rohan.mehta1034@shopmail.in,South,Consumer
+CUST-1035,Rohan Bose,rohan.bose1035@shopmail.in,North,Consumer
+CUST-1036,Sneha Reddy,sneha.reddy1036@shopmail.in,North,Consumer
+CUST-1037,Ananya Verma,ananya.verma1037@shopmail.in,West,Consumer
+CUST-1038,Kabir Sinha,kabir.sinha1038@shopmail.in,West,Consumer
+CUST-1039,Vivaan Reddy,vivaan.reddy1039@shopmail.in,West,Consumer
+CUST-1040,Rahul Chauhan,rahul.chauhan1040@shopmail.in,East,Small Business
+CUST-1041,Kavya Patel,kavya.patel1041@shopmail.in,West,Consumer
+CUST-1042,Nikhil Bose,nikhil.bose1042@shopmail.in,West,Small Business
+CUST-1043,Arjun Iyer,arjun.iyer1043@shopmail.in,North,Small Business
+CUST-1044,Ishaan Chauhan,ishaan.chauhan1044@shopmail.in,North,Consumer
+CUST-1045,Diya Das,diya.das1045@shopmail.in,North,Consumer
+CUST-1046,Rahul Kapoor,rahul.kapoor1046@shopmail.in,West,Consumer
+CUST-1047,Tanvi Sinha,tanvi.sinha1047@shopmail.in,North,Small Business
+CUST-1048,Arjun Nair,arjun.nair1048@shopmail.in,West,Corporate
+CUST-1049,Arjun Verma,arjun.verma1049@shopmail.in,East,Consumer
+CUST-1050,Rohan Patel,rohan.patel1050@shopmail.in,South,Consumer
+CUST-1051,Arjun Agarwal,arjun.agarwal1051@shopmail.in,East,Corporate
+CUST-1052,Siddharth Sinha,siddharth.sinha1052@shopmail.in,South,Corporate
+CUST-1053,Tanvi Rao,tanvi.rao1053@shopmail.in,West,Small Business
+CUST-1054,Rahul Malhotra,rahul.malhotra1054@shopmail.in,North,Small Business
+CUST-1055,Sneha Nair,sneha.nair1055@shopmail.in,South,Consumer
+CUST-1056,Ananya Patel,ananya.patel1056@shopmail.in,West,Corporate
+CUST-1057,Siddharth Joshi,siddharth.joshi1057@shopmail.in,West,Small Business
+CUST-1058,Aarav Menon,aarav.menon1058@shopmail.in,South,Consumer
+CUST-1059,Rahul Gupta,rahul.gupta1059@shopmail.in,North,Consumer
+CUST-1060,Meera Nair,meera.nair1060@shopmail.in,West,Small Business
+CUST-1061,Priya Joshi,priya.joshi1061@shopmail.in,East,Consumer
+CUST-1062,Meera Chauhan,meera.chauhan1062@shopmail.in,West,Small Business
+CUST-1063,Neha Rao,neha.rao1063@shopmail.in,South,Consumer
+CUST-1064,Ishaan Malhotra,ishaan.malhotra1064@shopmail.in,South,Consumer
+CUST-1065,Kavya Menon,kavya.menon1065@shopmail.in,South,Small Business
+CUST-1066,Kabir Nair,kabir.nair1066@shopmail.in,North,Consumer
+CUST-1067,Ishaan Nair,ishaan.nair1067@shopmail.in,West,Consumer
+CUST-1068,Diya Agarwal,diya.agarwal1068@shopmail.in,North,Small Business
+CUST-1069,Vivaan Reddy,vivaan.reddy1069@shopmail.in,South,Small Business
+CUST-1070,Aditya Iyer,aditya.iyer1070@shopmail.in,South,Consumer
+CUST-1071,Aditya Patel,aditya.patel1071@shopmail.in,West,Consumer
+CUST-1072,Arjun Verma,arjun.verma1072@shopmail.in,North,Corporate
+CUST-1073,Rahul Chauhan,rahul.chauhan1073@shopmail.in,North,Consumer
+CUST-1074,Arjun Verma,arjun.verma1074@shopmail.in,East,Small Business
+CUST-1075,Nikhil Das,nikhil.das1075@shopmail.in,West,Small Business
+CUST-1076,Tanvi Kulkarni,tanvi.kulkarni1076@shopmail.in,West,Small Business
+CUST-1077,Tanvi Sinha,tanvi.sinha1077@shopmail.in,North,Consumer
+CUST-1078,Vivaan Malhotra,vivaan.malhotra1078@shopmail.in,West,Consumer
+CUST-1079,Ishaan Patel,ishaan.patel1079@shopmail.in,East,Small Business
+CUST-1080,Meera Kapoor,meera.kapoor1080@shopmail.in,South,Consumer
+CUST-1081,Aarav Patel,aarav.patel1081@shopmail.in,East,Consumer
+CUST-1082,Karan Menon,karan.menon1082@shopmail.in,South,Corporate
+CUST-1083,Priya Mehta,priya.mehta1083@shopmail.in,North,Consumer
+CUST-1084,Rahul Menon,rahul.menon1084@shopmail.in,West,Consumer
+CUST-1085,Tanvi Nair,tanvi.nair1085@shopmail.in,South,Consumer
+CUST-1086,Diya Nair,diya.nair1086@shopmail.in,East,Corporate
+CUST-1087,Karan Menon,karan.menon1087@shopmail.in,West,Consumer
+CUST-1088,Rahul Menon,rahul.menon1088@shopmail.in,South,Consumer
+CUST-1089,Diya Das,diya.das1089@shopmail.in,North,Corporate
+CUST-1090,Aarav Bose,aarav.bose1090@shopmail.in,West,Consumer
+CUST-1091,Ananya Mehta,ananya.mehta1091@shopmail.in,East,Consumer
+CUST-1092,Meera Sinha,meera.sinha1092@shopmail.in,South,Small Business
+CUST-1093,Priya Mehta,priya.mehta1093@shopmail.in,West,Consumer
+CUST-1094,Diya Patel,diya.patel1094@shopmail.in,South,Consumer
+CUST-1095,Diya Malhotra,diya.malhotra1095@shopmail.in,West,Consumer
+CUST-1096,Ishaan Gupta,ishaan.gupta1096@shopmail.in,South,Consumer
+CUST-1097,Ananya Joshi,ananya.joshi1097@shopmail.in,West,Consumer
+CUST-1098,Ananya Chauhan,ananya.chauhan1098@shopmail.in,South,Small Business
+CUST-1099,Rohan Patel,rohan.patel1099@shopmail.in,North,Small Business
+CUST-1100,Arjun Sharma,arjun.sharma1100@shopmail.in,North,Consumer
+CUST-1101,Vivaan Bose,vivaan.bose1101@shopmail.in,South,Consumer
+CUST-1102,Sneha Joshi,sneha.joshi1102@shopmail.in,South,Corporate
+CUST-1103,Tanvi Joshi,tanvi.joshi1103@shopmail.in,South,Small Business
+CUST-1104,Kabir Verma,kabir.verma1104@shopmail.in,South,Consumer
+CUST-1105,Karan Verma,karan.verma1105@shopmail.in,South,Consumer
+CUST-1106,Ishaan Das,ishaan.das1106@shopmail.in,East,Small Business
+CUST-1107,Pooja Bhat,pooja.bhat1107@shopmail.in,North,Consumer
+CUST-1108,Neha Kapoor,neha.kapoor1108@shopmail.in,North,Consumer
+CUST-1109,Arjun Joshi,arjun.joshi1109@shopmail.in,West,Consumer
+CUST-1110,Priya Bose,priya.bose1110@shopmail.in,East,Consumer
+CUST-1111,Ishaan Bose,ishaan.bose1111@shopmail.in,South,Consumer
+CUST-1112,Meera Malhotra,meera.malhotra1112@shopmail.in,East,Consumer
+CUST-1113,Ishaan Menon,ishaan.menon1113@shopmail.in,West,Consumer
+CUST-1114,Ananya Nair,ananya.nair1114@shopmail.in,North,Small Business
+CUST-1115,Karan Rao,karan.rao1115@shopmail.in,East,Consumer
+CUST-1116,Kabir Bose,kabir.bose1116@shopmail.in,East,Consumer
+CUST-1117,Nikhil Iyer,nikhil.iyer1117@shopmail.in,East,Small Business
+CUST-1118,Tanvi Agarwal,tanvi.agarwal1118@shopmail.in,North,Small Business
+CUST-1119,Kavya Joshi,kavya.joshi1119@shopmail.in,North,Consumer
+CUST-1120,Rahul Nair,rahul.nair1120@shopmail.in,North,Consumer
+CUST-1121,Priya Bose,priya.bose1121@shopmail.in,East,Consumer
+CUST-1122,Diya Joshi,diya.joshi1122@shopmail.in,South,Consumer
+CUST-1123,Priya Malhotra,priya.malhotra1123@shopmail.in,West,Consumer
+CUST-1124,Arjun Gupta,arjun.gupta1124@shopmail.in,North,Small Business
+CUST-1125,Karan Reddy,karan.reddy1125@shopmail.in,East,Consumer
+CUST-1126,Diya Sinha,diya.sinha1126@shopmail.in,South,Small Business
+CUST-1127,Aditya Kapoor,aditya.kapoor1127@shopmail.in,North,Consumer
+CUST-1128,Kabir Reddy,kabir.reddy1128@shopmail.in,North,Corporate
+CUST-1129,Siddharth Chauhan,siddharth.chauhan1129@shopmail.in,North,Small Business
+CUST-1130,Aditya Patel,aditya.patel1130@shopmail.in,West,Consumer
+CUST-1131,Diya Kulkarni,diya.kulkarni1131@shopmail.in,North,Consumer
+CUST-1132,Rahul Joshi,rahul.joshi1132@shopmail.in,East,Small Business
+CUST-1133,Meera Menon,meera.menon1133@shopmail.in,South,Consumer
+CUST-1134,Ishaan Reddy,ishaan.reddy1134@shopmail.in,East,Consumer
+CUST-1135,Ananya Joshi,ananya.joshi1135@shopmail.in,East,Small Business
+CUST-1136,Aditya Gupta,aditya.gupta1136@shopmail.in,West,Consumer
+CUST-1137,Aditya Bose,aditya.bose1137@shopmail.in,South,Consumer
+CUST-1138,Rahul Sinha,rahul.sinha1138@shopmail.in,North,Consumer
+CUST-1139,Priya Chauhan,priya.chauhan1139@shopmail.in,West,Small Business
+CUST-1140,Rahul Kulkarni,rahul.kulkarni1140@shopmail.in,West,Small Business
+CUST-1141,Pooja Iyer,pooja.iyer1141@shopmail.in,West,Small Business
+CUST-1142,Aarav Verma,aarav.verma1142@shopmail.in,North,Corporate
+CUST-1143,Diya Bose,diya.bose1143@shopmail.in,South,Corporate
+CUST-1144,Priya Agarwal,priya.agarwal1144@shopmail.in,South,Corporate
+CUST-1145,Karan Reddy,karan.reddy1145@shopmail.in,North,Consumer
+CUST-1146,Sneha Rao,sneha.rao1146@shopmail.in,South,Small Business
+CUST-1147,Kavya Malhotra,kavya.malhotra1147@shopmail.in,South,Consumer
+CUST-1148,Aditya Das,aditya.das1148@shopmail.in,South,Consumer
+CUST-1149,Kabir Kulkarni,kabir.kulkarni1149@shopmail.in,West,Consumer
+CUST-1150,Kabir Malhotra,kabir.malhotra1150@shopmail.in,West,Consumer
+CUST-1151,Nikhil Bose,nikhil.bose1151@shopmail.in,South,Small Business
+CUST-1152,Kavya Chauhan,kavya.chauhan1152@shopmail.in,West,Consumer
+CUST-1153,Meera Gupta,meera.gupta1153@shopmail.in,South,Consumer
+CUST-1154,Rahul Mehta,rahul.mehta1154@shopmail.in,West,Small Business
+CUST-1155,Rahul Kapoor,rahul.kapoor1155@shopmail.in,West,Consumer
+CUST-1156,Ananya Sinha,ananya.sinha1156@shopmail.in,North,Corporate
+CUST-1157,Priya Kulkarni,priya.kulkarni1157@shopmail.in,North,Consumer
+CUST-1158,Priya Rao,priya.rao1158@shopmail.in,West,Consumer
+CUST-1159,Kabir Kulkarni,kabir.kulkarni1159@shopmail.in,West,Consumer
+CUST-1160,Pooja Joshi,pooja.joshi1160@shopmail.in,North,Consumer
+CUST-1161,Diya Sharma,diya.sharma1161@shopmail.in,West,Corporate
+CUST-1162,Aarav Reddy,aarav.reddy1162@shopmail.in,East,Consumer
+CUST-1163,Kabir Das,kabir.das1163@shopmail.in,North,Consumer
+CUST-1164,Kabir Sharma,kabir.sharma1164@shopmail.in,South,Consumer
+CUST-1165,Kavya Bose,kavya.bose1165@shopmail.in,East,Consumer
+CUST-1166,Vivaan Bhat,vivaan.bhat1166@shopmail.in,West,Small Business
+CUST-1167,Kabir Verma,kabir.verma1167@shopmail.in,West,Consumer
+CUST-1168,Karan Bose,karan.bose1168@shopmail.in,West,Corporate
+CUST-1169,Priya Kapoor,priya.kapoor1169@shopmail.in,East,Consumer
+CUST-1170,Ananya Kapoor,ananya.kapoor1170@shopmail.in,North,Consumer
+CUST-1171,Vivaan Gupta,vivaan.gupta1171@shopmail.in,South,Small Business
+CUST-1172,Tanvi Gupta,tanvi.gupta1172@shopmail.in,South,Small Business
+CUST-1173,Kavya Bhat,kavya.bhat1173@shopmail.in,West,Small Business
+CUST-1174,Karan Sinha,karan.sinha1174@shopmail.in,West,Consumer
+CUST-1175,Kavya Gupta,kavya.gupta1175@shopmail.in,South,Consumer
+CUST-1176,Neha Nair,neha.nair1176@shopmail.in,West,Consumer
+CUST-1177,Aarav Reddy,aarav.reddy1177@shopmail.in,North,Consumer
+CUST-1178,Rahul Mehta,rahul.mehta1178@shopmail.in,West,Consumer
+CUST-1179,Nikhil Chauhan,nikhil.chauhan1179@shopmail.in,West,Small Business
+CUST-1180,Ananya Reddy,ananya.reddy1180@shopmail.in,South,Small Business
+CUST-1181,Diya Verma,diya.verma1181@shopmail.in,West,Small Business
+CUST-1182,Karan Nair,karan.nair1182@shopmail.in,West,Consumer
+CUST-1183,Karan Malhotra,karan.malhotra1183@shopmail.in,East,Consumer
+CUST-1184,Neha Sharma,neha.sharma1184@shopmail.in,North,Consumer
+CUST-1185,Kabir Joshi,kabir.joshi1185@shopmail.in,East,Consumer
+CUST-1186,Pooja Agarwal,pooja.agarwal1186@shopmail.in,South,Small Business
+CUST-1187,Neha Menon,neha.menon1187@shopmail.in,West,Consumer
+CUST-1188,Pooja Joshi,pooja.joshi1188@shopmail.in,East,Consumer
+CUST-1189,Karan Reddy,karan.reddy1189@shopmail.in,West,Consumer
+CUST-1190,Kavya Joshi,kavya.joshi1190@shopmail.in,South,Consumer
+CUST-1191,Tanvi Kapoor,tanvi.kapoor1191@shopmail.in,North,Corporate
+CUST-1192,Arjun Malhotra,arjun.malhotra1192@shopmail.in,North,Consumer
+CUST-1193,Aditya Agarwal,aditya.agarwal1193@shopmail.in,East,Consumer
+CUST-1194,Nikhil Agarwal,nikhil.agarwal1194@shopmail.in,West,Consumer
+CUST-1195,Siddharth Bhat,siddharth.bhat1195@shopmail.in,West,Consumer
+CUST-1196,Aditya Verma,aditya.verma1196@shopmail.in,East,Consumer
+CUST-1197,Vivaan Gupta,vivaan.gupta1197@shopmail.in,West,Consumer
+CUST-1198,Vivaan Menon,vivaan.menon1198@shopmail.in,North,Consumer
+CUST-1199,Nikhil Sinha,nikhil.sinha1199@shopmail.in,North,Consumer
+CUST-1200,Vivaan Malhotra,vivaan.malhotra1200@shopmail.in,West,Small Business
+CUST-1201,Aarav Gupta,aarav.gupta1201@shopmail.in,North,Corporate
+CUST-1202,Aditya Das,aditya.das1202@shopmail.in,East,Consumer
+CUST-1203,Karan Rao,karan.rao1203@shopmail.in,East,Small Business
+CUST-1204,Vivaan Chauhan,vivaan.chauhan1204@shopmail.in,West,Consumer
+CUST-1205,Aditya Kulkarni,aditya.kulkarni1205@shopmail.in,West,Consumer
+CUST-1206,Tanvi Nair,tanvi.nair1206@shopmail.in,West,Consumer
+CUST-1207,Rahul Gupta,rahul.gupta1207@shopmail.in,West,Small Business
+CUST-1208,Sneha Reddy,sneha.reddy1208@shopmail.in,South,Consumer
+CUST-1209,Rohan Menon,rohan.menon1209@shopmail.in,South,Consumer
+CUST-1210,Siddharth Nair,siddharth.nair1210@shopmail.in,West,Consumer
+CUST-1211,Rahul Sinha,rahul.sinha1211@shopmail.in,South,Consumer
+CUST-1212,Arjun Das,arjun.das1212@shopmail.in,East,Corporate
+CUST-1213,Karan Bhat,karan.bhat1213@shopmail.in,East,Consumer
+CUST-1214,Siddharth Bhat,siddharth.bhat1214@shopmail.in,North,Consumer
+CUST-1215,Neha Kapoor,neha.kapoor1215@shopmail.in,North,Corporate
+CUST-1216,Priya Malhotra,priya.malhotra1216@shopmail.in,East,Consumer
+CUST-1217,Rahul Sharma,rahul.sharma1217@shopmail.in,North,Corporate
+CUST-1218,Arjun Sharma,arjun.sharma1218@shopmail.in,South,Corporate
+CUST-1219,Kavya Sharma,kavya.sharma1219@shopmail.in,South,Consumer
+CUST-1220,Diya Sharma,diya.sharma1220@shopmail.in,North,Corporate
+CUST-1221,Priya Agarwal,priya.agarwal1221@shopmail.in,South,Consumer
+CUST-1222,Sneha Iyer,sneha.iyer1222@shopmail.in,West,Consumer
+CUST-1223,Kabir Iyer,kabir.iyer1223@shopmail.in,West,Corporate
+CUST-1224,Ananya Mehta,ananya.mehta1224@shopmail.in,West,Consumer
+CUST-1225,Sneha Kapoor,sneha.kapoor1225@shopmail.in,North,Consumer
+CUST-1226,Aditya Bhat,aditya.bhat1226@shopmail.in,North,Consumer
+CUST-1227,Sneha Nair,sneha.nair1227@shopmail.in,North,Consumer
+CUST-1228,Sneha Kapoor,sneha.kapoor1228@shopmail.in,West,Consumer
+CUST-1229,Diya Malhotra,diya.malhotra1229@shopmail.in,East,Consumer
+CUST-1230,Rohan Mehta,rohan.mehta1230@shopmail.in,North,Small Business
+CUST-1231,Aarav Kapoor,aarav.kapoor1231@shopmail.in,West,Consumer
+CUST-1232,Diya Agarwal,diya.agarwal1232@shopmail.in,North,Consumer
+CUST-1233,Ananya Iyer,ananya.iyer1233@shopmail.in,West,Small Business
+CUST-1234,Rahul Das,rahul.das1234@shopmail.in,North,Consumer
+CUST-1235,Aditya Mehta,aditya.mehta1235@shopmail.in,South,Small Business
+CUST-1236,Kabir Iyer,kabir.iyer1236@shopmail.in,South,Consumer
+CUST-1237,Vivaan Agarwal,vivaan.agarwal1237@shopmail.in,South,Consumer
+CUST-1238,Tanvi Rao,tanvi.rao1238@shopmail.in,North,Consumer
+CUST-1239,Kabir Bose,kabir.bose1239@shopmail.in,South,Consumer
+CUST-1240,Sneha Gupta,sneha.gupta1240@shopmail.in,North,Corporate
+CUST-1241,Tanvi Mehta,tanvi.mehta1241@shopmail.in,West,Consumer
+CUST-1242,Siddharth Bhat,siddharth.bhat1242@shopmail.in,North,Consumer
+CUST-1243,Rohan Rao,rohan.rao1243@shopmail.in,South,Consumer
+CUST-1244,Diya Malhotra,diya.malhotra1244@shopmail.in,North,Consumer
+CUST-1245,Kavya Reddy,kavya.reddy1245@shopmail.in,East,Consumer
+CUST-1246,Pooja Chauhan,pooja.chauhan1246@shopmail.in,West,Consumer
+CUST-1247,Ananya Gupta,ananya.gupta1247@shopmail.in,North,Consumer
+CUST-1248,Aditya Nair,aditya.nair1248@shopmail.in,North,Consumer
+CUST-1249,Arjun Iyer,arjun.iyer1249@shopmail.in,East,Small Business
+CUST-1250,Aarav Bhat,aarav.bhat1250@shopmail.in,North,Consumer
+CUST-1251,Pooja Bose,pooja.bose1251@shopmail.in,West,Consumer
+CUST-1252,Karan Gupta,karan.gupta1252@shopmail.in,West,Consumer
+CUST-1253,Priya Agarwal,priya.agarwal1253@shopmail.in,South,Small Business
+CUST-1254,Kabir Sharma,kabir.sharma1254@shopmail.in,South,Corporate
+CUST-1255,Tanvi Verma,tanvi.verma1255@shopmail.in,West,Consumer
+CUST-1256,Neha Chauhan,neha.chauhan1256@shopmail.in,West,Consumer
+CUST-1257,Aarav Patel,aarav.patel1257@shopmail.in,South,Consumer
+CUST-1258,Meera Nair,meera.nair1258@shopmail.in,West,Corporate
+CUST-1259,Rahul Mehta,rahul.mehta1259@shopmail.in,East,Consumer
+CUST-1260,Rohan Bhat,rohan.bhat1260@shopmail.in,South,Consumer
+CUST-1261,Aditya Reddy,aditya.reddy1261@shopmail.in,West,Corporate
+CUST-1262,Karan Sharma,karan.sharma1262@shopmail.in,West,Corporate
+CUST-1263,Kavya Bhat,kavya.bhat1263@shopmail.in,South,Small Business
+CUST-1264,Aarav Malhotra,aarav.malhotra1264@shopmail.in,North,Consumer
+CUST-1265,Kavya Mehta,kavya.mehta1265@shopmail.in,East,Corporate
+CUST-1266,Priya Verma,priya.verma1266@shopmail.in,North,Corporate
+CUST-1267,Aarav Agarwal,aarav.agarwal1267@shopmail.in,East,Consumer
+CUST-1268,Diya Kapoor,diya.kapoor1268@shopmail.in,North,Consumer
+CUST-1269,Rahul Sinha,rahul.sinha1269@shopmail.in,East,Consumer
+CUST-1270,Ananya Rao,ananya.rao1270@shopmail.in,West,Consumer
+CUST-1271,Kavya Chauhan,kavya.chauhan1271@shopmail.in,South,Consumer
+CUST-1272,Neha Iyer,neha.iyer1272@shopmail.in,North,Small Business
+CUST-1273,Neha Iyer,neha.iyer1273@shopmail.in,South,Small Business
+CUST-1274,Tanvi Iyer,tanvi.iyer1274@shopmail.in,South,Corporate
+CUST-1275,Kabir Menon,kabir.menon1275@shopmail.in,East,Consumer
+CUST-1276,Karan Agarwal,karan.agarwal1276@shopmail.in,East,Consumer
+CUST-1277,Diya Iyer,diya.iyer1277@shopmail.in,North,Small Business
+CUST-1278,Siddharth Rao,siddharth.rao1278@shopmail.in,South,Small Business
+CUST-1279,Priya Iyer,priya.iyer1279@shopmail.in,North,Consumer
+CUST-1280,Ishaan Sharma,ishaan.sharma1280@shopmail.in,North,Consumer
+CUST-1281,Priya Chauhan,priya.chauhan1281@shopmail.in,North,Consumer
+CUST-1282,Ananya Mehta,ananya.mehta1282@shopmail.in,North,Consumer
+CUST-1283,Nikhil Iyer,nikhil.iyer1283@shopmail.in,South,Consumer
+CUST-1284,Meera Reddy,meera.reddy1284@shopmail.in,East,Consumer
+CUST-1285,Kabir Reddy,kabir.reddy1285@shopmail.in,West,Consumer
+CUST-1286,Aarav Joshi,aarav.joshi1286@shopmail.in,East,Consumer
+CUST-1287,Neha Gupta,neha.gupta1287@shopmail.in,West,Corporate
+CUST-1288,Pooja Chauhan,pooja.chauhan1288@shopmail.in,South,Consumer
+CUST-1289,Pooja Mehta,pooja.mehta1289@shopmail.in,South,Small Business
+CUST-1290,Arjun Kapoor,arjun.kapoor1290@shopmail.in,North,Consumer
+CUST-1291,Sneha Chauhan,sneha.chauhan1291@shopmail.in,South,Small Business
+CUST-1292,Vivaan Sinha,vivaan.sinha1292@shopmail.in,West,Consumer
+CUST-1293,Vivaan Mehta,vivaan.mehta1293@shopmail.in,South,Consumer
+CUST-1294,Vivaan Agarwal,vivaan.agarwal1294@shopmail.in,South,Small Business
+CUST-1295,Vivaan Gupta,vivaan.gupta1295@shopmail.in,South,Consumer
+CUST-1296,Kavya Kulkarni,kavya.kulkarni1296@shopmail.in,South,Consumer
+CUST-1297,Arjun Verma,arjun.verma1297@shopmail.in,North,Corporate
+CUST-1298,Pooja Das,pooja.das1298@shopmail.in,West,Consumer
+CUST-1299,Ishaan Menon,ishaan.menon1299@shopmail.in,East,Small Business
+CUST-1300,Kabir Kapoor,kabir.kapoor1300@shopmail.in,South,Consumer
+CUST-1301,Ishaan Das,ishaan.das1301@shopmail.in,North,Small Business
+CUST-1302,Neha Das,neha.das1302@shopmail.in,West,Consumer
+CUST-1303,Ishaan Nair,ishaan.nair1303@shopmail.in,West,Small Business
+CUST-1304,Meera Patel,meera.patel1304@shopmail.in,South,Consumer
+CUST-1305,Tanvi Chauhan,tanvi.chauhan1305@shopmail.in,East,Consumer
+CUST-1306,Rahul Verma,rahul.verma1306@shopmail.in,North,Corporate
+CUST-1307,Sneha Iyer,sneha.iyer1307@shopmail.in,West,Consumer
+CUST-1308,Vivaan Rao,vivaan.rao1308@shopmail.in,South,Small Business
+CUST-1309,Pooja Kulkarni,pooja.kulkarni1309@shopmail.in,North,Consumer
+CUST-1310,Kabir Gupta,kabir.gupta1310@shopmail.in,West,Small Business
+CUST-1311,Aarav Das,aarav.das1311@shopmail.in,South,Consumer
+CUST-1312,Aarav Chauhan,aarav.chauhan1312@shopmail.in,East,Consumer
+CUST-1313,Sneha Bose,sneha.bose1313@shopmail.in,South,Consumer
+CUST-1314,Arjun Chauhan,arjun.chauhan1314@shopmail.in,West,Corporate
+CUST-1315,Priya Chauhan,priya.chauhan1315@shopmail.in,North,Small Business
+CUST-1316,Neha Verma,neha.verma1316@shopmail.in,West,Consumer
+CUST-1317,Meera Verma,meera.verma1317@shopmail.in,West,Consumer
+CUST-1318,Sneha Chauhan,sneha.chauhan1318@shopmail.in,South,Corporate
+CUST-1319,Vivaan Nair,vivaan.nair1319@shopmail.in,South,Consumer
+CUST-1320,Kavya Chauhan,kavya.chauhan1320@shopmail.in,North,Small Business
+CUST-1321,Sneha Agarwal,sneha.agarwal1321@shopmail.in,West,Consumer
+CUST-1322,Sneha Malhotra,sneha.malhotra1322@shopmail.in,East,Consumer
+CUST-1323,Kavya Bhat,kavya.bhat1323@shopmail.in,South,Consumer
+CUST-1324,Aditya Rao,aditya.rao1324@shopmail.in,East,Consumer
+CUST-1325,Nikhil Iyer,nikhil.iyer1325@shopmail.in,West,Small Business
+CUST-1326,Diya Sinha,diya.sinha1326@shopmail.in,South,Consumer
+CUST-1327,Neha Chauhan,neha.chauhan1327@shopmail.in,West,Consumer
+CUST-1328,Tanvi Patel,tanvi.patel1328@shopmail.in,South,Small Business
+CUST-1329,Kavya Rao,kavya.rao1329@shopmail.in,North,Consumer
+CUST-1330,Tanvi Menon,tanvi.menon1330@shopmail.in,East,Consumer
+CUST-1331,Kabir Chauhan,kabir.chauhan1331@shopmail.in,North,Consumer
+CUST-1332,Nikhil Bose,nikhil.bose1332@shopmail.in,East,Corporate
+CUST-1333,Ananya Kulkarni,ananya.kulkarni1333@shopmail.in,East,Consumer
+CUST-1334,Aarav Das,aarav.das1334@shopmail.in,North,Consumer
+CUST-1335,Neha Chauhan,neha.chauhan1335@shopmail.in,East,Consumer
+CUST-1336,Diya Malhotra,diya.malhotra1336@shopmail.in,North,Small Business
+CUST-1337,Aarav Gupta,aarav.gupta1337@shopmail.in,North,Consumer
+CUST-1338,Aditya Kulkarni,aditya.kulkarni1338@shopmail.in,South,Consumer
+CUST-1339,Aarav Nair,aarav.nair1339@shopmail.in,North,Consumer
+CUST-1340,Sneha Chauhan,sneha.chauhan1340@shopmail.in,East,Small Business
+CUST-1341,Neha Bhat,neha.bhat1341@shopmail.in,East,Corporate
+CUST-1342,Nikhil Bose,nikhil.bose1342@shopmail.in,North,Small Business
+CUST-1343,Nikhil Iyer,nikhil.iyer1343@shopmail.in,North,Corporate
+CUST-1344,Karan Bhat,karan.bhat1344@shopmail.in,South,Small Business
+CUST-1345,Vivaan Sinha,vivaan.sinha1345@shopmail.in,South,Small Business
+CUST-1346,Diya Agarwal,diya.agarwal1346@shopmail.in,South,Consumer
+CUST-1347,Diya Malhotra,diya.malhotra1347@shopmail.in,West,Consumer
+CUST-1348,Aarav Bhat,aarav.bhat1348@shopmail.in,East,Small Business
+CUST-1349,Ishaan Menon,ishaan.menon1349@shopmail.in,North,Consumer
+CUST-1350,Rohan Kulkarni,rohan.kulkarni1350@shopmail.in,North,Consumer
+CUST-1351,Vivaan Joshi,vivaan.joshi1351@shopmail.in,South,Consumer
+CUST-1352,Ananya Malhotra,ananya.malhotra1352@shopmail.in,South,Corporate
+CUST-1353,Neha Sinha,neha.sinha1353@shopmail.in,South,Consumer
+CUST-1354,Vivaan Gupta,vivaan.gupta1354@shopmail.in,East,Consumer
+CUST-1355,Aarav Bose,aarav.bose1355@shopmail.in,East,Consumer
+CUST-1356,Diya Bose,diya.bose1356@shopmail.in,North,Consumer
+CUST-1357,Diya Iyer,diya.iyer1357@shopmail.in,North,Consumer
+CUST-1358,Tanvi Iyer,tanvi.iyer1358@shopmail.in,West,Consumer
+CUST-1359,Rahul Sinha,rahul.sinha1359@shopmail.in,West,Consumer
+CUST-1360,Vivaan Chauhan,vivaan.chauhan1360@shopmail.in,East,Consumer
+CUST-1361,Vivaan Nair,vivaan.nair1361@shopmail.in,South,Small Business
+CUST-1362,Kavya Sharma,kavya.sharma1362@shopmail.in,North,Consumer
+CUST-1363,Neha Bhat,neha.bhat1363@shopmail.in,West,Consumer
+CUST-1364,Karan Bhat,karan.bhat1364@shopmail.in,North,Small Business
+CUST-1365,Priya Iyer,priya.iyer1365@shopmail.in,West,Consumer
+CUST-1366,Arjun Agarwal,arjun.agarwal1366@shopmail.in,South,Consumer
+CUST-1367,Meera Agarwal,meera.agarwal1367@shopmail.in,South,Consumer
+CUST-1368,Kavya Menon,kavya.menon1368@shopmail.in,West,Consumer
+CUST-1369,Arjun Bhat,arjun.bhat1369@shopmail.in,South,Consumer
+CUST-1370,Aarav Bose,aarav.bose1370@shopmail.in,East,Consumer
+CUST-1371,Rahul Verma,rahul.verma1371@shopmail.in,West,Consumer
+CUST-1372,Arjun Menon,arjun.menon1372@shopmail.in,North,Small Business
+CUST-1373,Pooja Chauhan,pooja.chauhan1373@shopmail.in,South,Consumer
+CUST-1374,Neha Agarwal,neha.agarwal1374@shopmail.in,West,Corporate
+CUST-1375,Pooja Menon,pooja.menon1375@shopmail.in,West,Small Business
+CUST-1376,Pooja Nair,pooja.nair1376@shopmail.in,South,Small Business
+CUST-1377,Pooja Bose,pooja.bose1377@shopmail.in,West,Consumer
+CUST-1378,Arjun Joshi,arjun.joshi1378@shopmail.in,East,Consumer
+CUST-1379,Diya Bhat,diya.bhat1379@shopmail.in,South,Consumer
+CUST-1380,Nikhil Nair,nikhil.nair1380@shopmail.in,South,Consumer
+CUST-1381,Ishaan Kulkarni,ishaan.kulkarni1381@shopmail.in,North,Consumer
+CUST-1382,Kabir Sinha,kabir.sinha1382@shopmail.in,West,Small Business
+CUST-1383,Rohan Bhat,rohan.bhat1383@shopmail.in,South,Consumer
+CUST-1384,Kavya Agarwal,kavya.agarwal1384@shopmail.in,South,Consumer
+CUST-1385,Ananya Chauhan,ananya.chauhan1385@shopmail.in,West,Consumer
+CUST-1386,Nikhil Kapoor,nikhil.kapoor1386@shopmail.in,West,Consumer
+CUST-1387,Sneha Rao,sneha.rao1387@shopmail.in,North,Consumer
+CUST-1388,Diya Agarwal,diya.agarwal1388@shopmail.in,North,Consumer
+CUST-1389,Aditya Menon,aditya.menon1389@shopmail.in,East,Consumer
+CUST-1390,Arjun Das,arjun.das1390@shopmail.in,South,Consumer
+CUST-1391,Pooja Reddy,pooja.reddy1391@shopmail.in,South,Consumer
+CUST-1392,Arjun Nair,arjun.nair1392@shopmail.in,North,Consumer
+CUST-1393,Rahul Bhat,rahul.bhat1393@shopmail.in,South,Small Business
+CUST-1394,Aditya Gupta,aditya.gupta1394@shopmail.in,East,Corporate
+CUST-1395,Aarav Iyer,aarav.iyer1395@shopmail.in,North,Consumer
+CUST-1396,Kavya Kapoor,kavya.kapoor1396@shopmail.in,North,Consumer
+CUST-1397,Neha Bhat,neha.bhat1397@shopmail.in,South,Small Business
+CUST-1398,Kavya Rao,kavya.rao1398@shopmail.in,North,Corporate
+CUST-1399,Aditya Menon,aditya.menon1399@shopmail.in,West,Corporate
+CUST-1400,Rahul Iyer,rahul.iyer1400@shopmail.in,East,Consumer
+CUST-1401,Karan Verma,karan.verma1401@shopmail.in,West,Consumer
+CUST-1402,Meera Nair,meera.nair1402@shopmail.in,East,Corporate
+CUST-1403,Ananya Rao,ananya.rao1403@shopmail.in,North,Consumer
+CUST-1404,Diya Kapoor,diya.kapoor1404@shopmail.in,South,Consumer
+CUST-1405,Neha Reddy,neha.reddy1405@shopmail.in,South,Consumer
+CUST-1406,Rahul Malhotra,rahul.malhotra1406@shopmail.in,East,Consumer
+CUST-1407,Kabir Iyer,kabir.iyer1407@shopmail.in,West,Small Business
+CUST-1408,Kabir Bose,kabir.bose1408@shopmail.in,North,Corporate
+CUST-1409,Kabir Patel,kabir.patel1409@shopmail.in,West,Small Business
+CUST-1410,Pooja Chauhan,pooja.chauhan1410@shopmail.in,East,Small Business
+CUST-1411,Pooja Sinha,pooja.sinha1411@shopmail.in,South,Small Business
+CUST-1412,Rahul Malhotra,rahul.malhotra1412@shopmail.in,West,Consumer
+CUST-1413,Aarav Menon,aarav.menon1413@shopmail.in,South,Small Business
+CUST-1414,Tanvi Joshi,tanvi.joshi1414@shopmail.in,South,Consumer
+CUST-1415,Meera Verma,meera.verma1415@shopmail.in,East,Consumer
+CUST-1416,Meera Nair,meera.nair1416@shopmail.in,North,Corporate
+CUST-1417,Aditya Iyer,aditya.iyer1417@shopmail.in,North,Consumer
+CUST-1418,Priya Das,priya.das1418@shopmail.in,South,Consumer
+CUST-1419,Arjun Patel,arjun.patel1419@shopmail.in,West,Small Business
+CUST-1420,Aditya Agarwal,aditya.agarwal1420@shopmail.in,North,Consumer
+CUST-1421,Vivaan Bhat,vivaan.bhat1421@shopmail.in,South,Consumer
+CUST-1422,Pooja Sinha,pooja.sinha1422@shopmail.in,East,Consumer
+CUST-1423,Diya Rao,diya.rao1423@shopmail.in,South,Corporate
+CUST-1424,Kavya Kulkarni,kavya.kulkarni1424@shopmail.in,West,Small Business
+CUST-1425,Arjun Kulkarni,arjun.kulkarni1425@shopmail.in,North,Consumer
+CUST-1426,Vivaan Bose,vivaan.bose1426@shopmail.in,North,Consumer
+CUST-1427,Kavya Chauhan,kavya.chauhan1427@shopmail.in,West,Consumer
+CUST-1428,Kabir Sinha,kabir.sinha1428@shopmail.in,West,Small Business
+CUST-1429,Priya Iyer,priya.iyer1429@shopmail.in,North,Consumer
+CUST-1430,Priya Sharma,priya.sharma1430@shopmail.in,North,Consumer
+CUST-1431,Sneha Iyer,sneha.iyer1431@shopmail.in,North,Consumer
+CUST-1432,Ishaan Joshi,ishaan.joshi1432@shopmail.in,North,Consumer
+CUST-1433,Ishaan Sinha,ishaan.sinha1433@shopmail.in,East,Consumer
+CUST-1434,Aditya Iyer,aditya.iyer1434@shopmail.in,North,Small Business
+CUST-1435,Nikhil Rao,nikhil.rao1435@shopmail.in,North,Consumer
+CUST-1436,Pooja Reddy,pooja.reddy1436@shopmail.in,West,Small Business
+CUST-1437,Meera Verma,meera.verma1437@shopmail.in,North,Small Business
+CUST-1438,Rohan Verma,rohan.verma1438@shopmail.in,West,Consumer
+CUST-1439,Kavya Bose,kavya.bose1439@shopmail.in,North,Small Business
+CUST-1440,Karan Mehta,karan.mehta1440@shopmail.in,South,Small Business
+CUST-1441,Nikhil Joshi,nikhil.joshi1441@shopmail.in,West,Corporate
+CUST-1442,Aarav Kulkarni,aarav.kulkarni1442@shopmail.in,East,Consumer
+CUST-1443,Diya Sinha,diya.sinha1443@shopmail.in,North,Consumer
+CUST-1444,Karan Malhotra,karan.malhotra1444@shopmail.in,East,Consumer
+CUST-1445,Priya Bhat,priya.bhat1445@shopmail.in,West,Small Business
+CUST-1446,Priya Menon,priya.menon1446@shopmail.in,South,Small Business
+CUST-1447,Ananya Menon,ananya.menon1447@shopmail.in,North,Consumer
+CUST-1448,Ishaan Bhat,ishaan.bhat1448@shopmail.in,South,Small Business
+CUST-1449,Aditya Sharma,aditya.sharma1449@shopmail.in,South,Consumer
+CUST-1450,Pooja Malhotra,pooja.malhotra1450@shopmail.in,West,Consumer
+CUST-1451,Neha Verma,neha.verma1451@shopmail.in,West,Consumer
+CUST-1452,Arjun Gupta,arjun.gupta1452@shopmail.in,East,Small Business
+CUST-1453,Rohan Patel,rohan.patel1453@shopmail.in,East,Consumer
+CUST-1454,Sneha Reddy,sneha.reddy1454@shopmail.in,East,Small Business
+CUST-1455,Priya Kulkarni,priya.kulkarni1455@shopmail.in,South,Corporate
+CUST-1456,Pooja Joshi,pooja.joshi1456@shopmail.in,North,Small Business
+CUST-1457,Diya Joshi,diya.joshi1457@shopmail.in,West,Consumer
+CUST-1458,Vivaan Kapoor,vivaan.kapoor1458@shopmail.in,South,Corporate
+CUST-1459,Priya Joshi,priya.joshi1459@shopmail.in,West,Consumer
+CUST-1460,Neha Chauhan,neha.chauhan1460@shopmail.in,South,Small Business
+CUST-1461,Rohan Iyer,rohan.iyer1461@shopmail.in,South,Consumer
+CUST-1462,Arjun Nair,arjun.nair1462@shopmail.in,East,Small Business
+CUST-1463,Rohan Verma,rohan.verma1463@shopmail.in,West,Consumer
+CUST-1464,Priya Das,priya.das1464@shopmail.in,West,Consumer
+CUST-1465,Aarav Verma,aarav.verma1465@shopmail.in,North,Consumer
+CUST-1466,Diya Kapoor,diya.kapoor1466@shopmail.in,North,Consumer
+CUST-1467,Nikhil Bose,nikhil.bose1467@shopmail.in,South,Small Business
+CUST-1468,Aditya Agarwal,aditya.agarwal1468@shopmail.in,West,Consumer
+CUST-1469,Nikhil Nair,nikhil.nair1469@shopmail.in,North,Corporate
+CUST-1470,Meera Bhat,meera.bhat1470@shopmail.in,North,Consumer
+CUST-1471,Aditya Malhotra,aditya.malhotra1471@shopmail.in,South,Corporate
+CUST-1472,Aditya Das,aditya.das1472@shopmail.in,North,Consumer
+CUST-1473,Neha Reddy,neha.reddy1473@shopmail.in,South,Corporate
+CUST-1474,Neha Kulkarni,neha.kulkarni1474@shopmail.in,North,Corporate
+CUST-1475,Meera Bose,meera.bose1475@shopmail.in,West,Small Business
+CUST-1476,Neha Iyer,neha.iyer1476@shopmail.in,West,Consumer
+CUST-1477,Sneha Mehta,sneha.mehta1477@shopmail.in,South,Consumer
+CUST-1478,Karan Kulkarni,karan.kulkarni1478@shopmail.in,South,Corporate
+CUST-1479,Pooja Sharma,pooja.sharma1479@shopmail.in,West,Consumer
+CUST-1480,Vivaan Kapoor,vivaan.kapoor1480@shopmail.in,West,Small Business
+CUST-1481,Tanvi Das,tanvi.das1481@shopmail.in,East,Corporate
+CUST-1482,Karan Iyer,karan.iyer1482@shopmail.in,North,Consumer
+CUST-1483,Aditya Verma,aditya.verma1483@shopmail.in,North,Consumer
+CUST-1484,Aarav Bose,aarav.bose1484@shopmail.in,East,Consumer
+CUST-1485,Ananya Iyer,ananya.iyer1485@shopmail.in,West,Small Business
+CUST-1486,Kavya Nair,kavya.nair1486@shopmail.in,South,Consumer
+CUST-1487,Sneha Patel,sneha.patel1487@shopmail.in,East,Consumer
+CUST-1488,Nikhil Chauhan,nikhil.chauhan1488@shopmail.in,North,Consumer
+CUST-1489,Neha Rao,neha.rao1489@shopmail.in,South,Small Business
+CUST-1490,Rahul Bhat,rahul.bhat1490@shopmail.in,West,Small Business
+CUST-1491,Karan Iyer,karan.iyer1491@shopmail.in,South,Corporate
+CUST-1492,Neha Verma,neha.verma1492@shopmail.in,North,Consumer
+CUST-1493,Rohan Joshi,rohan.joshi1493@shopmail.in,West,Consumer
+CUST-1494,Meera Agarwal,meera.agarwal1494@shopmail.in,West,Consumer
+CUST-1495,Sneha Verma,sneha.verma1495@shopmail.in,West,Small Business
+CUST-1496,Arjun Kapoor,arjun.kapoor1496@shopmail.in,North,Consumer
+CUST-1497,Nikhil Patel,nikhil.patel1497@shopmail.in,West,Consumer
+CUST-1498,Aditya Menon,aditya.menon1498@shopmail.in,East,Consumer
+CUST-1499,Nikhil Iyer,nikhil.iyer1499@shopmail.in,West,Small Business
+CUST-1500,Tanvi Das,tanvi.das1500@shopmail.in,South,Corporate
+CUST-1501,Arjun Verma,arjun.verma1501@shopmail.in,North,Small Business
+CUST-1502,Arjun Patel,arjun.patel1502@shopmail.in,North,Small Business
+CUST-1503,Meera Rao,meera.rao1503@shopmail.in,West,Consumer
+CUST-1504,Rohan Sinha,rohan.sinha1504@shopmail.in,East,Consumer
+CUST-1505,Karan Sinha,karan.sinha1505@shopmail.in,West,Small Business
+CUST-1506,Neha Joshi,neha.joshi1506@shopmail.in,West,Consumer
+CUST-1507,Kabir Bose,kabir.bose1507@shopmail.in,South,Consumer
+CUST-1508,Vivaan Verma,vivaan.verma1508@shopmail.in,North,Consumer
+CUST-1509,Siddharth Joshi,siddharth.joshi1509@shopmail.in,South,Small Business
+CUST-1510,Pooja Verma,pooja.verma1510@shopmail.in,West,Consumer
+CUST-1511,Karan Reddy,karan.reddy1511@shopmail.in,West,Consumer
+CUST-1512,Tanvi Nair,tanvi.nair1512@shopmail.in,West,Consumer
+CUST-1513,Pooja Menon,pooja.menon1513@shopmail.in,North,Consumer
+CUST-1514,Diya Mehta,diya.mehta1514@shopmail.in,North,Consumer
+CUST-1515,Rohan Mehta,rohan.mehta1515@shopmail.in,North,Corporate
+CUST-1516,Rahul Mehta,rahul.mehta1516@shopmail.in,West,Consumer
+CUST-1517,Vivaan Rao,vivaan.rao1517@shopmail.in,West,Corporate
+CUST-1518,Pooja Reddy,pooja.reddy1518@shopmail.in,South,Consumer
+CUST-1519,Neha Malhotra,neha.malhotra1519@shopmail.in,East,Consumer
+CUST-1520,Kabir Verma,kabir.verma1520@shopmail.in,North,Consumer
+CUST-1521,Kabir Nair,kabir.nair1521@shopmail.in,East,Consumer
+CUST-1522,Ishaan Bhat,ishaan.bhat1522@shopmail.in,West,Consumer
+CUST-1523,Ishaan Chauhan,ishaan.chauhan1523@shopmail.in,East,Consumer
+CUST-1524,Karan Mehta,karan.mehta1524@shopmail.in,West,Small Business
+CUST-1525,Nikhil Gupta,nikhil.gupta1525@shopmail.in,North,Small Business
+CUST-1526,Priya Sharma,priya.sharma1526@shopmail.in,North,Small Business
+CUST-1527,Ananya Mehta,ananya.mehta1527@shopmail.in,South,Consumer
+CUST-1528,Sneha Iyer,sneha.iyer1528@shopmail.in,East,Corporate
+CUST-1529,Siddharth Verma,siddharth.verma1529@shopmail.in,West,Consumer
+CUST-1530,Tanvi Verma,tanvi.verma1530@shopmail.in,South,Consumer
+CUST-1531,Rohan Das,rohan.das1531@shopmail.in,South,Consumer
+CUST-1532,Aarav Rao,aarav.rao1532@shopmail.in,East,Consumer
+CUST-1533,Kavya Mehta,kavya.mehta1533@shopmail.in,North,Consumer
+CUST-1534,Nikhil Kulkarni,nikhil.kulkarni1534@shopmail.in,West,Consumer
+CUST-1535,Sneha Menon,sneha.menon1535@shopmail.in,West,Consumer
+CUST-1536,Kabir Kapoor,kabir.kapoor1536@shopmail.in,West,Corporate
+CUST-1537,Pooja Sharma,pooja.sharma1537@shopmail.in,East,Consumer
+CUST-1538,Diya Sinha,diya.sinha1538@shopmail.in,West,Consumer
+CUST-1539,Priya Chauhan,priya.chauhan1539@shopmail.in,South,Small Business
+CUST-1540,Aditya Chauhan,aditya.chauhan1540@shopmail.in,East,Small Business
+CUST-1541,Vivaan Sinha,vivaan.sinha1541@shopmail.in,East,Small Business
+CUST-1542,Vivaan Nair,vivaan.nair1542@shopmail.in,South,Consumer
+CUST-1543,Vivaan Malhotra,vivaan.malhotra1543@shopmail.in,South,Small Business
+CUST-1544,Aditya Agarwal,aditya.agarwal1544@shopmail.in,North,Consumer
+CUST-1545,Diya Mehta,diya.mehta1545@shopmail.in,South,Small Business
+CUST-1546,Sneha Gupta,sneha.gupta1546@shopmail.in,North,Small Business
+CUST-1547,Diya Malhotra,diya.malhotra1547@shopmail.in,East,Consumer
+CUST-1548,Siddharth Joshi,siddharth.joshi1548@shopmail.in,West,Consumer
+CUST-1549,Pooja Bose,pooja.bose1549@shopmail.in,South,Small Business
+CUST-1550,Nikhil Agarwal,nikhil.agarwal1550@shopmail.in,North,Consumer
+CUST-1551,Kavya Das,kavya.das1551@shopmail.in,North,Small Business
+CUST-1552,Aditya Gupta,aditya.gupta1552@shopmail.in,East,Consumer
+CUST-1553,Aditya Kapoor,aditya.kapoor1553@shopmail.in,East,Consumer
+CUST-1554,Aditya Nair,aditya.nair1554@shopmail.in,West,Consumer
+CUST-1555,Kabir Bose,kabir.bose1555@shopmail.in,West,Consumer
+CUST-1556,Aarav Kulkarni,aarav.kulkarni1556@shopmail.in,South,Small Business
+CUST-1557,Kabir Bose,kabir.bose1557@shopmail.in,South,Consumer
+CUST-1558,Aarav Kulkarni,aarav.kulkarni1558@shopmail.in,West,Consumer
+CUST-1559,Ananya Sinha,ananya.sinha1559@shopmail.in,North,Consumer
+CUST-1560,Diya Bhat,diya.bhat1560@shopmail.in,South,Small Business
+CUST-1561,Tanvi Agarwal,tanvi.agarwal1561@shopmail.in,South,Consumer
+CUST-1562,Kabir Kulkarni,kabir.kulkarni1562@shopmail.in,West,Consumer
+CUST-1563,Nikhil Malhotra,nikhil.malhotra1563@shopmail.in,East,Small Business
+CUST-1564,Vivaan Iyer,vivaan.iyer1564@shopmail.in,South,Consumer
+CUST-1565,Ishaan Chauhan,ishaan.chauhan1565@shopmail.in,East,Small Business
+CUST-1566,Kavya Reddy,kavya.reddy1566@shopmail.in,East,Small Business
+CUST-1567,Kabir Reddy,kabir.reddy1567@shopmail.in,West,Consumer
+CUST-1568,Diya Menon,diya.menon1568@shopmail.in,West,Consumer
+CUST-1569,Ishaan Gupta,ishaan.gupta1569@shopmail.in,North,Consumer
+CUST-1570,Diya Malhotra,diya.malhotra1570@shopmail.in,West,Consumer
+CUST-1571,Ishaan Agarwal,ishaan.agarwal1571@shopmail.in,South,Corporate
+CUST-1572,Rahul Bose,rahul.bose1572@shopmail.in,North,Corporate
+CUST-1573,Diya Iyer,diya.iyer1573@shopmail.in,West,Small Business
+CUST-1574,Tanvi Bhat,tanvi.bhat1574@shopmail.in,North,Consumer
+CUST-1575,Kavya Menon,kavya.menon1575@shopmail.in,North,Small Business
+CUST-1576,Pooja Bhat,pooja.bhat1576@shopmail.in,North,Small Business
+CUST-1577,Vivaan Iyer,vivaan.iyer1577@shopmail.in,North,Consumer
+CUST-1578,Aarav Kapoor,aarav.kapoor1578@shopmail.in,North,Consumer
+CUST-1579,Meera Patel,meera.patel1579@shopmail.in,South,Consumer
+CUST-1580,Neha Menon,neha.menon1580@shopmail.in,South,Small Business
+CUST-1581,Priya Gupta,priya.gupta1581@shopmail.in,West,Consumer
+CUST-1582,Pooja Patel,pooja.patel1582@shopmail.in,East,Consumer
+CUST-1583,Nikhil Bhat,nikhil.bhat1583@shopmail.in,North,Consumer
+CUST-1584,Vivaan Malhotra,vivaan.malhotra1584@shopmail.in,South,Small Business
+CUST-1585,Siddharth Malhotra,siddharth.malhotra1585@shopmail.in,South,Consumer
+CUST-1586,Meera Malhotra,meera.malhotra1586@shopmail.in,South,Consumer
+CUST-1587,Karan Patel,karan.patel1587@shopmail.in,West,Corporate
+CUST-1588,Siddharth Das,siddharth.das1588@shopmail.in,West,Small Business
+CUST-1589,Siddharth Rao,siddharth.rao1589@shopmail.in,West,Consumer
+CUST-1590,Aditya Iyer,aditya.iyer1590@shopmail.in,West,Consumer
+CUST-1591,Tanvi Bhat,tanvi.bhat1591@shopmail.in,West,Corporate
+CUST-1592,Rahul Patel,rahul.patel1592@shopmail.in,West,Small Business
+CUST-1593,Priya Rao,priya.rao1593@shopmail.in,West,Consumer
+CUST-1594,Sneha Iyer,sneha.iyer1594@shopmail.in,West,Small Business
+CUST-1595,Kavya Agarwal,kavya.agarwal1595@shopmail.in,South,Small Business
+CUST-1596,Kavya Menon,kavya.menon1596@shopmail.in,South,Consumer
+CUST-1597,Pooja Mehta,pooja.mehta1597@shopmail.in,West,Consumer
+CUST-1598,Priya Kulkarni,priya.kulkarni1598@shopmail.in,East,Small Business
+CUST-1599,Nikhil Nair,nikhil.nair1599@shopmail.in,North,Corporate
+CUST-1600,Siddharth Reddy,siddharth.reddy1600@shopmail.in,South,Small Business
+CUST-1601,Ananya Sharma,ananya.sharma1601@shopmail.in,West,Consumer
+CUST-1602,Aditya Chauhan,aditya.chauhan1602@shopmail.in,North,Consumer
+CUST-1603,Sneha Rao,sneha.rao1603@shopmail.in,East,Small Business
+CUST-1604,Nikhil Nair,nikhil.nair1604@shopmail.in,South,Small Business
+CUST-1605,Aarav Joshi,aarav.joshi1605@shopmail.in,West,Consumer
+CUST-1606,Diya Das,diya.das1606@shopmail.in,East,Consumer
+CUST-1607,Ishaan Verma,ishaan.verma1607@shopmail.in,West,Consumer
+CUST-1608,Meera Verma,meera.verma1608@shopmail.in,West,Consumer
+CUST-1609,Aditya Sinha,aditya.sinha1609@shopmail.in,West,Small Business
+CUST-1610,Rohan Chauhan,rohan.chauhan1610@shopmail.in,North,Consumer
+CUST-1611,Diya Kulkarni,diya.kulkarni1611@shopmail.in,West,Small Business
+CUST-1612,Meera Nair,meera.nair1612@shopmail.in,South,Consumer
+CUST-1613,Kabir Sharma,kabir.sharma1613@shopmail.in,West,Consumer
+CUST-1614,Nikhil Rao,nikhil.rao1614@shopmail.in,South,Corporate
+CUST-1615,Rohan Gupta,rohan.gupta1615@shopmail.in,West,Consumer
+CUST-1616,Neha Agarwal,neha.agarwal1616@shopmail.in,North,Small Business
+CUST-1617,Tanvi Agarwal,tanvi.agarwal1617@shopmail.in,North,Small Business
+CUST-1618,Rohan Rao,rohan.rao1618@shopmail.in,South,Consumer
+CUST-1619,Kabir Sharma,kabir.sharma1619@shopmail.in,South,Consumer
+CUST-1620,Meera Iyer,meera.iyer1620@shopmail.in,East,Corporate
+CUST-1621,Arjun Sinha,arjun.sinha1621@shopmail.in,North,Consumer
+CUST-1622,Kavya Sharma,kavya.sharma1622@shopmail.in,North,Consumer
+CUST-1623,Kabir Iyer,kabir.iyer1623@shopmail.in,North,Consumer
+CUST-1624,Neha Iyer,neha.iyer1624@shopmail.in,East,Consumer
+CUST-1625,Rohan Patel,rohan.patel1625@shopmail.in,West,Consumer
+CUST-1626,Siddharth Verma,siddharth.verma1626@shopmail.in,West,Consumer
+CUST-1627,Tanvi Menon,tanvi.menon1627@shopmail.in,West,Consumer
+CUST-1628,Priya Verma,priya.verma1628@shopmail.in,West,Small Business
+CUST-1629,Rohan Nair,rohan.nair1629@shopmail.in,East,Consumer
+CUST-1630,Neha Reddy,neha.reddy1630@shopmail.in,North,Consumer
+CUST-1631,Kabir Joshi,kabir.joshi1631@shopmail.in,East,Consumer
+CUST-1632,Ishaan Sinha,ishaan.sinha1632@shopmail.in,North,Consumer
+CUST-1633,Tanvi Menon,tanvi.menon1633@shopmail.in,West,Small Business
+CUST-1634,Aarav Sinha,aarav.sinha1634@shopmail.in,West,Consumer
+CUST-1635,Kavya Reddy,kavya.reddy1635@shopmail.in,East,Consumer
+CUST-1636,Rohan Gupta,rohan.gupta1636@shopmail.in,East,Small Business
+CUST-1637,Nikhil Malhotra,nikhil.malhotra1637@shopmail.in,North,Consumer
+CUST-1638,Rohan Reddy,rohan.reddy1638@shopmail.in,East,Corporate
+CUST-1639,Siddharth Gupta,siddharth.gupta1639@shopmail.in,South,Consumer
+CUST-1640,Diya Nair,diya.nair1640@shopmail.in,South,Consumer
+CUST-1641,Nikhil Malhotra,nikhil.malhotra1641@shopmail.in,North,Consumer
+CUST-1642,Vivaan Patel,vivaan.patel1642@shopmail.in,South,Consumer
+CUST-1643,Kavya Das,kavya.das1643@shopmail.in,North,Consumer
+CUST-1644,Pooja Mehta,pooja.mehta1644@shopmail.in,South,Consumer
+CUST-1645,Siddharth Gupta,siddharth.gupta1645@shopmail.in,East,Corporate
+CUST-1646,Nikhil Malhotra,nikhil.malhotra1646@shopmail.in,West,Corporate
+CUST-1647,Nikhil Nair,nikhil.nair1647@shopmail.in,South,Consumer
+CUST-1648,Aditya Nair,aditya.nair1648@shopmail.in,West,Consumer
+CUST-1649,Sneha Nair,sneha.nair1649@shopmail.in,North,Corporate
+CUST-1650,Ishaan Patel,ishaan.patel1650@shopmail.in,South,Consumer
+CUST-1651,Neha Chauhan,neha.chauhan1651@shopmail.in,East,Consumer
+CUST-1652,Ananya Rao,ananya.rao1652@shopmail.in,North,Consumer
+CUST-1653,Sneha Menon,sneha.menon1653@shopmail.in,West,Small Business
+CUST-1654,Rahul Malhotra,rahul.malhotra1654@shopmail.in,South,Consumer
+CUST-1655,Rahul Bose,rahul.bose1655@shopmail.in,South,Consumer
+CUST-1656,Pooja Nair,pooja.nair1656@shopmail.in,West,Consumer
+CUST-1657,Ananya Iyer,ananya.iyer1657@shopmail.in,West,Small Business
+CUST-1658,Aditya Bose,aditya.bose1658@shopmail.in,North,Corporate
+CUST-1659,Rahul Chauhan,rahul.chauhan1659@shopmail.in,North,Consumer
+CUST-1660,Arjun Chauhan,arjun.chauhan1660@shopmail.in,West,Consumer
+CUST-1661,Tanvi Bose,tanvi.bose1661@shopmail.in,North,Consumer
+CUST-1662,Nikhil Bose,nikhil.bose1662@shopmail.in,South,Consumer
+CUST-1663,Karan Agarwal,karan.agarwal1663@shopmail.in,West,Small Business
+CUST-1664,Siddharth Nair,siddharth.nair1664@shopmail.in,South,Consumer
+CUST-1665,Rahul Das,rahul.das1665@shopmail.in,South,Consumer
+CUST-1666,Karan Kulkarni,karan.kulkarni1666@shopmail.in,East,Consumer
+CUST-1667,Siddharth Iyer,siddharth.iyer1667@shopmail.in,South,Consumer
+CUST-1668,Rohan Menon,rohan.menon1668@shopmail.in,North,Small Business
+CUST-1669,Karan Menon,karan.menon1669@shopmail.in,South,Consumer
+CUST-1670,Ishaan Sinha,ishaan.sinha1670@shopmail.in,West,Consumer
+CUST-1671,Sneha Kapoor,sneha.kapoor1671@shopmail.in,North,Consumer
+CUST-1672,Kavya Bhat,kavya.bhat1672@shopmail.in,West,Consumer
+CUST-1673,Kabir Malhotra,kabir.malhotra1673@shopmail.in,South,Small Business
+CUST-1674,Aarav Bhat,aarav.bhat1674@shopmail.in,South,Consumer
+CUST-1675,Meera Rao,meera.rao1675@shopmail.in,South,Small Business
+CUST-1676,Ananya Mehta,ananya.mehta1676@shopmail.in,North,Consumer
+CUST-1677,Aditya Kulkarni,aditya.kulkarni1677@shopmail.in,West,Consumer
+CUST-1678,Karan Bhat,karan.bhat1678@shopmail.in,West,Small Business
+CUST-1679,Siddharth Menon,siddharth.menon1679@shopmail.in,South,Consumer
+CUST-1680,Aarav Bose,aarav.bose1680@shopmail.in,North,Corporate
+CUST-1681,Rahul Menon,rahul.menon1681@shopmail.in,South,Consumer
+CUST-1682,Nikhil Nair,nikhil.nair1682@shopmail.in,North,Consumer
+CUST-1683,Nikhil Sinha,nikhil.sinha1683@shopmail.in,East,Small Business
+CUST-1684,Ishaan Chauhan,ishaan.chauhan1684@shopmail.in,South,Corporate
+CUST-1685,Neha Bose,neha.bose1685@shopmail.in,North,Corporate
+CUST-1686,Aditya Agarwal,aditya.agarwal1686@shopmail.in,West,Consumer
+CUST-1687,Kavya Menon,kavya.menon1687@shopmail.in,South,Consumer
+CUST-1688,Aditya Menon,aditya.menon1688@shopmail.in,West,Consumer
+CUST-1689,Aditya Menon,aditya.menon1689@shopmail.in,East,Consumer
+CUST-1690,Neha Malhotra,neha.malhotra1690@shopmail.in,North,Small Business
+CUST-1691,Kavya Sinha,kavya.sinha1691@shopmail.in,East,Consumer
+CUST-1692,Karan Bhat,karan.bhat1692@shopmail.in,West,Consumer
+CUST-1693,Arjun Sinha,arjun.sinha1693@shopmail.in,South,Small Business
+CUST-1694,Ishaan Sharma,ishaan.sharma1694@shopmail.in,North,Consumer
+CUST-1695,Ishaan Menon,ishaan.menon1695@shopmail.in,South,Small Business
+CUST-1696,Pooja Joshi,pooja.joshi1696@shopmail.in,East,Consumer
+CUST-1697,Arjun Rao,arjun.rao1697@shopmail.in,East,Small Business
+CUST-1698,Vivaan Sinha,vivaan.sinha1698@shopmail.in,West,Consumer
+CUST-1699,Ananya Iyer,ananya.iyer1699@shopmail.in,North,Small Business
+CUST-1700,Siddharth Rao,siddharth.rao1700@shopmail.in,South,Small Business
+CUST-1701,Aditya Gupta,aditya.gupta1701@shopmail.in,East,Consumer
+CUST-1702,Kavya Reddy,kavya.reddy1702@shopmail.in,West,Consumer
+CUST-1703,Rahul Mehta,rahul.mehta1703@shopmail.in,West,Consumer
+CUST-1704,Ananya Kulkarni,ananya.kulkarni1704@shopmail.in,South,Consumer
+CUST-1705,Siddharth Rao,siddharth.rao1705@shopmail.in,North,Consumer
+CUST-1706,Ishaan Joshi,ishaan.joshi1706@shopmail.in,West,Consumer
+CUST-1707,Priya Agarwal,priya.agarwal1707@shopmail.in,West,Small Business
+CUST-1708,Nikhil Sharma,nikhil.sharma1708@shopmail.in,West,Corporate
+CUST-1709,Diya Chauhan,diya.chauhan1709@shopmail.in,South,Consumer
+CUST-1710,Siddharth Malhotra,siddharth.malhotra1710@shopmail.in,North,Corporate
+CUST-1711,Rahul Iyer,rahul.iyer1711@shopmail.in,West,Consumer
+CUST-1712,Tanvi Nair,tanvi.nair1712@shopmail.in,South,Small Business
+CUST-1713,Tanvi Joshi,tanvi.joshi1713@shopmail.in,South,Consumer
+CUST-1714,Arjun Nair,arjun.nair1714@shopmail.in,North,Consumer
+CUST-1715,Sneha Kapoor,sneha.kapoor1715@shopmail.in,East,Small Business
+CUST-1716,Siddharth Gupta,siddharth.gupta1716@shopmail.in,West,Consumer
+CUST-1717,Priya Das,priya.das1717@shopmail.in,South,Corporate
+CUST-1718,Vivaan Bose,vivaan.bose1718@shopmail.in,South,Small Business
+CUST-1719,Rohan Bhat,rohan.bhat1719@shopmail.in,South,Consumer
+CUST-1720,Ananya Joshi,ananya.joshi1720@shopmail.in,East,Corporate
+CUST-1721,Meera Bose,meera.bose1721@shopmail.in,North,Small Business
+CUST-1722,Aarav Chauhan,aarav.chauhan1722@shopmail.in,West,Small Business
+CUST-1723,Vivaan Mehta,vivaan.mehta1723@shopmail.in,West,Consumer
+CUST-1724,Meera Nair,meera.nair1724@shopmail.in,South,Consumer
+CUST-1725,Pooja Kapoor,pooja.kapoor1725@shopmail.in,West,Corporate
+CUST-1726,Priya Kulkarni,priya.kulkarni1726@shopmail.in,West,Small Business
+CUST-1727,Ananya Kulkarni,ananya.kulkarni1727@shopmail.in,West,Corporate
+CUST-1728,Pooja Bhat,pooja.bhat1728@shopmail.in,East,Small Business
+CUST-1729,Siddharth Verma,siddharth.verma1729@shopmail.in,West,Consumer
+CUST-1730,Nikhil Bose,nikhil.bose1730@shopmail.in,North,Corporate
+CUST-1731,Diya Rao,diya.rao1731@shopmail.in,East,Small Business
+CUST-1732,Ishaan Joshi,ishaan.joshi1732@shopmail.in,South,Consumer
+CUST-1733,Arjun Agarwal,arjun.agarwal1733@shopmail.in,North,Consumer
+CUST-1734,Aarav Verma,aarav.verma1734@shopmail.in,North,Consumer
+CUST-1735,Pooja Iyer,pooja.iyer1735@shopmail.in,West,Consumer
+CUST-1736,Kavya Bhat,kavya.bhat1736@shopmail.in,North,Consumer
+CUST-1737,Ananya Sinha,ananya.sinha1737@shopmail.in,North,Small Business
+CUST-1738,Kabir Chauhan,kabir.chauhan1738@shopmail.in,North,Small Business
+CUST-1739,Diya Das,diya.das1739@shopmail.in,South,Small Business
+CUST-1740,Priya Reddy,priya.reddy1740@shopmail.in,North,Small Business
+CUST-1741,Kavya Gupta,kavya.gupta1741@shopmail.in,West,Consumer
+CUST-1742,Rahul Kapoor,rahul.kapoor1742@shopmail.in,East,Corporate
+CUST-1743,Ananya Sharma,ananya.sharma1743@shopmail.in,East,Corporate
+CUST-1744,Arjun Mehta,arjun.mehta1744@shopmail.in,East,Corporate
+CUST-1745,Neha Joshi,neha.joshi1745@shopmail.in,North,Consumer
+CUST-1746,Rahul Chauhan,rahul.chauhan1746@shopmail.in,South,Consumer
+CUST-1747,Aditya Malhotra,aditya.malhotra1747@shopmail.in,West,Consumer
+CUST-1748,Aarav Sinha,aarav.sinha1748@shopmail.in,South,Corporate
+CUST-1749,Pooja Bose,pooja.bose1749@shopmail.in,West,Small Business
+CUST-1750,Neha Joshi,neha.joshi1750@shopmail.in,West,Consumer
+CUST-1751,Kabir Rao,kabir.rao1751@shopmail.in,East,Consumer
+CUST-1752,Kavya Gupta,kavya.gupta1752@shopmail.in,South,Consumer
+CUST-1753,Kabir Sharma,kabir.sharma1753@shopmail.in,South,Consumer
+CUST-1754,Arjun Das,arjun.das1754@shopmail.in,East,Consumer
+CUST-1755,Pooja Patel,pooja.patel1755@shopmail.in,West,Consumer
+CUST-1756,Diya Kapoor,diya.kapoor1756@shopmail.in,North,Small Business
+CUST-1757,Siddharth Chauhan,siddharth.chauhan1757@shopmail.in,West,Consumer
+CUST-1758,Vivaan Verma,vivaan.verma1758@shopmail.in,South,Consumer
+CUST-1759,Meera Chauhan,meera.chauhan1759@shopmail.in,East,Corporate
+CUST-1760,Arjun Verma,arjun.verma1760@shopmail.in,West,Consumer
+CUST-1761,Rahul Kulkarni,rahul.kulkarni1761@shopmail.in,East,Small Business
+CUST-1762,Kabir Agarwal,kabir.agarwal1762@shopmail.in,West,Consumer
+CUST-1763,Ishaan Sinha,ishaan.sinha1763@shopmail.in,South,Consumer
+CUST-1764,Pooja Iyer,pooja.iyer1764@shopmail.in,West,Small Business
+CUST-1765,Siddharth Iyer,siddharth.iyer1765@shopmail.in,West,Consumer
+CUST-1766,Kabir Bose,kabir.bose1766@shopmail.in,East,Small Business
+CUST-1767,Meera Rao,meera.rao1767@shopmail.in,West,Corporate
+CUST-1768,Arjun Joshi,arjun.joshi1768@shopmail.in,South,Consumer
+CUST-1769,Ishaan Bhat,ishaan.bhat1769@shopmail.in,North,Consumer
+CUST-1770,Kabir Agarwal,kabir.agarwal1770@shopmail.in,East,Small Business
+CUST-1771,Pooja Verma,pooja.verma1771@shopmail.in,West,Consumer
+CUST-1772,Ishaan Verma,ishaan.verma1772@shopmail.in,South,Consumer
+CUST-1773,Pooja Rao,pooja.rao1773@shopmail.in,West,Corporate
+CUST-1774,Nikhil Verma,nikhil.verma1774@shopmail.in,South,Corporate
+CUST-1775,Karan Bose,karan.bose1775@shopmail.in,South,Consumer
+CUST-1776,Kabir Nair,kabir.nair1776@shopmail.in,South,Consumer
+CUST-1777,Kavya Reddy,kavya.reddy1777@shopmail.in,East,Small Business
+CUST-1778,Priya Menon,priya.menon1778@shopmail.in,East,Consumer
+CUST-1779,Sneha Sharma,sneha.sharma1779@shopmail.in,South,Consumer
+CUST-1780,Siddharth Patel,siddharth.patel1780@shopmail.in,West,Consumer
+CUST-1781,Rohan Bhat,rohan.bhat1781@shopmail.in,West,Small Business
+CUST-1782,Rohan Kapoor,rohan.kapoor1782@shopmail.in,South,Corporate
+CUST-1783,Rohan Bhat,rohan.bhat1783@shopmail.in,West,Consumer
+CUST-1784,Nikhil Das,nikhil.das1784@shopmail.in,North,Consumer
+CUST-1785,Aarav Bhat,aarav.bhat1785@shopmail.in,East,Small Business
+CUST-1786,Pooja Bhat,pooja.bhat1786@shopmail.in,East,Corporate
+CUST-1787,Sneha Iyer,sneha.iyer1787@shopmail.in,West,Consumer
+CUST-1788,Kavya Bhat,kavya.bhat1788@shopmail.in,North,Small Business
+CUST-1789,Karan Chauhan,karan.chauhan1789@shopmail.in,South,Consumer
+CUST-1790,Ishaan Mehta,ishaan.mehta1790@shopmail.in,East,Corporate
+CUST-1791,Aditya Sharma,aditya.sharma1791@shopmail.in,East,Consumer
+CUST-1792,Rahul Kulkarni,rahul.kulkarni1792@shopmail.in,North,Corporate
+CUST-1793,Kabir Nair,kabir.nair1793@shopmail.in,South,Small Business
+CUST-1794,Kavya Chauhan,kavya.chauhan1794@shopmail.in,West,Small Business
+CUST-1795,Meera Sinha,meera.sinha1795@shopmail.in,West,Consumer
+CUST-1796,Rahul Bose,rahul.bose1796@shopmail.in,West,Consumer
+CUST-1797,Aditya Rao,aditya.rao1797@shopmail.in,East,Consumer
+CUST-1798,Siddharth Rao,siddharth.rao1798@shopmail.in,West,Consumer
+CUST-1799,Pooja Mehta,pooja.mehta1799@shopmail.in,North,Small Business
+CUST-1800,Nikhil Sinha,nikhil.sinha1800@shopmail.in,North,Consumer
+CUST-1801,Kavya Das,kavya.das1801@shopmail.in,South,Corporate
+CUST-1802,Nikhil Kulkarni,nikhil.kulkarni1802@shopmail.in,West,Consumer
+CUST-1803,Kavya Mehta,kavya.mehta1803@shopmail.in,South,Consumer
+CUST-1804,Vivaan Agarwal,vivaan.agarwal1804@shopmail.in,West,Consumer
+CUST-1805,Rohan Sinha,rohan.sinha1805@shopmail.in,South,Consumer
+CUST-1806,Sneha Joshi,sneha.joshi1806@shopmail.in,South,Consumer
+CUST-1807,Tanvi Sharma,tanvi.sharma1807@shopmail.in,West,Small Business
+CUST-1808,Ishaan Reddy,ishaan.reddy1808@shopmail.in,East,Consumer
+CUST-1809,Siddharth Kulkarni,siddharth.kulkarni1809@shopmail.in,South,Small Business
+CUST-1810,Pooja Chauhan,pooja.chauhan1810@shopmail.in,East,Consumer
+CUST-1811,Ishaan Gupta,ishaan.gupta1811@shopmail.in,West,Small Business
+CUST-1812,Arjun Joshi,arjun.joshi1812@shopmail.in,East,Consumer
+CUST-1813,Karan Sharma,karan.sharma1813@shopmail.in,West,Consumer
+CUST-1814,Ishaan Bose,ishaan.bose1814@shopmail.in,South,Consumer
+CUST-1815,Arjun Bose,arjun.bose1815@shopmail.in,South,Small Business
+CUST-1816,Arjun Malhotra,arjun.malhotra1816@shopmail.in,North,Corporate
+CUST-1817,Rahul Kulkarni,rahul.kulkarni1817@shopmail.in,West,Consumer
+CUST-1818,Neha Nair,neha.nair1818@shopmail.in,East,Small Business
+CUST-1819,Neha Sharma,neha.sharma1819@shopmail.in,West,Small Business
+CUST-1820,Ananya Rao,ananya.rao1820@shopmail.in,East,Small Business
+CUST-1821,Karan Gupta,karan.gupta1821@shopmail.in,West,Small Business
+CUST-1822,Kabir Bose,kabir.bose1822@shopmail.in,South,Consumer
+CUST-1823,Kabir Das,kabir.das1823@shopmail.in,East,Consumer
+CUST-1824,Pooja Menon,pooja.menon1824@shopmail.in,West,Consumer
+CUST-1825,Rahul Verma,rahul.verma1825@shopmail.in,South,Consumer
+CUST-1826,Siddharth Rao,siddharth.rao1826@shopmail.in,East,Small Business
+CUST-1827,Arjun Agarwal,arjun.agarwal1827@shopmail.in,East,Consumer
+CUST-1828,Rahul Bose,rahul.bose1828@shopmail.in,South,Small Business
+CUST-1829,Nikhil Mehta,nikhil.mehta1829@shopmail.in,North,Consumer
+CUST-1830,Siddharth Menon,siddharth.menon1830@shopmail.in,South,Consumer
+CUST-1831,Siddharth Bose,siddharth.bose1831@shopmail.in,West,Small Business
+CUST-1832,Meera Das,meera.das1832@shopmail.in,North,Consumer
+CUST-1833,Kavya Gupta,kavya.gupta1833@shopmail.in,South,Consumer
+CUST-1834,Tanvi Mehta,tanvi.mehta1834@shopmail.in,North,Small Business
+CUST-1835,Arjun Das,arjun.das1835@shopmail.in,West,Consumer
+CUST-1836,Rahul Rao,rahul.rao1836@shopmail.in,East,Small Business
+CUST-1837,Meera Bose,meera.bose1837@shopmail.in,North,Small Business
+CUST-1838,Arjun Gupta,arjun.gupta1838@shopmail.in,West,Small Business
+CUST-1839,Nikhil Iyer,nikhil.iyer1839@shopmail.in,West,Consumer
+CUST-1840,Nikhil Nair,nikhil.nair1840@shopmail.in,North,Corporate
+CUST-1841,Nikhil Kulkarni,nikhil.kulkarni1841@shopmail.in,West,Consumer
+CUST-1842,Aarav Malhotra,aarav.malhotra1842@shopmail.in,East,Consumer
+CUST-1843,Ishaan Reddy,ishaan.reddy1843@shopmail.in,East,Corporate
+CUST-1844,Vivaan Patel,vivaan.patel1844@shopmail.in,South,Consumer
+CUST-1845,Ananya Nair,ananya.nair1845@shopmail.in,North,Consumer
+CUST-1846,Diya Malhotra,diya.malhotra1846@shopmail.in,North,Small Business
+CUST-1847,Karan Joshi,karan.joshi1847@shopmail.in,East,Small Business
+CUST-1848,Tanvi Chauhan,tanvi.chauhan1848@shopmail.in,North,Small Business
+CUST-1849,Pooja Das,pooja.das1849@shopmail.in,East,Small Business
+CUST-1850,Rohan Chauhan,rohan.chauhan1850@shopmail.in,North,Small Business
+CUST-1851,Rohan Agarwal,rohan.agarwal1851@shopmail.in,West,Consumer
+CUST-1852,Rohan Gupta,rohan.gupta1852@shopmail.in,East,Consumer
+CUST-1853,Kavya Das,kavya.das1853@shopmail.in,North,Consumer
+CUST-1854,Rohan Iyer,rohan.iyer1854@shopmail.in,North,Consumer
+CUST-1855,Kabir Nair,kabir.nair1855@shopmail.in,East,Consumer
+CUST-1856,Siddharth Sharma,siddharth.sharma1856@shopmail.in,West,Small Business
+CUST-1857,Diya Kulkarni,diya.kulkarni1857@shopmail.in,South,Consumer
+CUST-1858,Meera Rao,meera.rao1858@shopmail.in,South,Small Business
+CUST-1859,Kabir Sinha,kabir.sinha1859@shopmail.in,South,Consumer
+CUST-1860,Siddharth Rao,siddharth.rao1860@shopmail.in,East,Corporate
+CUST-1861,Tanvi Malhotra,tanvi.malhotra1861@shopmail.in,East,Consumer
+CUST-1862,Aarav Sinha,aarav.sinha1862@shopmail.in,East,Consumer
+CUST-1863,Diya Kapoor,diya.kapoor1863@shopmail.in,East,Consumer
+CUST-1864,Vivaan Kapoor,vivaan.kapoor1864@shopmail.in,North,Small Business
+CUST-1865,Kabir Menon,kabir.menon1865@shopmail.in,West,Small Business
+CUST-1866,Tanvi Kulkarni,tanvi.kulkarni1866@shopmail.in,South,Corporate
+CUST-1867,Karan Kulkarni,karan.kulkarni1867@shopmail.in,North,Consumer
+CUST-1868,Meera Sharma,meera.sharma1868@shopmail.in,East,Corporate
+CUST-1869,Arjun Iyer,arjun.iyer1869@shopmail.in,North,Consumer
+CUST-1870,Neha Agarwal,neha.agarwal1870@shopmail.in,North,Consumer
+CUST-1871,Pooja Malhotra,pooja.malhotra1871@shopmail.in,East,Small Business
+CUST-1872,Rahul Gupta,rahul.gupta1872@shopmail.in,East,Consumer
+CUST-1873,Karan Bhat,karan.bhat1873@shopmail.in,South,Small Business
+CUST-1874,Kabir Sinha,kabir.sinha1874@shopmail.in,East,Consumer
+CUST-1875,Aditya Sinha,aditya.sinha1875@shopmail.in,South,Consumer
+CUST-1876,Ishaan Sharma,ishaan.sharma1876@shopmail.in,West,Small Business
+CUST-1877,Sneha Joshi,sneha.joshi1877@shopmail.in,West,Small Business
+CUST-1878,Siddharth Sinha,siddharth.sinha1878@shopmail.in,West,Consumer
+CUST-1879,Meera Joshi,meera.joshi1879@shopmail.in,North,Consumer
+CUST-1880,Vivaan Nair,vivaan.nair1880@shopmail.in,South,Consumer
+CUST-1881,Aarav Das,aarav.das1881@shopmail.in,South,Consumer
+CUST-1882,Sneha Menon,sneha.menon1882@shopmail.in,North,Corporate
+CUST-1883,Karan Chauhan,karan.chauhan1883@shopmail.in,West,Consumer
+CUST-1884,Sneha Iyer,sneha.iyer1884@shopmail.in,North,Consumer
+CUST-1885,Ananya Nair,ananya.nair1885@shopmail.in,South,Consumer
+CUST-1886,Meera Das,meera.das1886@shopmail.in,West,Small Business
+CUST-1887,Siddharth Patel,siddharth.patel1887@shopmail.in,West,Consumer
+CUST-1888,Kabir Bose,kabir.bose1888@shopmail.in,West,Consumer
+CUST-1889,Tanvi Kapoor,tanvi.kapoor1889@shopmail.in,North,Consumer
+CUST-1890,Rahul Joshi,rahul.joshi1890@shopmail.in,North,Small Business
+CUST-1891,Pooja Bose,pooja.bose1891@shopmail.in,North,Consumer
+CUST-1892,Ishaan Iyer,ishaan.iyer1892@shopmail.in,South,Consumer
+CUST-1893,Pooja Iyer,pooja.iyer1893@shopmail.in,East,Consumer
+CUST-1894,Tanvi Nair,tanvi.nair1894@shopmail.in,North,Consumer
+CUST-1895,Vivaan Reddy,vivaan.reddy1895@shopmail.in,East,Consumer
+CUST-1896,Rohan Chauhan,rohan.chauhan1896@shopmail.in,East,Consumer
+CUST-1897,Meera Menon,meera.menon1897@shopmail.in,West,Consumer
+CUST-1898,Rohan Malhotra,rohan.malhotra1898@shopmail.in,South,Consumer
+CUST-1899,Kavya Bose,kavya.bose1899@shopmail.in,West,Consumer
+CUST-1900,Sneha Rao,sneha.rao1900@shopmail.in,West,Corporate
+CUST-1901,Kavya Gupta,kavya.gupta1901@shopmail.in,West,Small Business
+CUST-1902,Aarav Nair,aarav.nair1902@shopmail.in,South,Consumer
+CUST-1903,Vivaan Rao,vivaan.rao1903@shopmail.in,South,Consumer
+CUST-1904,Pooja Bhat,pooja.bhat1904@shopmail.in,North,Consumer
+CUST-1905,Arjun Iyer,arjun.iyer1905@shopmail.in,North,Consumer
+CUST-1906,Pooja Das,pooja.das1906@shopmail.in,North,Consumer
+CUST-1907,Diya Patel,diya.patel1907@shopmail.in,North,Small Business
+CUST-1908,Siddharth Kapoor,siddharth.kapoor1908@shopmail.in,West,Consumer
+CUST-1909,Karan Verma,karan.verma1909@shopmail.in,East,Corporate
+CUST-1910,Priya Patel,priya.patel1910@shopmail.in,East,Small Business
+CUST-1911,Sneha Kulkarni,sneha.kulkarni1911@shopmail.in,North,Consumer
+CUST-1912,Karan Patel,karan.patel1912@shopmail.in,West,Consumer
+CUST-1913,Sneha Verma,sneha.verma1913@shopmail.in,East,Consumer
+CUST-1914,Nikhil Sinha,nikhil.sinha1914@shopmail.in,East,Consumer
+CUST-1915,Karan Reddy,karan.reddy1915@shopmail.in,East,Consumer
+CUST-1916,Neha Mehta,neha.mehta1916@shopmail.in,East,Small Business
+CUST-1917,Sneha Das,sneha.das1917@shopmail.in,West,Consumer
+CUST-1918,Diya Kapoor,diya.kapoor1918@shopmail.in,North,Consumer
+CUST-1919,Aarav Bhat,aarav.bhat1919@shopmail.in,South,Consumer
+CUST-1920,Tanvi Bhat,tanvi.bhat1920@shopmail.in,South,Consumer
+CUST-1921,Rohan Agarwal,rohan.agarwal1921@shopmail.in,West,Consumer
+CUST-1922,Priya Patel,priya.patel1922@shopmail.in,West,Corporate
+CUST-1923,Ishaan Verma,ishaan.verma1923@shopmail.in,North,Consumer
+CUST-1924,Aarav Verma,aarav.verma1924@shopmail.in,South,Consumer
+CUST-1925,Kabir Rao,kabir.rao1925@shopmail.in,East,Consumer
+CUST-1926,Rohan Verma,rohan.verma1926@shopmail.in,West,Small Business
+CUST-1927,Sneha Mehta,sneha.mehta1927@shopmail.in,South,Small Business
+CUST-1928,Rahul Nair,rahul.nair1928@shopmail.in,West,Consumer
+CUST-1929,Karan Rao,karan.rao1929@shopmail.in,West,Consumer
+CUST-1930,Ananya Sharma,ananya.sharma1930@shopmail.in,West,Corporate
+CUST-1931,Rohan Mehta,rohan.mehta1931@shopmail.in,North,Small Business
+CUST-1932,Kabir Kulkarni,kabir.kulkarni1932@shopmail.in,North,Consumer
+CUST-1933,Tanvi Gupta,tanvi.gupta1933@shopmail.in,North,Consumer
+CUST-1934,Karan Reddy,karan.reddy1934@shopmail.in,North,Consumer
+CUST-1935,Siddharth Agarwal,siddharth.agarwal1935@shopmail.in,South,Consumer
+CUST-1936,Pooja Chauhan,pooja.chauhan1936@shopmail.in,West,Corporate
+CUST-1937,Aarav Verma,aarav.verma1937@shopmail.in,East,Consumer
+CUST-1938,Arjun Joshi,arjun.joshi1938@shopmail.in,East,Consumer
+CUST-1939,Meera Gupta,meera.gupta1939@shopmail.in,North,Consumer
+CUST-1940,Vivaan Reddy,vivaan.reddy1940@shopmail.in,North,Consumer
+CUST-1941,Kavya Patel,kavya.patel1941@shopmail.in,South,Consumer
+CUST-1942,Kabir Agarwal,kabir.agarwal1942@shopmail.in,East,Corporate
+CUST-1943,Neha Chauhan,neha.chauhan1943@shopmail.in,South,Small Business
+CUST-1944,Diya Joshi,diya.joshi1944@shopmail.in,East,Small Business
+CUST-1945,Priya Mehta,priya.mehta1945@shopmail.in,North,Consumer
+CUST-1946,Neha Das,neha.das1946@shopmail.in,East,Consumer
+CUST-1947,Kabir Sharma,kabir.sharma1947@shopmail.in,North,Consumer
+CUST-1948,Aarav Reddy,aarav.reddy1948@shopmail.in,South,Corporate
+CUST-1949,Nikhil Kapoor,nikhil.kapoor1949@shopmail.in,South,Small Business
+CUST-1950,Aditya Agarwal,aditya.agarwal1950@shopmail.in,West,Small Business
+CUST-1951,Pooja Nair,pooja.nair1951@shopmail.in,South,Small Business
+CUST-1952,Arjun Malhotra,arjun.malhotra1952@shopmail.in,South,Small Business
+CUST-1953,Aarav Nair,aarav.nair1953@shopmail.in,South,Corporate
+CUST-1954,Pooja Sharma,pooja.sharma1954@shopmail.in,West,Consumer
+CUST-1955,Priya Malhotra,priya.malhotra1955@shopmail.in,West,Small Business
+CUST-1956,Kavya Mehta,kavya.mehta1956@shopmail.in,West,Consumer
+CUST-1957,Meera Verma,meera.verma1957@shopmail.in,West,Corporate
+CUST-1958,Arjun Gupta,arjun.gupta1958@shopmail.in,West,Corporate
+CUST-1959,Rahul Nair,rahul.nair1959@shopmail.in,East,Consumer
+CUST-1960,Nikhil Reddy,nikhil.reddy1960@shopmail.in,South,Small Business
+CUST-1961,Sneha Chauhan,sneha.chauhan1961@shopmail.in,North,Consumer
+CUST-1962,Kabir Patel,kabir.patel1962@shopmail.in,West,Corporate
+CUST-1963,Ananya Sinha,ananya.sinha1963@shopmail.in,North,Consumer
+CUST-1964,Aarav Agarwal,aarav.agarwal1964@shopmail.in,North,Small Business
+CUST-1965,Pooja Sharma,pooja.sharma1965@shopmail.in,East,Small Business
+CUST-1966,Vivaan Bhat,vivaan.bhat1966@shopmail.in,South,Corporate
+CUST-1967,Priya Nair,priya.nair1967@shopmail.in,North,Consumer
+CUST-1968,Meera Sinha,meera.sinha1968@shopmail.in,North,Corporate
+CUST-1969,Ananya Verma,ananya.verma1969@shopmail.in,West,Consumer
+CUST-1970,Pooja Bhat,pooja.bhat1970@shopmail.in,West,Consumer
+CUST-1971,Aditya Menon,aditya.menon1971@shopmail.in,East,Corporate
+CUST-1972,Ananya Rao,ananya.rao1972@shopmail.in,East,Corporate
+CUST-1973,Neha Reddy,neha.reddy1973@shopmail.in,South,Consumer
+CUST-1974,Rohan Sharma,rohan.sharma1974@shopmail.in,South,Small Business
+CUST-1975,Sneha Bhat,sneha.bhat1975@shopmail.in,East,Consumer
+CUST-1976,Nikhil Mehta,nikhil.mehta1976@shopmail.in,East,Small Business
+CUST-1977,Diya Sinha,diya.sinha1977@shopmail.in,North,Corporate
+CUST-1978,Arjun Chauhan,arjun.chauhan1978@shopmail.in,South,Consumer
+CUST-1979,Pooja Menon,pooja.menon1979@shopmail.in,West,Corporate
+CUST-1980,Vivaan Kapoor,vivaan.kapoor1980@shopmail.in,South,Small Business
+CUST-1981,Aditya Iyer,aditya.iyer1981@shopmail.in,West,Small Business
+CUST-1982,Vivaan Kulkarni,vivaan.kulkarni1982@shopmail.in,North,Consumer
+CUST-1983,Rohan Verma,rohan.verma1983@shopmail.in,South,Consumer
+CUST-1984,Rahul Kapoor,rahul.kapoor1984@shopmail.in,West,Small Business
+CUST-1985,Ananya Chauhan,ananya.chauhan1985@shopmail.in,North,Small Business
+CUST-1986,Pooja Kapoor,pooja.kapoor1986@shopmail.in,South,Consumer
+CUST-1987,Arjun Chauhan,arjun.chauhan1987@shopmail.in,West,Small Business
+CUST-1988,Aarav Das,aarav.das1988@shopmail.in,South,Consumer
+CUST-1989,Rohan Nair,rohan.nair1989@shopmail.in,West,Small Business
+CUST-1990,Sneha Gupta,sneha.gupta1990@shopmail.in,East,Consumer
+CUST-1991,Tanvi Joshi,tanvi.joshi1991@shopmail.in,South,Consumer
+CUST-1992,Arjun Das,arjun.das1992@shopmail.in,West,Consumer
+CUST-1993,Vivaan Verma,vivaan.verma1993@shopmail.in,West,Consumer
+CUST-1994,Tanvi Malhotra,tanvi.malhotra1994@shopmail.in,South,Corporate
+CUST-1995,Kabir Iyer,kabir.iyer1995@shopmail.in,South,Consumer
+CUST-1996,Kavya Malhotra,kavya.malhotra1996@shopmail.in,East,Consumer
+CUST-1997,Kabir Verma,kabir.verma1997@shopmail.in,West,Small Business
+CUST-1998,Karan Verma,karan.verma1998@shopmail.in,South,Consumer
+CUST-1999,Neha Gupta,neha.gupta1999@shopmail.in,North,Consumer
+CUST-2000,Nikhil Das,nikhil.das2000@shopmail.in,North,Consumer

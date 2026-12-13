@@ -1,0 +1,4 @@
+source_table,raw_rows,clean_rows,filtered_out,cleaning_summary
+raw_products,65,60,5,Removed 2 test SKUs & 3 duplicate SKUs; standardized categories & currency
+raw_customers,2100,2000,100,Removed 40 internal QA accounts & 60 duplicate customer records; normalized regions
+raw_orders_2025,13980,13200,780,"Filtered 250 duplicate orders, 215 cancelled/failed, 110 QA test, 95 negative-qty/zero-price & 110 orphan orders; parsed mixed dates & currency strings"

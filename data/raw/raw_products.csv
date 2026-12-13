@@ -1,0 +1,66 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+SKU-119,Thermal Puffer Winter Vest,Apparel,Outerwear,109.00,58.00
+SKU-156, Garment Steamer Handheld Pro ,Appliances ,Laundry,62.00,39.00
+SKU-110,Ergonomic Wireless Vertical Mouse,Electronics,Peripherals,59.00,31.00
+SKU-136,Ceramic Matte Tableware 16-Pc,Home & Furniture,Dining,129.00,86.00
+SKU-107,1080p Autofocus Streaming Webcam,Electronics,Peripherals,89.00,49.00
+SKU-101,Noise-Canceling Wireless Headphones,Electronics,Audio,USD 149.00,88.00
+SKU-151,Espresso & Cappuccino Maker,Appliances,Kitchen, 249.00 ,$169.00
+SKU-130,Blackout Linen Curtain Pair,Home & Furniture,Decor,72.00,46.00
+SKU-159,Induction Countertop Cooktop,Appliances,Kitchen,109.00,72.00
+SKU-109,Wi-Fi 6 Mesh Router Pack,Electronics ,Networking,USD 219.00,142.00
+SKU-146,Charcoal Detox Clay Mask,Beauty & Personal Care,Skincare,36.00,13.00
+SKU-133,Minimalist LED Floor Lamp,Home & Furniture,Lighting,112.00,74.00
+SKU-113,Merino Wool Crewneck Sweater,Apparel,Knitwear,92.00,$48.00
+SKU-114,Tailored Stretch Chino Trousers,Apparel,Bottoms,74.00,39.00
+SKU-120,Breathable Activewear Polo,Apparel,Tops,52.00,26.00
+SKU-112,Tablet Stylus & Folio Bundle,Electronics,Accessories,95.00,52.00
+SKU-103,Mechanical RGB Gaming Keyboard,Electronics,Peripherals,119.00,$68.00
+SKU-138,Hyaluronic Acid Hydrating Gel,Beauty & Personal Care,Skincare,39.00,14.00
+SKU-160,Ultrasonic Cool Mist Humidifier,Appliances,Home Air,74.00,47.00
+SKU-140,Sonic Facial Cleansing Brush,Beauty,Devices,78.00,34.00
+SKU-122,Linen Summer Casual Blazer,APPAREL ,Outerwear,145.00, 79.00 
+SKU-154,High-Speed Smoothie Blender 1200W,Appliances,Kitchen,119.00,79.00
+SKU-134,Queen Quilted Microfiber Comforter,Home & Furniture,Bedding,118.00,78.00
+SKU-156,Garment Steamer Handheld Pro,Appliances ,Laundry,62.00,39.00
+SKU-143,Retinol Night Renewal Cream,BEAUTY_CARE,Skincare,54.00, 20.00 
+SKU-128,Memory Foam Orthopedic Pillow Set,Home & Furniture,Bedding,$84.00,54.00
+SKU-144,Ceramic Ionic Hair Dryer,Beauty & Personal Care,Devices,96.00,44.00
+SKU-102,"4K Ultra-HD Smart Monitor 27""",Electronics,Monitors,329.00,212.00
+SKU-145,Matte Mineral Lip & Cheek Tint,Beauty & Personal Care,Cosmetics,29.00,10.50
+SKU-108,Bluetooth Soundbar Mini,Electronics,Audio,129.00,76.00
+SKU-127,Solid Oak Coffee Table,Home & Furniture,Living Room,319.00,224.00
+SKU-105,Portable SSD 1TB NVMe,Electronics,Storage,139.00,84.00
+SKU-155,Portable Dehumidifier Compact,Appliances,Home Air,159.00,108.00
+SKU-147,Cordless Precision Beard Trimmer,Beauty & Personal Care,Grooming,69.00,31.00
+SKU-150,HEPA Air Purifier Smart Room,Appliances,Home Air,189.00,128.00
+SKU-116,Organic Cotton Oxford Shirt,Apparel,Tops,64.00,33.00
+SKU-132,Bamboo Expandable Pantry Rack,Home & Furniture,Storage,64.00,41.00
+SKU-123,Athleisure Fleece Hoodie,Apparel,Tops,68.00,35.00
+SKU-141,SPF 50 Invisible Daily Sunscreen,Beauty & Personal Care,Skincare,32.00,11.50
+SKU-131,Modular Velvet Accent Ottoman,Home & Furniture,Seating,159.00,110.00
+SKU-TEST-2,QA_Dummy_Product_2,Electronics,Test,1.00,0.50
+SKU-142,Keratin Smooth Shampoo & Cond. Set,Beauty & Personal Care,Haircare,48.00,18.00
+SKU-125,Ergonomic Mesh Office Chair,Home & Furniture,Seating,289.00,198.00
+SKU-118,Slim Fit Selvedge Denim Jeans,Apparel_Fashion,Bottoms,98.00,51.00
+SKU-126,Standing Desk Converter Dual,Home & Furniture,Desks,239.00,165.00
+SKU-139,Botanical Argan Hair Repair Oil,Beauty & Personal Care,Haircare,34.00,12.50
+SKU-117,Running Performance Sneakers,Apparel,Footwear,115.00,62.00
+SKU-115,Waterproof All-Weather Jacket,Apparel,Outerwear,138.00,76.00
+SKU-149,Digital Air Fryer 5.5L Pro,Appliances,Kitchen,149.00,99.00
+SKU-153,Electric Variable-Temp Kettle,Appliances,Kitchen,68.00,43.00
+SKU-135,Foldable Dining Bench Set,HOME_FURN,Dining,249.00,174.00
+SKU-121,Leather Chelsea Ankle Boots,Apparel,Footwear,159.00,89.00
+SKU-129,5-Tier Industrial Bookshelf,Home & Furniture,Storage,195.00,134.00
+SKU-116, Organic Cotton Oxford Shirt ,Apparel,Tops,64.00,33.00
+SKU-148,Aromatherapy Lavender Bath Kit,Beauty & Personal Care,Bodycare,44.00,16.50
+SKU-130, Blackout Linen Curtain Pair ,Home & Furniture,Decor,72.00,46.00
+SKU-124,Classic Canvas Everyday Backpack,Apparel,Accessories,76.00,39.00
+SKU-106,Smart Fitness Watch Pro,Electronics,Wearables,199.00,120.00
+SKU-157,Smart Wi-Fi Robotic Mop Vacuum,Appliances,Floor Care,329.00,226.00
+SKU-104,USB-C 10-in-1 Docking Hub,Electronics,Accessories,79.00,$41.00
+SKU-TEST-1,QA_Dummy_Product_1,Electronics,Test,1.00,0.50
+SKU-152,Cordless Stick Vacuum Cleaner,Appliances,Floor Care,269.00,$184.00
+SKU-137,Vitamin C Brightening Serum 30ml,Beauty & Personal Care,Skincare,46.00,17.00
+SKU-158,Cold-Press Slow Juicer,Appliances,Kitchen,USD 179.00,121.00
+SKU-111,20000mAh Fast Power Bank,Electronics,Accessories,49.00,26.00

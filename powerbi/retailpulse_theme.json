@@ -1,0 +1,15 @@
+{
+  "name": "RetailPulse Executive Theme",
+  "dataColors": ["#2563EB", "#0D9488", "#0F172A", "#D97706", "#DC2626", "#16A34A", "#64748B"],
+  "background": "#F1F5F9",
+  "foreground": "#0F172A",
+  "tableAccent": "#2563EB",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }]
+      }
+    }
+  }
+}

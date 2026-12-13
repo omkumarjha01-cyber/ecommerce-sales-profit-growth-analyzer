@@ -1,0 +1,30 @@
+// =============================================================================
+// RetailPulse E-Commerce — Production DAX Measure Library
+// =============================================================================
+
+Total Orders = COUNTROWS ( fact_orders )
+
+Delivered Orders = CALCULATE ( COUNTROWS ( fact_orders ), fact_orders[is_returned] = 0 )
+
+Returned Orders = CALCULATE ( COUNTROWS ( fact_orders ), fact_orders[is_returned] = 1 )
+
+Return Rate % = DIVIDE ( [Returned Orders], [Total Orders], 0 )
+
+Total Net Sales = SUM ( fact_orders[net_sales] )
+
+Total Net Profit = SUM ( fact_orders[net_profit] )
+
+Profit Margin % = DIVIDE ( [Total Net Profit], [Total Net Sales], 0 )
+
+Avg Order Value (AOV) = DIVIDE ( [Total Net Sales], [Delivered Orders], 0 )
+
+Total Discounts Given = SUM ( fact_orders[discount_amount] )
+
+Return Cost Leakage =
+CALCULATE ( SUM ( fact_orders[shipping_cost] ), fact_orders[is_returned] = 1 )
+
+COD Return Cost Leakage =
+CALCULATE ( SUM ( fact_orders[shipping_cost] ), fact_orders[payment_mode] = "COD", fact_orders[is_returned] = 1 )
+
+Heavy Discount Net Profit (31%+) =
+CALCULATE ( SUM ( fact_orders[net_profit] ), fact_orders[discount_band] = "31%+ (Over-Discounted)" )
